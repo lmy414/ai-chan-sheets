@@ -1,0 +1,43 @@
+name: Update Star History
+
+on:
+  schedule:
+    # Daily at 00:30 UTC
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-star-history
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch stargazers and render charts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_star_history.py --repo "${{ github.repository }}"
+
+      - name: Commit updated charts if changed
+        run: |
+          if git diff --quiet -- docs/star-history.svg docs/star-history-dark.svg; then
+            echo "Star chart unchanged; skipping commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/star-history.json docs/star-history.svg docs/star-history-dark.svg
+          git commit -m "docs: 自动更新 Star 曲线"
+          git push

@@ -1,6 +1,6 @@
 # 脚本
 
-这里只有 5 个文件：1 个提示词模板，4 个拼板、切片与核验工具。
+这里有 6 个文件：1 个提示词模板，4 个拼板、切片与核验工具，1 个 Star 曲线自动绘图脚本。
 
 生图那一步不在这里。它依赖作者本机的绘图工具（gpt-image-gen 技能调 `gen.py`），
 别人机器上没有，所以没随仓库发布。第 15 至 17 条改用内置 `image_gen` 工具。
@@ -26,6 +26,7 @@ pip install Pillow
 | `verify_board.py` | 独立核验成品板，从磁盘重算，不采信拼板脚本的自述 | Pillow |
 | `make_viewable.py` | 出便于查看的小尺寸图 | Pillow |
 | `make_native_slices.py` | 从母版裁四个分区的 1:1 原像素切片 | Pillow |
+| `update_star_history.py` | 拉取 GitHub Stargazers API 时间戳并重绘浅深双版 Star 曲线（供 GitHub Actions 每日运行） | 只要 Python |
 
 ## 用法
 

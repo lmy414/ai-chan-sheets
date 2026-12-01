@@ -1,14 +1,47 @@
-# AI-chan Character Design Sheets
+<p align="center">
+  <img src="docs/logo.png" width="120" height="120" alt="AI-chan Character Design Sheets · Chibi Qwen-chan Logo" />
+</p>
 
-[简体中文](README.md) · **English**
+<h1 align="center">AI-chan Character Design Sheets</h1>
 
-This collection turns illustrations of personified AI models and assistants into landscape reference sheets. Each sheet brings together front, left-side, and back views along with expressions, outfits, props, and accessories.
+<p align="center">
+  Landscape reference sheets for personified AI models and assistants, bringing together turnarounds, expressions, outfits, props, and accessories in one view.
+</p>
 
-[Character Gallery](#character-gallery) · [Star History](#star-history) · [Assets and Workflow](#assets-and-workflow) · [Credits and License](#credits-and-license)
+<p align="center">
+  <a href="https://github.com/lmy414/ai-chan-sheets/stargazers"><img src="https://img.shields.io/github/stars/lmy414/ai-chan-sheets?style=flat&color=5b45e0" alt="GitHub Stars" /></a>
+  <a href="#character-gallery"><img src="https://img.shields.io/badge/Collection-19_Entries_%C2%B7_20_Sheets-5b45e0?style=flat" alt="19 Entries · 20 Sheets" /></a>
+  <a href="#assets-and-workflow"><img src="https://img.shields.io/badge/Assembly-1%3A1_Native_Pixels-4f46e5?style=flat" alt="1:1 Native Pixels" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-555555?style=flat" alt="CC BY-NC-SA 4.0" /></a>
+  <a href="https://蓝色大肥鱼.com"><img src="https://img.shields.io/badge/Site-bluedafeiyu.com-2563eb?style=flat" alt="bluedafeiyu.com" /></a>
+</p>
+
+<p align="center">
+  <a href="README.md">简体中文</a> · <strong>English</strong>
+</p>
+
+---
+
+![AI-chan Character Design Sheets cover featuring landscape reference sheets for DeepSeek-chan, Qwen-chan, Gemini-chan, and Claude-chan](docs/cover.webp)
+
+This repository organizes, completes, and assembles original AI-chan illustrations into unified landscape reference sheets, complete with section views, 1:1 full-resolution tiles, manifests, and verification scripts.
+
+[Overview](#overview) · [Character Gallery](#character-gallery) · [Assets and Workflow](#assets-and-workflow) · [Star History](#star-history) · [Contributing](#contributing) · [Documentation](#documentation) · [Credits and License](#credits-and-license)
+
+## Overview
+
+| Item | Details |
+| --- | --- |
+| Collection size | 19 entries and 20 primary landscape sheets, plus an exposed-thigh variant for entry 09 (Grok-chan). |
+| Asset layout | 22 assets per sheet: 3 turnaround views, 8 expressions, 4 outfit pieces, and 7 props and accessories. |
+| Pixel fidelity | Assets are assembled at 1:1 native pixels with no scaling or cropping. Master widths range from 10,596 px to 16,152 px. |
+| Independent verification | Each assembled sheet is self-checked during composition and re-verified from disk by `scripts/verify_board.py` for dimensions, SHA-256 hashes, overlap, and bounds. |
+| Deliverables | Web previews, 4 section views, and 4 full-resolution tiles per sheet. Entries 13–19 and entry 09 revisions also include standalone assets for local rebuilds. |
+| Licensing scope | Noncommercial derivative sheets under CC BY-NC-SA 4.0. Original artwork and character designs remain under their respective rights. |
 
 ## Character Gallery
 
-The gallery includes 19 entries and 20 sheets. Select a thumbnail for a larger preview or a character name for full-resolution tiles and production notes.
+The gallery includes 19 entries and 20 primary sheets. Select a thumbnail for a larger preview or a character name for section views, full-resolution tiles, and production notes.
 
 <table width="100%">
 <tr>
@@ -80,115 +113,133 @@ The gallery includes 19 entries and 20 sheets. Select a thumbnail for a larger p
 <td width="50%" align="center" valign="top">
 <a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/完整设定图_浏览预览.jpg"><img src="docs/previews/12a.webp" alt="DeepSeek-chan character sheet (Chibi winter outfit, Winter Little Fish)" width="100%"></a><br>
 <strong><a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/">DeepSeek-chan</a></strong><br>
-<sub>12A · Chibi winter outfit, Winter Little Fish</sub>
+<sub>12A · Chibi winter outfit · Winter Little Fish</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/完整设定图_浏览预览.jpg"><img src="docs/previews/12b.webp" alt="DeepSeek-chan character sheet (Chibi winter outfit, Winter Little Fish 2)" width="100%"></a><br>
 <strong><a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/">DeepSeek-chan</a></strong><br>
-<sub>12B · Chibi winter outfit, Winter Little Fish 2</sub>
+<sub>12B · Chibi winter outfit · Winter Little Fish 2</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="设定图/13_GPT娘_Q版白紫龙娘/完整设定图_浏览预览.jpg"><img src="docs/previews/13.webp" alt="GPT-chan character sheet (Chibi white-and-purple dragon girl)" width="100%"></a><br>
 <strong><a href="设定图/13_GPT娘_Q版白紫龙娘/">GPT-chan</a></strong><br>
-<sub>13 · Chibi white-and-purple dragon girl</sub>
+<sub>13 · Chibi white-and-purple dragon girl · Standalone assets</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="设定图/14_DeepSeek娘_Claude工牌工作服/完整设定图_浏览预览.jpg"><img src="docs/previews/14.webp" alt="DeepSeek-chan character sheet (Workwear with a Claude badge)" width="100%"></a><br>
 <strong><a href="设定图/14_DeepSeek娘_Claude工牌工作服/">DeepSeek-chan</a></strong><br>
-<sub>14 · Workwear with a Claude badge</sub>
+<sub>14 · Workwear with a Claude badge · Standalone assets</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/15_MiMo兔娘_甶丶_机能外套/完整设定图_浏览预览.jpg"><img src="docs/previews/15.webp" alt="MiMo Bunny-chan character sheet (Techwear jacket)" width="100%"></a><br>
+<a href="设定图/15_MiMo兔娘_甶丶_机能外套/完整设定图_浏览预览.jpg"><img src="docs/previews/15.webp" alt="MiMo Bunny-chan character sheet (Techwear jacket by @甶丶)" width="100%"></a><br>
 <strong><a href="设定图/15_MiMo兔娘_甶丶_机能外套/">MiMo Bunny-chan</a></strong><br>
-<sub>15 · Techwear jacket · @甶丶</sub>
+<sub>15 · Techwear jacket · @甶丶 · Standalone assets</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="设定图/16_MiMo兔娘_Immyxxr_女仆装/完整设定图_浏览预览.jpg"><img src="docs/previews/16.webp" alt="MiMo Bunny-chan character sheet (Maid outfit)" width="100%"></a><br>
+<a href="设定图/16_MiMo兔娘_Immyxxr_女仆装/完整设定图_浏览预览.jpg"><img src="docs/previews/16.webp" alt="MiMo Bunny-chan character sheet (Maid outfit by @Immyxxr)" width="100%"></a><br>
 <strong><a href="设定图/16_MiMo兔娘_Immyxxr_女仆装/">MiMo Bunny-chan</a></strong><br>
-<sub>16 · Maid outfit · @Immyxxr</sub>
+<sub>16 · Maid outfit · @Immyxxr · Standalone assets</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/17_LongCat娘_美团龙猫_现代外套/完整设定图_浏览预览.jpg"><img src="docs/previews/17.webp" alt="LongCat-chan character sheet (Modern coat)" width="100%"></a><br>
+<a href="设定图/17_LongCat娘_美团龙猫_现代外套/完整设定图_浏览预览.jpg"><img src="docs/previews/17.webp" alt="LongCat-chan character sheet (Modern coat by @甶丶)" width="100%"></a><br>
 <strong><a href="设定图/17_LongCat娘_美团龙猫_现代外套/">LongCat-chan</a></strong><br>
-<sub>17 · Modern coat · @甶丶</sub>
+<sub>17 · Modern coat · @甶丶 · Standalone assets</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="设定图/18_Mistral娘_法棍猫猫/完整设定图_浏览预览.jpg"><img src="docs/previews/18.webp" alt="Mistral-chan character sheet (Baguette catgirl)" width="100%"></a><br>
 <strong><a href="设定图/18_Mistral娘_法棍猫猫/">Mistral-chan</a></strong><br>
-<sub>18 · Baguette catgirl</sub>
+<sub>18 · Baguette catgirl · Standalone assets</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="设定图/19_Muse娘_Meta_AI/完整设定图_浏览预览.jpg"><img src="docs/previews/19.webp" alt="Muse-chan character sheet (Meta AI)" width="100%"></a><br>
 <strong><a href="设定图/19_Muse娘_Meta_AI/">Muse-chan</a></strong><br>
-<sub>19 · Meta AI</sub>
+<sub>19 · Meta AI · Standalone assets</sub>
 </td>
 </tr>
 </table>
+
+## Assets and Workflow
+
+For single-view illustrations such as Qwen-chan, an image model inferred the side and back views from the visible design. For entries with an existing turnaround, each view referenced its corresponding source angle. New expressions and hidden details were also inferred.
+
+![Workflow overview for Qwen-chan: from single-view original artwork to 4 asset sections and a 1:1 native-pixel landscape master sheet](docs/workflow-qwen.webp)
+
+[Qwen original artwork](参考原图/05_通义千问娘_Qwen/原图_立绘_全身.jpg) · [Qwen sheet by section](设定图/05_通义千问娘_Qwen/便于查看/) · [Full-resolution tiles](设定图/05_通义千问娘_Qwen/原图切片/)
+
+Each sheet assembles 22 assets: 3 turnaround views, 8 expressions, 4 outfit pieces, and 7 props and accessories. The repository stores web previews, section views, and 4 full-resolution tiles; full-size masters stay in the local production workspace. Entries 13–19 include standalone assets and can be rebuilt and verified locally with Pillow:
+
+```bash
+pip install Pillow
+python scripts/compose_landscape.py "设定图/13_GPT娘_Q版白紫龙娘"
+python scripts/verify_board.py "设定图/13_GPT娘_Q版白紫龙娘"
+python scripts/make_viewable.py "设定图/13_GPT娘_Q版白紫龙娘"
+python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
+```
+
+<details>
+<summary>Sheet specifications (all 19 entries)</summary>
+
+| Entry | Character | Brand | Assets | Master dimensions (px) | Aspect ratio | Standalone assets |
+| --- | --- | --- | ---: | --- | --- | --- |
+| 01 | [Zhipu GLM-chan (wide-eared fox girl)](设定图/01_智谱GLM娘_阔耳狐娘/) | Zhipu AI / GLM | 22 | 13,366 × 7,572 | 1.77 : 1 | Local master only |
+| 02 | [GPT-chan (white dragon girl)](设定图/02_GPT娘_白龙娘/) | OpenAI | 22 | 14,388 × 8,152 | 1.77 : 1 | Local master only |
+| 03 | [DeepSeek-chan (whale girl)](设定图/03_DeepSeek娘_鲸鱼娘/) | DeepSeek | 22 | 11,700 × 8,008 | 1.46 : 1 | Local master only |
+| 04 | [ERNIE Bot-chan (blue-haired wheelchair user)](设定图/04_文心一言娘/) | Baidu | 22 | 11,700 × 7,956 | 1.47 : 1 | Local master only |
+| 05 | [Qwen-chan](设定图/05_通义千问娘_Qwen/) | Alibaba | 22 | 15,536 × 7,954 | 1.95 : 1 | Local master only |
+| 06 | [Kimi-chan](设定图/06_Kimi娘_Moonshot/) | Moonshot AI | 22 | 14,829 × 7,655 | 1.94 : 1 | Local master only |
+| 07 | [Doubao Seed-chan (high purple ponytail)](设定图/07_豆包Seed娘/) | ByteDance | 22 | 11,556 × 7,956 | 1.45 : 1 | Local master only |
+| 08 | [MiniMax-chan (Hailuo AI)](设定图/08_MiniMax娘_海螺AI/) | MiniMax | 22 | 12,652 × 7,935 | 1.59 : 1 | Local master only |
+| 09 | [Grok-chan (blonde vampire)](设定图/09_Grok娘_xAI/) | xAI | 22 | 14,619 × 7,953 | 1.84 : 1 | Revisions & [variant](设定图/09_Grok娘_xAI/腿环露肤版/) |
+| 10 | [Gemini-chan (four-point stars and cat ears)](设定图/10_Gemini娘/) | Google | 22 | 16,152 × 7,648 | 2.11 : 1 | Local master only |
+| 11 | [Claude-chan (orange hair and chrysanthemum motifs)](设定图/11_Claude娘_Anthropic/) | Anthropic | 22 | 10,596 × 7,698 | 1.38 : 1 | Local master only |
+| 12 | [DeepSeek-chan (chibi winter outfits)](设定图/12_DeepSeek娘_Q版冬装/) | DeepSeek | 44 (2 sheets × 22) | 11,700 × 7,052 / 11,700 × 7,261 | 1.66 : 1 / 1.61 : 1 | Local master only |
+| 13 | [GPT-chan (chibi white-and-purple dragon girl)](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 | Included |
+| 14 | [DeepSeek-chan (workwear with a Claude badge)](设定图/14_DeepSeek娘_Claude工牌工作服/) | DeepSeek | 22 | 13,366 × 7,348 | 1.82 : 1 | Included |
+| 15 | [MiMo Bunny-chan (techwear jacket by @甶丶)](设定图/15_MiMo兔娘_甶丶_机能外套/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
+| 16 | [MiMo Bunny-chan (maid outfit by @Immyxxr)](设定图/16_MiMo兔娘_Immyxxr_女仆装/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
+| 17 | [LongCat-chan (modern coat by @甶丶)](设定图/17_LongCat娘_美团龙猫_现代外套/) | Meituan / LongCat | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
+| 18 | [Mistral-chan (baguette catgirl)](设定图/18_Mistral娘_法棍猫猫/) | Mistral AI | 22 | 13,348 × 8,712 | 1.53 : 1 | Included |
+| 19 | [Muse-chan](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 22 | 13,348 × 8,712 | 1.53 : 1 | Included |
+
+Entry 12 includes two sheets with 22 assets each: [Winter Little Fish](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/) and [Winter Little Fish 2](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/).
+
+</details>
 
 ## Star History
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/star-history-dark.svg">
-  <img src="docs/star-history.svg" alt="Cumulative GitHub stars from October 8 to November 21, 2026" width="100%">
+  <img src="docs/star-history.svg" alt="Auto-updated cumulative repository star history chart" width="100%">
 </picture>
 
-The curve tracks cumulative stars by UTC date through November 21, 2026. October 20 had the most stars in a single day, with 191.
+Automatically updated daily via [GitHub Actions](.github/workflows/update-star-history.yml) using the [GitHub Stargazers API](https://docs.github.com/en/rest/activity/starring#list-stargazers), plotting cumulative UTC growth and daily gains in both light and dark themes. [Daily data](docs/star-history.json) · [Chart generator](scripts/update_star_history.py)
 
-The snapshot includes 642 timestamped stars, matching the repository total at collection time. The curve counts stars still present when the snapshot was taken and shows the last day up to that time. [Daily data](docs/star-history.json) · [GitHub stargazers API](https://docs.github.com/en/rest/activity/starring#list-stargazers)
+Thanks to [@scarletkc](https://github.com/scarletkc) for sharing the collection on [X](https://x.com/ScarletKc/status/2112406550186967218) and helping correct the source record in [#7](https://github.com/lmy414/ai-chan-sheets/issues/7).
 
-Thanks to @scarletkc for sharing the collection on X and helping correct the source credits. [X post](https://x.com/ScarletKc/status/2112406550186967218) · [Issue #7](https://github.com/lmy414/ai-chan-sheets/issues/7)
+## Contributing
 
-## Assets and Workflow
+To report detail errors, attribution corrections, or character suggestions, open an [Issue](https://github.com/lmy414/ai-chan-sheets/issues) or submit a Pull Request. Thanks to [@juanhanyu](https://github.com/juanhanyu) for contributing the Grok-chan exposed-thigh variant in [#9](https://github.com/lmy414/ai-chan-sheets/pull/9).
 
-The original Qwen artwork shows only the front view. The image model inferred the side and back views from the visible design. For entries with an existing turnaround, each view used its corresponding source image as a reference. New expressions and hidden details were also inferred.
+## Documentation
 
-[Qwen original artwork](参考原图/05_通义千问娘_Qwen/原图_立绘_全身.jpg) · [Qwen sheet by section](设定图/05_通义千问娘_Qwen/便于查看/) · [Full-resolution tiles](设定图/05_通义千问娘_Qwen/原图切片/)
-
-Each sheet assembles 22 assets. These include three character views, eight expressions, four outfit assets, and seven props and accessories. Each asset is placed at its original pixel size and verified byte for byte after assembly. The repository includes a web preview, images of individual sections, and four full-resolution tiles per sheet. The full-size masters are kept in the production workspace. Entries 13–19 also include the individual assets needed to rebuild their masters with the scripts.
-
-[Original reference artwork](参考原图/) · [Production workflow (Chinese)](docs/生图流程.md) · [Assembly, tiling, and verification scripts](scripts/README.md)
-
-<details>
-<summary>Sheet specifications</summary>
-
-| Entry | Character | Brand | Assets | Master dimensions (px) | Aspect ratio |
-| --- | --- | --- | ---: | --- | --- |
-| 01 | [Zhipu GLM-chan (wide-eared fox girl)](设定图/01_智谱GLM娘_阔耳狐娘/) | Zhipu AI / GLM | 22 | 13,366 × 7,572 | 1.77 : 1 |
-| 02 | [GPT-chan (white dragon girl)](设定图/02_GPT娘_白龙娘/) | OpenAI | 22 | 14,388 × 8,152 | 1.77 : 1 |
-| 03 | [DeepSeek-chan (whale girl)](设定图/03_DeepSeek娘_鲸鱼娘/) | DeepSeek | 22 | 11,700 × 8,008 | 1.46 : 1 |
-| 04 | [ERNIE Bot-chan (blue-haired wheelchair user)](设定图/04_文心一言娘/) | Baidu | 22 | 11,700 × 7,956 | 1.47 : 1 |
-| 05 | [Qwen-chan](设定图/05_通义千问娘_Qwen/) | Alibaba | 22 | 15,536 × 7,954 | 1.95 : 1 |
-| 06 | [Kimi-chan](设定图/06_Kimi娘_Moonshot/) | Moonshot AI | 22 | 14,829 × 7,655 | 1.94 : 1 |
-| 07 | [Doubao Seed-chan (high purple ponytail)](设定图/07_豆包Seed娘/) | ByteDance | 22 | 11,556 × 7,956 | 1.45 : 1 |
-| 08 | [MiniMax-chan (Hailuo AI)](设定图/08_MiniMax娘_海螺AI/) | MiniMax | 22 | 12,652 × 7,935 | 1.59 : 1 |
-| 09 | [Grok-chan (blonde vampire)](设定图/09_Grok娘_xAI/) | xAI | 22 | 14,619 × 7,953 | 1.84 : 1 |
-| 10 | [Gemini-chan (four-point stars and cat ears)](设定图/10_Gemini娘/) | Google | 22 | 16,152 × 7,648 | 2.11 : 1 |
-| 11 | [Claude-chan (orange hair and chrysanthemum motifs)](设定图/11_Claude娘_Anthropic/) | Anthropic | 22 | 10,596 × 7,698 | 1.38 : 1 |
-| 12 | [DeepSeek-chan (chibi winter outfits)](设定图/12_DeepSeek娘_Q版冬装/) | DeepSeek | 44 (2 sheets × 22) | 11,700 × 7,052 / 11,700 × 7,261 | 1.66 : 1 / 1.61 : 1 |
-| 13 | [GPT-chan (chibi white-and-purple dragon girl)](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 |
-| 14 | [DeepSeek-chan (workwear with a Claude badge)](设定图/14_DeepSeek娘_Claude工牌工作服/) | DeepSeek | 22 | 13,366 × 7,348 | 1.82 : 1 |
-| 15 | [MiMo Bunny-chan (techwear jacket by @甶丶)](设定图/15_MiMo兔娘_甶丶_机能外套/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 |
-| 16 | [MiMo Bunny-chan (maid outfit by @Immyxxr)](设定图/16_MiMo兔娘_Immyxxr_女仆装/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 |
-| 17 | [LongCat-chan (modern coat by @甶丶)](设定图/17_LongCat娘_美团龙猫_现代外套/) | Meituan / LongCat | 22 | 11,092 × 6,842 | 1.62 : 1 |
-| 18 | [Mistral-chan (baguette catgirl)](设定图/18_Mistral娘_法棍猫猫/) | Mistral AI | 22 | 13,348 × 8,712 | 1.53 : 1 |
-| 19 | [Muse-chan](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 22 | 13,348 × 8,712 | 1.53 : 1 |
-
-Entry 12 includes two sheets with 22 assets each. [Winter Little Fish](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/) · [Winter Little Fish 2](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/)
-
-</details>
+| Document / Directory | Description |
+| --- | --- |
+| [Original reference artwork](参考原图/) | Source illustrations and provenance verification records by entry. |
+| [Production workflow (Chinese)](docs/生图流程.md) | End-to-end sheet production workflow, prompt structure, and troubleshooting. |
+| [Scripts reference (Chinese)](scripts/README.md) | Prompt template, 1:1 assembly, slicing, verification, and star-history chart scripts. |
+| [Rights and permissions (Chinese)](版权与授权.md) | Entry-by-entry attribution, source pages, and license status. |
+| [License](LICENSE) | Full CC BY-NC-SA 4.0 license text and scope. |
 
 ## Credits and License
 
-Most of the original character designs and illustrations come from ZipZipPipe (胖次狐). [Bilibili profile](https://space.bilibili.com/4168597)
+Most original character designs and illustrations come from [ZipZipPipe (胖次狐)](https://space.bilibili.com/4168597). Original artists for entries 12–14 are uncredited on their source pages. Entries 15 and 17 credit @甶丶, entry 16 credits @Immyxxr, and entry 19's work page credits Bilibili user 识知不失智.
 
-The original artists for entries 12–14 are uncredited on the source pages. Entries 15 and 17 credit @甶丶, and entry 16 credits @Immyxxr. The work page for entry 19 credits its artwork to Bilibili user 识知不失智.
-
-This repository's additions are licensed under CC BY-NC-SA 4.0. The license requires attribution and noncommercial use, with shared adaptations under the same terms. The original artwork remains subject to its respective rights and permissions. [License](LICENSE) · [Rights and permissions by entry (Chinese)](版权与授权.md)
+This repository's additions are licensed under [CC BY-NC-SA 4.0](LICENSE) (attribution, noncommercial, share-alike). Original artwork remains subject to its respective rights and permissions; see [Rights and permissions by entry (Chinese)](版权与授权.md). Original artists or rights holders may open an Issue for immediate removal.

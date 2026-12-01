@@ -1,49 +1,130 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="760" height="382" viewBox="0 0 760 382" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="396" viewBox="0 0 840 396" role="img" aria-labelledby="title desc">
   <title id="title">AI 娘设定图集 · Star 曲线</title>
-  <desc id="desc">按 UTC 日期累计，2026 年 10 月 8 日至 11 月 21 日。快照包含 642 条带时间戳的 Star 记录，10 月 20 日的 191 条为单日最多。</desc>
+  <desc id="desc">按 UTC 日期累计，2026-10-08 至 2026-12-01。共 891 个 Star，单日最高为 2026-10-20（+189）。</desc>
   <defs>
-    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#211a34"/><stop offset="1" stop-color="#171425"/>
-    </linearGradient>
-    <linearGradient id="area" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#c8a3ff" stop-opacity=".36"/><stop offset="1" stop-color="#c8a3ff" stop-opacity=".03"/>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="838" height="394" rx="14"/>
+    </clipPath>
+    <linearGradient id="area-fill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.01"/>
     </linearGradient>
   </defs>
-  <rect x=".5" y=".5" width="759" height="381" rx="22" fill="url(#card)" stroke="#44375c"/>
-  <g font-family="system-ui, Segoe UI, sans-serif" font-variant-numeric="tabular-nums">
-    <path d="M43 26l2.7 7.3L53 36l-7.3 2.7L43 46l-2.7-7.3L33 36l7.3-2.7z" fill="#c7a4ff"/>
-    <text x="63" y="42" font-size="17" letter-spacing="2.4" font-weight="650" fill="#c4b4de">STAR HISTORY</text>
-    <text x="32" y="100" font-size="53" letter-spacing="-2" font-weight="760" fill="#f6eeff">642</text>
-    <text x="135" y="97" font-size="16" letter-spacing="1.2" font-weight="650" fill="#c4b4de">STARS IN SNAPSHOT</text>
-    <text x="725" y="46" text-anchor="end" font-size="22" font-weight="690" fill="#f6eeff">OCT – NOV 2026</text>
-    <text x="725" y="73" text-anchor="end" font-size="16" letter-spacing="1.1" fill="#c4b4de">DAILY · UTC</text>
-    <g fill="#c4b4de" font-size="17">
-    <path d="M67 321.00H709" stroke="#3c3250"/>
-    <text x="54" y="327.00" text-anchor="end">0</text>
-    <path d="M67 275.00H709" stroke="#3c3250"/>
-    <text x="54" y="281.00" text-anchor="end">200</text>
-    <path d="M67 229.00H709" stroke="#3c3250"/>
-    <text x="54" y="235.00" text-anchor="end">400</text>
-    <path d="M67 183.00H709" stroke="#3c3250"/>
-    <text x="54" y="189.00" text-anchor="end">600</text>
-    <path d="M67 137.00H709" stroke="#3c3250"/>
-    <text x="54" y="143.00" text-anchor="end">800</text>
-    <text x="67.00" y="354" text-anchor="start">10/08</text>
-    <text x="169.14" y="354" text-anchor="middle">10/15</text>
-    <text x="271.27" y="354" text-anchor="middle">10/22</text>
-    <text x="373.41" y="354" text-anchor="middle">10/29</text>
-    <text x="475.55" y="354" text-anchor="middle">11/05</text>
-    <text x="577.68" y="354" text-anchor="middle">11/12</text>
-    <text x="709.00" y="354" text-anchor="end">11/21</text>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="840" height="396" fill="#0d1117"/>
+    <rect x="0" y="0" width="840" height="96" fill="#161b22"/>
+    <line x1="0" y1="96" x2="840" y2="96" stroke="#21262d" stroke-width="1"/>
+  </g>
+  <rect x="0.75" y="0.75" width="838.5" height="394.5" rx="14" fill="none" stroke="#30363d" stroke-width="1.5"/>
+
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-variant-numeric="tabular-nums">
+    <!-- Header left -->
+    <path d="M34 25l2.2 5.8L42 33l-5.8 2.2L34 41l-2.2-5.8L26 33l5.8-2.2z" fill="#a78bfa"/>
+    <text x="50" y="38" font-size="13" font-weight="650" letter-spacing="1.6" fill="#8b949e">STAR HISTORY</text>
+    <text x="28" y="79" font-size="38" font-weight="750" letter-spacing="-1.2" fill="#f0f6fc">891</text>
+    <rect x="109" y="53" width="84" height="24" rx="12" fill="#261f3d"/>
+    <text x="151" y="69.5" text-anchor="middle" font-size="12.5" font-weight="650" fill="#c4b5fd">7D +190</text>
+
+    <!-- Header right metadata -->
+    <text x="812" y="38" text-anchor="end" font-size="13" font-weight="600" fill="#f0f6fc">lmy414/ai-chan-sheets</text>
+    <text x="812" y="60" text-anchor="end" font-size="12.5" fill="#8b949e">2026-10-08 – 2026-12-01 · UTC</text>
+    <text x="812" y="79" text-anchor="end" font-size="12" fill="#8b949e">Peak day: 2026-10-20 (+189) · Bars show daily gain</text>
+
+    <!-- Axes & grid -->
+    <g fill="#8b949e" font-size="12.5">
+    <line x1="68" y1="326.00" x2="774" y2="326.00" stroke="#21262d"/>
+    <text x="56" y="330.50" text-anchor="end">0</text>
+    <line x1="68" y1="287.20" x2="774" y2="287.20" stroke="#21262d" stroke-dasharray="3 4"/>
+    <text x="56" y="291.70" text-anchor="end">200</text>
+    <line x1="68" y1="248.40" x2="774" y2="248.40" stroke="#21262d" stroke-dasharray="3 4"/>
+    <text x="56" y="252.90" text-anchor="end">400</text>
+    <line x1="68" y1="209.60" x2="774" y2="209.60" stroke="#21262d" stroke-dasharray="3 4"/>
+    <text x="56" y="214.10" text-anchor="end">600</text>
+    <line x1="68" y1="170.80" x2="774" y2="170.80" stroke="#21262d" stroke-dasharray="3 4"/>
+    <text x="56" y="175.30" text-anchor="end">800</text>
+    <line x1="68" y1="132.00" x2="774" y2="132.00" stroke="#21262d" stroke-dasharray="3 4"/>
+    <text x="56" y="136.50" text-anchor="end">1,000</text>
+    <text x="68.00" y="352" text-anchor="start">10/08</text>
+    <text x="185.67" y="352" text-anchor="middle">10/17</text>
+    <text x="303.33" y="352" text-anchor="middle">10/26</text>
+    <text x="421.00" y="352" text-anchor="middle">11/04</text>
+    <text x="538.67" y="352" text-anchor="middle">11/13</text>
+    <text x="656.33" y="352" text-anchor="middle">11/22</text>
+    <text x="774.00" y="352" text-anchor="end">12/01</text>
     </g>
-    <path d="M67.00 321.00 L81.59 321.00 L96.18 321.00 L110.77 320.77 L125.36 320.77 L139.95 320.54 L154.55 320.54 L169.14 320.54 L183.73 320.31 L198.32 320.08 L212.91 319.85 L227.50 319.62 L242.09 275.69 L256.68 263.04 L271.27 257.98 L285.86 254.30 L300.45 250.39 L315.05 246.71 L329.64 241.19 L344.23 238.89 L358.82 235.67 L373.41 233.37 L388.00 230.61 L402.59 226.70 L417.18 224.86 L431.77 223.25 L446.36 220.26 L460.95 217.27 L475.55 214.05 L490.14 210.83 L504.73 208.30 L519.32 204.85 L533.91 202.09 L548.50 200.94 L563.09 198.87 L577.68 195.88 L592.27 191.51 L606.86 190.36 L621.45 186.45 L636.05 184.38 L650.64 181.62 L665.23 179.55 L679.82 178.17 L694.41 173.34 L709.00 173.34 L709 321H67Z" fill="url(#area)"/>
-    <path d="M67.00 321.00 L81.59 321.00 L96.18 321.00 L110.77 320.77 L125.36 320.77 L139.95 320.54 L154.55 320.54 L169.14 320.54 L183.73 320.31 L198.32 320.08 L212.91 319.85 L227.50 319.62 L242.09 275.69 L256.68 263.04 L271.27 257.98 L285.86 254.30 L300.45 250.39 L315.05 246.71 L329.64 241.19 L344.23 238.89 L358.82 235.67 L373.41 233.37 L388.00 230.61 L402.59 226.70 L417.18 224.86 L431.77 223.25 L446.36 220.26 L460.95 217.27 L475.55 214.05 L490.14 210.83 L504.73 208.30 L519.32 204.85 L533.91 202.09 L548.50 200.94 L563.09 198.87 L577.68 195.88 L592.27 191.51 L606.86 190.36 L621.45 186.45 L636.05 184.38 L650.64 181.62 L665.23 179.55 L679.82 178.17 L694.41 173.34 L709.00 173.34" fill="none" stroke="#c7a4ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <path d="M242.09 275.69V321" stroke="#c7a4ff" stroke-opacity=".46" stroke-dasharray="3 4"/>
-    <path d="M222.00 187h12L242.09 275.69" fill="none" stroke="#c7a4ff" stroke-opacity=".65" stroke-width="1.4"/>
-    <rect x="79.00" y="169" width="143" height="36" rx="18" fill="#35254e"/>
-    <text x="150.50" y="193" text-anchor="middle" fill="#c7a4ff" font-size="17" font-weight="720">OCT 20  +191</text>
-    <circle cx="242.09" cy="275.69" r="4.8" fill="#211a34" stroke="#c7a4ff" stroke-width="2.6"/>
-    <circle cx="709" cy="173.34" r="11" fill="#c7a4ff" opacity=".17"/>
-    <circle cx="709" cy="173.34" r="5.7" fill="#211a34" stroke="#c7a4ff" stroke-width="3"/>
+
+    <!-- Daily gain subtle bars -->
+    <g fill="#4c3d7a" opacity="0.48">
+      <rect x="103.72" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="129.87" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="169.09" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="182.17" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="195.24" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="208.31" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="221.39" y="271.68" width="7.00" height="54.32" rx="1.2"/>
+      <rect x="234.46" y="310.19" width="7.00" height="15.81" rx="1.2"/>
+      <rect x="247.54" y="319.68" width="7.00" height="6.32" rx="1.2"/>
+      <rect x="260.61" y="321.40" width="7.00" height="4.60" rx="1.2"/>
+      <rect x="273.69" y="321.11" width="7.00" height="4.89" rx="1.2"/>
+      <rect x="286.76" y="321.40" width="7.00" height="4.60" rx="1.2"/>
+      <rect x="299.83" y="319.10" width="7.00" height="6.90" rx="1.2"/>
+      <rect x="312.91" y="323.13" width="7.00" height="2.87" rx="1.2"/>
+      <rect x="325.98" y="321.98" width="7.00" height="4.02" rx="1.2"/>
+      <rect x="339.06" y="323.13" width="7.00" height="2.87" rx="1.2"/>
+      <rect x="352.13" y="322.55" width="7.00" height="3.45" rx="1.2"/>
+      <rect x="365.20" y="321.11" width="7.00" height="4.89" rx="1.2"/>
+      <rect x="378.28" y="323.70" width="7.00" height="2.30" rx="1.2"/>
+      <rect x="391.35" y="323.99" width="7.00" height="2.01" rx="1.2"/>
+      <rect x="404.43" y="322.26" width="7.00" height="3.74" rx="1.2"/>
+      <rect x="417.50" y="322.26" width="7.00" height="3.74" rx="1.2"/>
+      <rect x="430.57" y="321.98" width="7.00" height="4.02" rx="1.2"/>
+      <rect x="443.65" y="321.98" width="7.00" height="4.02" rx="1.2"/>
+      <rect x="456.72" y="322.84" width="7.00" height="3.16" rx="1.2"/>
+      <rect x="469.80" y="321.69" width="7.00" height="4.31" rx="1.2"/>
+      <rect x="482.87" y="322.55" width="7.00" height="3.45" rx="1.2"/>
+      <rect x="495.94" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="509.02" y="323.41" width="7.00" height="2.59" rx="1.2"/>
+      <rect x="522.09" y="322.26" width="7.00" height="3.74" rx="1.2"/>
+      <rect x="535.17" y="320.83" width="7.00" height="5.17" rx="1.2"/>
+      <rect x="548.24" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="561.31" y="321.11" width="7.00" height="4.89" rx="1.2"/>
+      <rect x="574.39" y="323.41" width="7.00" height="2.59" rx="1.2"/>
+      <rect x="587.46" y="322.55" width="7.00" height="3.45" rx="1.2"/>
+      <rect x="600.54" y="323.41" width="7.00" height="2.59" rx="1.2"/>
+      <rect x="613.61" y="324.00" width="7.00" height="2.00" rx="1.2"/>
+      <rect x="626.69" y="319.96" width="7.00" height="6.04" rx="1.2"/>
+      <rect x="639.76" y="321.11" width="7.00" height="4.89" rx="1.2"/>
+      <rect x="652.83" y="323.13" width="7.00" height="2.87" rx="1.2"/>
+      <rect x="665.91" y="319.96" width="7.00" height="6.04" rx="1.2"/>
+      <rect x="678.98" y="321.98" width="7.00" height="4.02" rx="1.2"/>
+      <rect x="692.06" y="320.25" width="7.00" height="5.75" rx="1.2"/>
+      <rect x="705.13" y="318.53" width="7.00" height="7.47" rx="1.2"/>
+      <rect x="718.20" y="315.94" width="7.00" height="10.06" rx="1.2"/>
+      <rect x="731.28" y="320.83" width="7.00" height="5.17" rx="1.2"/>
+      <rect x="744.35" y="320.83" width="7.00" height="5.17" rx="1.2"/>
+      <rect x="757.43" y="310.48" width="7.00" height="15.52" rx="1.2"/>
+      <rect x="770.50" y="320.54" width="7.00" height="5.46" rx="1.2"/>
+    </g>
+
+    <!-- Cumulative area & smooth curve -->
+    <path d="M68.00 326.00 C72.36 326.00 76.72 326.00 81.07 326.00 C85.43 326.00 89.79 326.00 94.15 326.00 C98.51 326.00 102.86 325.81 107.22 325.81 C111.58 325.81 115.94 325.81 120.30 325.81 C124.65 325.81 129.01 325.61 133.37 325.61 C137.73 325.61 142.09 325.61 146.44 325.61 C150.80 325.61 155.16 325.61 159.52 325.61 C163.88 325.61 168.23 325.48 172.59 325.42 C176.95 325.35 181.31 325.29 185.67 325.22 C190.02 325.16 194.38 325.09 198.74 325.03 C203.10 324.97 207.46 324.96 211.81 324.84 C216.17 324.71 220.53 293.68 224.89 288.17 C229.25 282.66 233.60 279.53 237.96 277.50 C242.32 275.47 246.68 274.43 251.04 273.23 C255.40 272.03 259.75 271.19 264.11 270.13 C268.47 269.06 272.83 267.90 277.19 266.83 C281.54 265.76 285.90 264.97 290.26 263.73 C294.62 262.48 298.98 259.98 303.33 259.07 C307.69 258.16 312.05 257.88 316.41 257.13 C320.77 256.38 325.12 255.17 329.48 254.41 C333.84 253.66 338.20 253.18 342.56 252.47 C346.91 251.77 351.27 251.06 355.63 250.15 C359.99 249.24 364.35 247.55 368.70 246.85 C373.06 246.14 377.42 245.78 381.78 245.30 C386.14 244.81 390.49 244.53 394.85 243.94 C399.21 243.35 403.57 242.26 407.93 241.42 C412.28 240.58 416.64 239.77 421.00 238.89 C425.36 238.02 429.72 237.08 434.07 236.18 C438.43 235.27 442.79 234.26 447.15 233.46 C451.51 232.67 455.86 232.15 460.22 231.33 C464.58 230.51 468.94 229.28 473.30 228.42 C477.65 227.56 482.01 226.55 486.37 226.09 C490.73 225.63 495.09 225.54 499.44 225.12 C503.80 224.70 508.16 224.06 512.52 223.37 C516.88 222.69 521.23 221.83 525.59 220.85 C529.95 219.88 534.31 217.87 538.67 217.36 C543.02 216.85 547.38 216.89 551.74 216.39 C556.10 215.89 560.46 213.85 564.81 213.09 C569.17 212.33 573.53 212.01 577.89 211.35 C582.25 210.68 586.60 209.68 590.96 209.02 C595.32 208.35 599.68 207.74 604.04 207.27 C608.40 206.81 612.75 206.71 617.11 206.11 C621.47 205.50 625.83 203.25 630.19 202.03 C634.54 200.82 638.90 199.55 643.26 198.74 C647.62 197.92 651.98 197.67 656.33 196.80 C660.69 195.92 665.05 193.81 669.41 192.72 C673.77 191.64 678.12 191.07 682.48 190.01 C686.84 188.94 691.20 187.59 695.56 186.13 C699.91 184.66 704.27 183.01 708.63 181.08 C712.99 179.15 717.35 175.83 721.70 174.29 C726.06 172.75 730.42 171.96 734.78 170.80 C739.14 169.64 743.49 169.05 747.85 167.31 C752.21 165.56 756.57 158.65 760.93 156.83 C765.28 155.01 769.64 154.37 774.00 153.15 L774.00 326.00 L68.00 326.00 Z" fill="url(#area-fill)"/>
+    <path d="M68.00 326.00 C72.36 326.00 76.72 326.00 81.07 326.00 C85.43 326.00 89.79 326.00 94.15 326.00 C98.51 326.00 102.86 325.81 107.22 325.81 C111.58 325.81 115.94 325.81 120.30 325.81 C124.65 325.81 129.01 325.61 133.37 325.61 C137.73 325.61 142.09 325.61 146.44 325.61 C150.80 325.61 155.16 325.61 159.52 325.61 C163.88 325.61 168.23 325.48 172.59 325.42 C176.95 325.35 181.31 325.29 185.67 325.22 C190.02 325.16 194.38 325.09 198.74 325.03 C203.10 324.97 207.46 324.96 211.81 324.84 C216.17 324.71 220.53 293.68 224.89 288.17 C229.25 282.66 233.60 279.53 237.96 277.50 C242.32 275.47 246.68 274.43 251.04 273.23 C255.40 272.03 259.75 271.19 264.11 270.13 C268.47 269.06 272.83 267.90 277.19 266.83 C281.54 265.76 285.90 264.97 290.26 263.73 C294.62 262.48 298.98 259.98 303.33 259.07 C307.69 258.16 312.05 257.88 316.41 257.13 C320.77 256.38 325.12 255.17 329.48 254.41 C333.84 253.66 338.20 253.18 342.56 252.47 C346.91 251.77 351.27 251.06 355.63 250.15 C359.99 249.24 364.35 247.55 368.70 246.85 C373.06 246.14 377.42 245.78 381.78 245.30 C386.14 244.81 390.49 244.53 394.85 243.94 C399.21 243.35 403.57 242.26 407.93 241.42 C412.28 240.58 416.64 239.77 421.00 238.89 C425.36 238.02 429.72 237.08 434.07 236.18 C438.43 235.27 442.79 234.26 447.15 233.46 C451.51 232.67 455.86 232.15 460.22 231.33 C464.58 230.51 468.94 229.28 473.30 228.42 C477.65 227.56 482.01 226.55 486.37 226.09 C490.73 225.63 495.09 225.54 499.44 225.12 C503.80 224.70 508.16 224.06 512.52 223.37 C516.88 222.69 521.23 221.83 525.59 220.85 C529.95 219.88 534.31 217.87 538.67 217.36 C543.02 216.85 547.38 216.89 551.74 216.39 C556.10 215.89 560.46 213.85 564.81 213.09 C569.17 212.33 573.53 212.01 577.89 211.35 C582.25 210.68 586.60 209.68 590.96 209.02 C595.32 208.35 599.68 207.74 604.04 207.27 C608.40 206.81 612.75 206.71 617.11 206.11 C621.47 205.50 625.83 203.25 630.19 202.03 C634.54 200.82 638.90 199.55 643.26 198.74 C647.62 197.92 651.98 197.67 656.33 196.80 C660.69 195.92 665.05 193.81 669.41 192.72 C673.77 191.64 678.12 191.07 682.48 190.01 C686.84 188.94 691.20 187.59 695.56 186.13 C699.91 184.66 704.27 183.01 708.63 181.08 C712.99 179.15 717.35 175.83 721.70 174.29 C726.06 172.75 730.42 171.96 734.78 170.80 C739.14 169.64 743.49 169.05 747.85 167.31 C752.21 165.56 756.57 158.65 760.93 156.83 C765.28 155.01 769.64 154.37 774.00 153.15" fill="none" stroke="#a78bfa" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Peak marker & callout -->
+    <line x1="224.89" y1="288.17" x2="224.89" y2="326.00" stroke="#a78bfa" stroke-opacity="0.4" stroke-dasharray="2.5 3.5"/>
+    <path d="M202.89 263.17 L224.89 288.17" fill="none" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.2"/>
+    <rect x="84.89" y="250.17" width="118" height="26" rx="13" fill="#261f3d"/>
+    <text x="143.89" y="267.67" text-anchor="middle" font-size="12.5" font-weight="650" fill="#c4b5fd">Oct 20  +189</text>
+    <circle cx="224.89" cy="288.17" r="4.2" fill="#0d1117" stroke="#a78bfa" stroke-width="2.4"/>
+
+    <!-- Latest endpoint & value badge -->
+    <circle cx="774.00" cy="153.15" r="9.5" fill="#a78bfa" opacity="0.18"/>
+    <circle cx="774.00" cy="153.15" r="4.8" fill="#0d1117" stroke="#a78bfa" stroke-width="2.6"/>
+    <rect x="784.00" y="141.15" width="44" height="24" rx="6" fill="#8b5cf6"/>
+    <text x="806.25" y="157.35" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">891</text>
+
+    <!-- Footer note -->
+    <text x="68" y="380" font-size="11.5" fill="#8b949e">Auto-updated daily via GitHub Actions · Source: GitHub Stargazers API</text>
   </g>
 </svg>
