@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/lmy414/ai-chan-sheets/stargazers"><img src="https://img.shields.io/github/stars/lmy414/ai-chan-sheets?style=flat&color=5b45e0" alt="GitHub Stars" /></a>
-  <a href="#角色图鉴"><img src="https://img.shields.io/badge/条目-19_个_%C2%B7_20_套设定板-5b45e0?style=flat" alt="19 个条目 · 20 套设定板" /></a>
+  <a href="#角色图鉴"><img src="https://img.shields.io/badge/条目-19_个_%C2%B7_23_套设定板-5b45e0?style=flat" alt="19 个条目 · 23 套设定板" /></a>
   <a href="#素材与制作"><img src="https://img.shields.io/badge/拼板规范-1%3A1_原生像素-4f46e5?style=flat" alt="1:1 原生像素" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-555555?style=flat" alt="CC BY-NC-SA 4.0" /></a>
   <a href="https://蓝色大肥鱼.com"><img src="https://img.shields.io/badge/站点-蓝色大肥鱼.com-2563eb?style=flat" alt="蓝色大肥鱼.com" /></a>
@@ -32,16 +32,16 @@
 
 | 项 | 说明 |
 | --- | --- |
-| 收录规模 | 共 19 个角色条目、20 套主设定板，另含第 09 条 Grok 娘腿环露肤变体。 |
+| 收录规模 | 共 19 个角色条目、23 套完整设定板（含第 08 条 MiniMax 娘 3 套形态、第 12 条 2 套、第 19 条 Muse 娘 2 套形态），另含第 09 条 Grok 娘腿环露肤变体。 |
 | 素材结构 | 每套设定板固定包含 22 张独立素材：3 张三视图、8 张表情、4 件服装和 7 项道具饰品。 |
-| 像素保真 | 所有素材按原生像素 1:1 拼入横版母版，不缩放、不裁切。单板宽度为 10,596 px～16,152 px。 |
+| 像素保真 | 所有素材按原生像素 1:1 拼入横版母版，不缩放、不裁切。单板宽度为 10,596 px～16,152 px；新增形态采用新版 `compact` 紧致网格（11,300 × 7,090 px，素材填充率 70.7%），大幅压缩大片留白。 |
 | 独立核验 | 拼板后原地回裁校验，并由 `scripts/verify_board.py` 从磁盘重算尺寸、哈希、重叠与越界情况。 |
-| 交付内容 | 每套提供浏览预览、4 张分区查看图和 4 张 1:1 原像素切片。第 13～19 条与第 09 条修正另附独立素材，可用脚本重建母版。 |
+| 交付内容 | 每套提供浏览预览、4 张分区查看图和 4 张 1:1 原像素切片。第 13～19 条、第 08/19 条新增形态及第 09 条修正另附独立素材，可用脚本重建母版。 |
 | 版权边界 | 本仓库收录非商业二次创作，补全部分采用 CC BY-NC-SA 4.0 许可。原始立绘与角色形象权利归原作者所有。 |
 
 ## 角色图鉴
 
-收录 19 个条目、20 套设定板。点击缩略图查看浏览大图，点击角色名进入目录获取分区查看图、原像素切片和制作记录。
+收录 19 个条目、23 套设定板。点击缩略图查看浏览大图，点击角色名进入目录获取分区查看图、原像素切片和制作记录。
 
 <table width="100%">
 <tr>
@@ -87,9 +87,21 @@
 <sub>07 · 紫发高马尾</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/08_MiniMax娘_海螺AI/完整设定图_浏览预览.jpg"><img src="docs/previews/08.webp" alt="MiniMax 娘（海螺 AI）的横版设定图" width="100%"></a><br>
+<a href="设定图/08_MiniMax娘_海螺AI/完整设定图_浏览预览.jpg"><img src="docs/previews/08.webp" alt="MiniMax 娘（海螺 AI · 记者形态）的横版设定图" width="100%"></a><br>
 <strong><a href="设定图/08_MiniMax娘_海螺AI/">MiniMax 娘</a></strong><br>
-<sub>08 · 海螺 AI</sub>
+<sub>08 · 海螺 AI · 记者形态 · <a href="设定图/08_MiniMax娘_海螺AI/科幻导播形态/">科幻导播形态</a> · <a href="设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/">章鱼风衣形态</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="设定图/08_MiniMax娘_海螺AI/科幻导播形态/完整设定图_浏览预览.jpg"><img src="docs/previews/08b.webp" alt="MiniMax 娘（科幻导播形态 · @甶丶）的紧致横版设定板" width="100%"></a><br>
+<strong><a href="设定图/08_MiniMax娘_海螺AI/科幻导播形态/">MiniMax 娘 · 科幻导播形态</a></strong><br>
+<sub>08B · @甶丶 · 紧致版 · 含独立素材</sub>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/完整设定图_浏览预览.jpg"><img src="docs/previews/08c.webp" alt="MiniMax 娘（章鱼风衣形态）的紧致横版设定板" width="100%"></a><br>
+<strong><a href="设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/">MiniMax 娘 · 章鱼风衣形态</a></strong><br>
+<sub>08C · 章鱼风衣 · 紧致版 · 含独立素材</sub>
 </td>
 </tr>
 <tr>
@@ -159,10 +171,18 @@
 <sub>18 · 法棍猫猫 · 含独立素材</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/19_Muse娘_Meta_AI/完整设定图_浏览预览.jpg"><img src="docs/previews/19.webp" alt="Muse 娘（Meta AI）的横版设定图" width="100%"></a><br>
+<a href="设定图/19_Muse娘_Meta_AI/完整设定图_浏览预览.jpg"><img src="docs/previews/19.webp" alt="Muse 娘（Meta AI · 机能外套形态）的横版设定图" width="100%"></a><br>
 <strong><a href="设定图/19_Muse娘_Meta_AI/">Muse 娘</a></strong><br>
-<sub>19 · Meta AI · 含独立素材</sub>
+<sub>19 · Meta AI · 含独立素材 · <a href="设定图/19_Muse娘_Meta_AI/雪鸮居家形态/">雪鸮居家形态</a></sub>
 </td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="设定图/19_Muse娘_Meta_AI/雪鸮居家形态/完整设定图_浏览预览.jpg"><img src="docs/previews/19b.webp" alt="Muse 娘（Meta AI · 雪鸮居家形态）的紧致横版设定板" width="100%"></a><br>
+<strong><a href="设定图/19_Muse娘_Meta_AI/雪鸮居家形态/">Muse 娘 · 雪鸮居家形态</a></strong><br>
+<sub>19B · 雪鸮居家 · 紧致版 · 含独立素材</sub>
+</td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -196,7 +216,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 05 | [通义千问娘 Qwen](设定图/05_通义千问娘_Qwen/) | 阿里 | 22 | 15,536 × 7,954 | 1.95 : 1 | 仅本地工程 |
 | 06 | [Kimi 娘](设定图/06_Kimi娘_Moonshot/) | 月之暗面 Moonshot | 22 | 14,829 × 7,655 | 1.94 : 1 | 仅本地工程 |
 | 07 | [豆包 Seed 娘（紫发高马尾）](设定图/07_豆包Seed娘/) | 字节跳动 | 22 | 11,556 × 7,956 | 1.45 : 1 | 仅本地工程 |
-| 08 | [MiniMax 娘（海螺 AI）](设定图/08_MiniMax娘_海螺AI/) | MiniMax | 22 | 12,652 × 7,935 | 1.59 : 1 | 仅本地工程 |
+| 08 | [MiniMax 娘（海螺 AI · 3 套形态）](设定图/08_MiniMax娘_海螺AI/) | MiniMax | 66（3 套 × 22） | 12,652 × 7,935 / 11,300 × 7,090（[科幻导播](设定图/08_MiniMax娘_海螺AI/科幻导播形态/) · [章鱼风衣](设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/)） | 1.59 : 1 | 新增 2 套形态已收录 |
 | 09 | [Grok 娘（金发吸血鬼）](设定图/09_Grok娘_xAI/) | xAI | 22 | 14,619 × 7,953 | 1.84 : 1 | 含修正与[变体](设定图/09_Grok娘_xAI/腿环露肤版/) |
 | 10 | [Gemini 娘（四角星猫耳）](设定图/10_Gemini娘/) | Google | 22 | 16,152 × 7,648 | 2.11 : 1 | 仅本地工程 |
 | 11 | [Claude 娘（橘发与菊花纹）](设定图/11_Claude娘_Anthropic/) | Anthropic | 22 | 10,596 × 7,698 | 1.38 : 1 | 仅本地工程 |
@@ -207,7 +227,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 16 | [MiMo 兔娘（@Immyxxr · 女仆装）](设定图/16_MiMo兔娘_Immyxxr_女仆装/) | 小米 / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | 已收录 |
 | 17 | [LongCat 娘（美团龙猫 · 现代外套）](设定图/17_LongCat娘_美团龙猫_现代外套/) | 美团 / LongCat | 22 | 11,092 × 6,842 | 1.62 : 1 | 已收录 |
 | 18 | [Mistral 娘（法棍猫猫）](设定图/18_Mistral娘_法棍猫猫/) | Mistral AI | 22 | 13,348 × 8,712 | 1.53 : 1 | 已收录 |
-| 19 | [Muse 娘（Meta AI）](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 22 | 13,348 × 8,712 | 1.53 : 1 | 已收录 |
+| 19 | [Muse 娘（Meta AI · 2 套形态）](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 44（2 套 × 22） | 13,348 × 8,712 / 11,300 × 7,090（[雪鸮居家](设定图/19_Muse娘_Meta_AI/雪鸮居家形态/)） | 1.53 : 1 / 1.59 : 1 | 已收录 |
 
 第 12 条包含 [冬装小肥鱼](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/) 和 [冬装小肥鱼 2](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/)，每套各 22 张素材。
 
@@ -240,6 +260,6 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 
 ## 出处与授权
 
-角色形象与原始设定主要来自 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597)。第 12～14 条的原作者未标注；第 15、17 条署名 @甶丶，第 16 条署名 @Immyxxr。第 19 条作品页署名为 B 站“识知不失智”。
+角色形象与原始设定主要来自 [ZipZipPipe（胖次狐）](https://space.bilibili.com/4168597)。第 12～14 条的原作者未标注；第 08 条科幻导播形态与第 15、17 条署名 @甶丶，第 16 条署名 @Immyxxr。第 19 条初版作品页署名为 B 站“识知不失智”，第 08 条章鱼风衣形态与第 19 条雪鸮居家形态的附件原图作者未标注。
 
 本仓库收录非商业设定图补全，补全部分采用 [CC BY-NC-SA 4.0](LICENSE) 许可。各原作的权利状态和使用范围以 [版权与授权记录](版权与授权.md) 为准。原作者或权利方若认为收录内容不妥，请提 Issue，我们会立即删除。
