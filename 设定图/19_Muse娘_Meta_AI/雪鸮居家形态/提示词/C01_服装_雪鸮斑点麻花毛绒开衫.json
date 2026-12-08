@@ -1,0 +1,15 @@
+{
+  "id": "C01_服装_雪鸮斑点麻花毛绒开衫",
+  "group": "03_服装",
+  "label": "雪鸮斑点麻花毛绒开衫",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body oversized cream-white chunky cable-knit cardigan displayed open facing front, floating cleanly on pure white with no wearer. Faithfully preserve every detail from the reference: plush fluffy ivory feather-like fur collar around neck/shoulders, soft taupe-brown snowy-owl speckles across shoulders and outer sleeves, chunky vertical cable-knit braids, ribbed front placket with EXACTLY THREE (3) round warm-tan wooden buttons on viewer-LEFT placket (matching mid-chest, waist, pocket-top spacing; strictly 3 buttons total, NOT 4!), two large ribbed front patch pockets, and thick plush ivory fur trim wrapping both wide cuffs and the entire lower hem. No inner tee, no shorts.",
+  "inferred_details": true
+}

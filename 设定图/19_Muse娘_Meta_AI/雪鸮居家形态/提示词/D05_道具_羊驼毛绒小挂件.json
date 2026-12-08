@@ -1,0 +1,14 @@
+{
+  "id": "D05_道具_羊驼毛绒小挂件",
+  "group": "04_道具细节",
+  "label": "羊驼毛绒小挂件",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated prop study of ONLY the tiny fluffy cream-white alpaca/sheep plush keychain charm that hangs from the lantern in the reference. Chubby cloud-like fluffy cream-white wool fleece body, two tiny round ears, cute minimal tiny dark dot eyes and tiny muzzle, with a small antique-gold clasp ring at the top of its head. Pure solid white background, no lantern, no hand.",
+  "inferred_details": false
+}

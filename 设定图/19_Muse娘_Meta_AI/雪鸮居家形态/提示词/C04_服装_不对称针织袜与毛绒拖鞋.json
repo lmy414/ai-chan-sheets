@@ -1,0 +1,15 @@
+{
+  "id": "C04_服装_不对称针织袜与毛绒拖鞋",
+  "group": "03_服装",
+  "label": "不对称针织袜与毛绒拖鞋",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated matching legwear & footwear set on pure white showing the EXACT iconic asymmetry: a pair of cream-white vertically ribbed knit socks arranged side-by-side—viewer-LEFT sock slouched/scrunched loosely short, viewer-RIGHT sock standing tall and straight knee-high—directly above the matching pair of plush fluffy cream-white round-toe house slippers, each slipper displaying TWO warm-gold/tan round button eyes on its front vamp. No legs, no skin.",
+  "inferred_details": true
+}

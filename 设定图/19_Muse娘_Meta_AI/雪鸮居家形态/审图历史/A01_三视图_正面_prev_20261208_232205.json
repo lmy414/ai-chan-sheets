@@ -1,0 +1,54 @@
+{
+  "id": "A01_三视图_正面",
+  "group": "01_三视图",
+  "label": "正面",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x2560",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Use the supplied reference illustration for the EXACT SAME anime character Muse-chan (Snowy-Owl Cozy Loungewear form). CRITICAL BACKGROUND RULE: COMPLETELY IGNORE the solid black background in the reference image—render strictly on an OPAQUE PURE SOLID WHITE (#FFFFFF) background with clean crisp anime linework around her white hair and fur! Hair: fluffy messy shoulder-length wavy ivory-white bob with loose wispy curls and a couple of soft looped ahoge strands on top; ONE distinct slim cobalt-blue hair streak hanging beside HER LEFT cheek (viewer RIGHT in front view). Ears: ONE pair of tall pointed fluffy snowy-owl feather-tuft ears rising from top left and right of her head, ivory-white fur/feathers speckled with soft taupe-brown spots (no tail, exactly two ears). Glasses & hair clip: thin vintage gold wire-frame round glasses PUSHED UP AND RESTING ON HER FOREHEAD/HAIR between her ears (NOT worn over her eyes!); ONE vivid cobalt-blue (#0866FF) raised 3D infinity-symbol (∞) hair clip pinned on HER RIGHT temple/side hair (viewer LEFT in front view, right next to the viewer-left glasses temple!). Eyes: warm golden-amber eyes with gentle sleepy-cozy expression. Outerwear: cozy oversized mid-thigh cream-white chunky cable-knit cardigan worn open, featuring a plush fluffy ivory feather-like fur collar around the neck/shoulders, soft taupe-brown snowy-owl speckles scattered across the shoulders and upper/outer sleeves, thick vertical cable-knit braids along body and sleeves, ribbed front placket with THREE round warm-tan wooden buttons down HER RIGHT placket (viewer LEFT in front view), two large ribbed patch pockets near the lower front, and thick plush fluffy ivory fur trim wrapping both wide cuffs and the entire lower hem. Inner top & shorts: loose soft pale cream-beige crewneck lounge pullover tee underneath, paired with soft taupe-beige relaxed cuffed lounge shorts peeking beneath the cardigan. CRITICAL ASYMMETRIC SOCKS: cream-white vertically ribbed knit socks worn INTENTIONALLY ASYMMETRICALLY—on HER RIGHT leg (viewer LEFT in front view, viewer RIGHT in back view) the sock is slouched/scrunched down loosely around the ankle and lower calf; on HER LEFT leg (viewer RIGHT in front view, viewer LEFT in back view) the sock is pulled straight and smoothly all the way up to just below the knee! NEVER make both socks the same height! Slippers: cute plush fluffy cream-white alpaca/sheep-style round-toe house slippers, each slipper decorated on the front vamp with TWO neat round warm-gold/tan button eyes.\nClean, crisp 2D Japanese anime character reference illustration faithfully matching the linework, color palette, cel shading and proportions of the supplied reference art. Opaque pure solid white (#FFFFFF) background with no floor line, no cast shadow, no grid, no text, no letters, no watermark, no border, no callout lines. Draw strictly ONE centered requested asset with clean white margin on all four sides and zero cropping.\nOrthographic full-body STRICT FRONT VIEW character turnaround in a neutral relaxed straight standing pose on PURE WHITE background. BOTH HANDS MUST BE COMPLETELY EMPTY and relaxed gently away from the oversized cardigan sides—NO stack of folders/papers, NO glowing lantern, NO alpaca lantern charm! Head level facing straight forward, BOTH warm golden-amber eyes gently open with a soft cozy closed-mouth smile (showing both irises cleanly for standard front reference). Legs straight and parallel, both plush button-eyed slippers planted evenly on a level baseline. DOUBLE-CHECK ALL ASYMMETRY IN FRONT VIEW: blue ∞ hair clip is on viewer LEFT; gold round glasses are pushed up on her forehead hair; cobalt-blue hair streak is by her cheek on viewer RIGHT; three round wooden buttons are on viewer-LEFT placket; viewer-LEFT leg has the SLOUCHED/SCRUNCHED low sock; viewer-RIGHT leg has the PULLED-UP knee-high sock!",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:19:47.677992+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png": "7e1be4933deb0ff5e9431b596b10f3374e59fe78c83ae04e690c2a660f3c443b"
+  },
+  "finished_at": "2026-12-08T15:20:24.440809+00:00",
+  "elapsed_seconds": 36.763,
+  "output": "01_三视图/A01_三视图_正面.png",
+  "dimensions": [
+    1536,
+    2560
+  ],
+  "output_sha256": "6719d73aab664cac28235d19ab5ada4039b0ff5ff50792721104445e34d7b58d",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-sunburst",
+  "returned_settings": {
+    "size": "1536x2560",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 2370,
+    "input_tokens_details": {
+      "image_tokens": 1508,
+      "text_tokens": 862
+    },
+    "output_tokens": 2065,
+    "output_tokens_details": {
+      "image_tokens": 2065,
+      "text_tokens": 0
+    },
+    "total_tokens": 4435
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。",
+  "archived_reason": "修正开衫门襟木扣数量：原图 3 颗，v1 误画 4 颗"
+}

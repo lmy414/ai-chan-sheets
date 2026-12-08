@@ -1,0 +1,15 @@
+{
+  "id": "C02_服装_米白宽松居家打底衫",
+  "group": "03_服装",
+  "label": "米白宽松居家打底衫",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body loose pale cream-beige crewneck soft cotton lounge pullover shirt facing front, floating cleanly on pure white with no wearer. Relaxed comfy drape, gentle natural vertical folds, simple ribbed rounded neckline and clean straight hem. No cardigan, no shorts.",
+  "inferred_details": true
+}

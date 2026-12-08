@@ -1,0 +1,21 @@
+{
+  "character": "Muse 娘（Meta AI · 雪鸮居家形态）",
+  "form": "雪鸮居家形态",
+  "source": "用户于 2026-12-08 提供的原始立绘附件（黑底 PNG，1052×1870）",
+  "author": "未标注",
+  "license": "unknown",
+  "note": "原始立绘为纯黑背景高反差白发立绘，保留原图作为参考，生图时统一转为纯白背景并按空手中立站姿拆解补全。",
+  "reference_images": [
+    {
+      "file": "原图_立绘_雪鸮居家.png",
+      "size": [
+        1052,
+        1870
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1015290,
+      "sha256": "7e1be4933deb0ff5e9431b596b10f3374e59fe78c83ae04e690c2a660f3c443b"
+    }
+  ]
+}

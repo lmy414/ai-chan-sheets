@@ -1,0 +1,15 @@
+{
+  "id": "D01_道具_雪鸮斑点羽毛耳",
+  "group": "04_道具细节",
+  "label": "雪鸮斑点羽毛耳",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated anatomy/accessory detail of ONLY the matching pair of fluffy pointed snowy-owl feather-tuft ears from the reference. Soft ivory-white layered feathery fur with delicate light taupe-brown snowy-owl speckles scattered across the front of both upright pointed ears, symmetrical pair with clean soft root tufts. No head, no hair, no glasses, no clip.",
+  "inferred_details": true
+}

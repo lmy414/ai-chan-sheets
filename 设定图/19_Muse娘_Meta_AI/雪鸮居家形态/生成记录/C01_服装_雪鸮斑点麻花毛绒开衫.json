@@ -1,0 +1,55 @@
+{
+  "id": "C01_服装_雪鸮斑点麻花毛绒开衫",
+  "group": "03_服装",
+  "label": "雪鸮斑点麻花毛绒开衫",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body oversized cream-white chunky cable-knit cardigan displayed open facing front, floating cleanly on pure white with no wearer. Faithfully preserve every detail from the reference: plush fluffy ivory feather-like fur collar around neck/shoulders, soft taupe-brown snowy-owl speckles across shoulders and outer sleeves, chunky vertical cable-knit braids, ribbed front placket with EXACTLY THREE (3) round warm-tan wooden buttons on viewer-LEFT placket (matching mid-chest, waist, pocket-top spacing; strictly 3 buttons total, NOT 4!), two large ribbed front patch pockets, and thick plush ivory fur trim wrapping both wide cuffs and the entire lower hem. No inner tee, no shorts.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:38:58.346202+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/19_Muse娘_Meta_AI/雪鸮居家形态/01_三视图/A01_三视图_正面.png": "ddf74976340652ea6fdc1aaf58ca7dbe304e66f036be27df582235fc286ddcce",
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png": "7e1be4933deb0ff5e9431b596b10f3374e59fe78c83ae04e690c2a660f3c443b"
+  },
+  "finished_at": "2026-12-08T15:39:16.621052+00:00",
+  "elapsed_seconds": 18.275,
+  "output": "03_服装/C01_服装_雪鸮斑点麻花毛绒开衫.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "69fbd12623a3a6da4e7b4d15d74c1a7d786e3c3be5bbf083d3b91d69707bd3e1",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3301,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 293
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5812
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

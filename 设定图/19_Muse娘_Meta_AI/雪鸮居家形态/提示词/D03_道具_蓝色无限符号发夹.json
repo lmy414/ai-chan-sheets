@@ -1,0 +1,15 @@
+{
+  "id": "D03_道具_蓝色无限符号发夹",
+  "group": "04_道具细节",
+  "label": "蓝色无限符号发夹",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the vivid cobalt-blue (#0866FF) rounded 3D infinity-symbol (∞) hair clip from the reference. Smooth softly glossy cobalt-blue sculpted infinity loop with gentle bevel highlights and subtle thin metal alligator clip backing peeking cleanly behind. No hair, no glasses.",
+  "inferred_details": false
+}

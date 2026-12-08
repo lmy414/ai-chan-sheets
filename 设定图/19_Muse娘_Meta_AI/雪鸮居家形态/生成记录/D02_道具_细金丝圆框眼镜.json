@@ -1,0 +1,55 @@
+{
+  "id": "D02_道具_细金丝圆框眼镜",
+  "group": "04_道具细节",
+  "label": "细金丝圆框眼镜",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the delicate thin vintage gold wire-frame round glasses from the reference. Perfectly round clear non-prescription lenses with subtle soft reflection, ultra-slim warm antique-gold metal rims, delicate arched nose bridge and slender gold temple arms folded slightly back in a clean 3/4 front view. No hair, no clip.",
+  "inferred_details": false,
+  "status": "success",
+  "started_at": "2026-12-08T15:39:30.473991+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png": "7e1be4933deb0ff5e9431b596b10f3374e59fe78c83ae04e690c2a660f3c443b",
+    "设定图/19_Muse娘_Meta_AI/雪鸮居家形态/01_三视图/A01_三视图_正面.png": "ddf74976340652ea6fdc1aaf58ca7dbe304e66f036be27df582235fc286ddcce"
+  },
+  "finished_at": "2026-12-08T15:39:46.606684+00:00",
+  "elapsed_seconds": 16.133,
+  "output": "04_道具细节/D02_道具_细金丝圆框眼镜.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "d91f4e6f8a472a109dde3cc2583ee0291d60ee54c6c55ebc53fe3cdab4c4ea37",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3225,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 217
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5736
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

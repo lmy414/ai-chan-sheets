@@ -1,0 +1,14 @@
+{
+  "id": "D04_道具_暖光复古手提灯",
+  "group": "04_道具细节",
+  "label": "暖光复古手提灯",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated prop study of ONLY the vintage warm-gold brass glowing hand lantern from the reference (WITHOUT the alpaca charm attached, as the charm is a separate prop). Domed brushed antique-brass cap, round brass top carry ring, softly curved translucent frosted-cream glass globe with subtle vertical ribs, glowing warm amber-yellow flame light shining gently from inside, and sturdy tiered brass base. No hand, no black background—pure solid white background.",
+  "inferred_details": false
+}

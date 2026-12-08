@@ -1,0 +1,106 @@
+{
+  "status": "pass",
+  "date": "2026-12-08",
+  "character": "Muse 娘（Meta AI · 雪鸮居家形态）",
+  "layout_mode": "compact",
+  "asset_fill_ratio": 0.7068,
+  "expected_assets": 22,
+  "asset_count": 22,
+  "prompt_count": 22,
+  "record_count": 22,
+  "generation_channel": "本机直连 OpenAI /v1/images/edits（未经过 Magpie 网关）",
+  "models": {
+    "gpt-image-2.6-sunburst": 5,
+    "gpt-image-2.6-flare": 17
+  },
+  "quality": "high",
+  "reference_hash_checks": 41,
+  "source_files_verified": 1,
+  "board": {
+    "project": "雪鸮居家形态",
+    "status": "pass",
+    "native": "19_Muse娘_雪鸮居家形态_横版完整设定图_原像素.png",
+    "native_size": [
+      11300,
+      7090
+    ],
+    "aspect_ratio": 1.5938,
+    "placements": 22,
+    "byte_match": 22,
+    "byte_mismatch": [],
+    "size_issues": [],
+    "asset_overlaps": 0,
+    "cell_overlaps": 0,
+    "duplicate_assets": 0,
+    "problems": []
+  },
+  "slices": [
+    {
+      "group": "01_三视图",
+      "file": "横版完整设定图_01_三视图_原图.png",
+      "crop": [
+        40,
+        708,
+        4848,
+        3494
+      ],
+      "size": [
+        4808,
+        2786
+      ],
+      "sha256": "7a8a3d9a3563c84575300ed05a01246a7a3f3a971f71b6219b84eb7c0c29dce0"
+    },
+    {
+      "group": "02_表情",
+      "file": "横版完整设定图_02_表情_原图.png",
+      "crop": [
+        4856,
+        58,
+        11260,
+        3494
+      ],
+      "size": [
+        6404,
+        3436
+      ],
+      "sha256": "2fc2967da598b2ff335bc824018770d3efba1b4e01c3746998f0f86801e9dd73"
+    },
+    {
+      "group": "04_道具细节",
+      "file": "横版完整设定图_04_道具细节_原图.png",
+      "crop": [
+        54,
+        3498,
+        11246,
+        5260
+      ],
+      "size": [
+        11192,
+        1762
+      ],
+      "sha256": "49a8b50116c0bcbf7d48dd205dff264f1ac219d3b58d450524b8a18abddc6da1"
+    },
+    {
+      "group": "03_服装",
+      "file": "横版完整设定图_03_服装_原图.png",
+      "crop": [
+        40,
+        5264,
+        6444,
+        7026
+      ],
+      "size": [
+        6404,
+        1762
+      ],
+      "sha256": "68c8550088a827548397e4d971a603861205678281739cfb30d9dfcc15cb71fe"
+    }
+  ],
+  "accepted_asset_usage": {
+    "input_tokens": 73226,
+    "output_tokens": 53904,
+    "note": "仅统计当前采用的 22 张素材；精修前版本保存在 审图历史/。"
+  },
+  "primary_reference_sha256": "7e1be4933deb0ff5e9431b596b10f3374e59fe78c83ae04e690c2a660f3c443b",
+  "note": "已独立核验母版内 22 张素材逐字节一致与 4 张原像素切片逐字节一致。原像素母版归档在本地工作区，可用 scripts/compose_landscape.py 直接从本目录独立素材 1:1 重建。"
+}

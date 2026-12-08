@@ -1,0 +1,15 @@
+{
+  "id": "D02_道具_细金丝圆框眼镜",
+  "group": "04_道具细节",
+  "label": "细金丝圆框眼镜",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/19_Muse娘_Meta_AI/雪鸮居家形态/原图_立绘_雪鸮居家.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the delicate thin vintage gold wire-frame round glasses from the reference. Perfectly round clear non-prescription lenses with subtle soft reflection, ultra-slim warm antique-gold metal rims, delicate arched nose bridge and slender gold temple arms folded slightly back in a clean 3/4 front view. No hair, no clip.",
+  "inferred_details": false
+}

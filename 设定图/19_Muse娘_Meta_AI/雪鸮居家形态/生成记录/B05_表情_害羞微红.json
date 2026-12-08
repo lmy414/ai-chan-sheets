@@ -1,0 +1,55 @@
+{
+  "id": "B05_表情_害羞微红",
+  "group": "02_表情",
+  "label": "害羞微红",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@B01_表情_困倦眨眼"
+  ],
+  "prompt": "Use the supplied reference illustration for the EXACT SAME anime character Muse-chan (Snowy-Owl Cozy Loungewear form). CRITICAL BACKGROUND RULE: COMPLETELY IGNORE the solid black background in the reference image—render strictly on an OPAQUE PURE SOLID WHITE (#FFFFFF) background with clean crisp anime linework around her white hair and fur! Hair: fluffy messy shoulder-length wavy ivory-white bob with loose wispy curls and a couple of soft looped ahoge strands on top; ONE distinct slim cobalt-blue hair streak hanging beside HER LEFT cheek (viewer RIGHT in front view). Ears: ONE pair of tall pointed fluffy snowy-owl feather-tuft ears rising from top left and right of her head, ivory-white fur/feathers speckled with soft taupe-brown spots (no tail, exactly two ears). Glasses & hair clip: thin vintage gold wire-frame round glasses PUSHED UP AND RESTING ON HER FOREHEAD/HAIR between her ears (NOT worn over her eyes!); ONE vivid cobalt-blue (#0866FF) raised 3D infinity-symbol (∞) hair clip pinned on HER RIGHT temple/side hair (viewer LEFT in front view, right next to the viewer-left glasses temple!). Eyes: warm golden-amber eyes with gentle sleepy-cozy expression. Outerwear: cozy oversized mid-thigh cream-white chunky cable-knit cardigan worn open, featuring a plush fluffy ivory feather-like fur collar around the neck/shoulders, soft taupe-brown snowy-owl speckles scattered across the shoulders and upper/outer sleeves, thick vertical cable-knit braids along body and sleeves, ribbed front placket with EXACTLY THREE (3) evenly spaced round warm-tan wooden buttons down HER RIGHT placket (viewer LEFT in front view — strictly 3 buttons total, NOT 4 buttons!), two large ribbed patch pockets near the lower front, and thick plush fluffy ivory fur trim wrapping both wide cuffs and the entire lower hem. Inner top & shorts: loose soft pale cream-beige crewneck lounge pullover tee underneath, paired with soft taupe-beige relaxed cuffed lounge shorts peeking beneath the cardigan. CRITICAL ASYMMETRIC SOCKS: cream-white vertically ribbed knit socks worn INTENTIONALLY ASYMMETRICALLY—on HER RIGHT leg (viewer LEFT in front view, viewer RIGHT in back view) the sock is slouched/scrunched down loosely around the ankle and lower calf; on HER LEFT leg (viewer RIGHT in front view, viewer LEFT in back view) the sock is pulled straight and smoothly all the way up to just below the knee! NEVER make both socks the same height! Slippers: cute plush fluffy cream-white alpaca/sheep-style round-toe house slippers, each slipper decorated on the front vamp with TWO neat round warm-gold/tan button eyes.\nClean, crisp 2D Japanese anime character reference illustration faithfully matching the linework, color palette, cel shading and proportions of the supplied reference art. Opaque pure solid white (#FFFFFF) background with no floor line, no cast shadow, no grid, no text, no letters, no watermark, no border, no callout lines. Draw strictly ONE centered requested asset with clean white margin on all four sides and zero cropping.\nSquare head-and-shoulders expression portrait on PURE WHITE background matching exact framing, scale, speckled owl ears, forehead gold glasses, viewer-LEFT blue ∞ clip, viewer-RIGHT blue hair streak and fluffy collar of reference image 2. No hands in frame. Expression: shy flustered blush—prominent soft peach-pink blush across cheeks, slightly averted warm golden-amber eyes, softly upturned brows, tiny bashful smile.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:38:32.099481+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/19_Muse娘_Meta_AI/雪鸮居家形态/01_三视图/A01_三视图_正面.png": "ddf74976340652ea6fdc1aaf58ca7dbe304e66f036be27df582235fc286ddcce",
+    "设定图/19_Muse娘_Meta_AI/雪鸮居家形态/02_表情/B01_表情_困倦眨眼.png": "d9d941b3f92b1848a05c9abda9154f4d4bf10ad1fb6210c9874b3a80895ccd61"
+  },
+  "finished_at": "2026-12-08T15:38:50.873929+00:00",
+  "elapsed_seconds": 18.774,
+  "output": "02_表情/B05_表情_害羞微红.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "e3cf14e0e19774ea018313701bfdec8091a98de1c3708a5b62abb04ff88c8648",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3807,
+    "input_tokens_details": {
+      "image_tokens": 3021,
+      "text_tokens": 786
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 6318
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}
