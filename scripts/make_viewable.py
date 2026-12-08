@@ -45,21 +45,27 @@ def build(proj_dir: Path) -> dict:
     mid.save(mp, quality=88, subsampling=0)
     written.append(dict(file=mp.name, size=list(mid.size), mb=round(mp.stat().st_size / 1048576, 2)))
 
-    # 分区查看图：按该区素材实际占据的范围裁切
+    # 分区查看图：优先使用索引中的显式 bounds（compact 紧凑布局），否则按旧版行坐标裁切
     idx_path = board_dir / "拼接布局与素材索引.json"
     if idx_path.is_file():
         idx = json.loads(idx_path.read_text(encoding="utf-8"))
-        secs = sorted(idx["sections"], key=lambda s: s["y"])
+        secs = sorted(idx["sections"], key=lambda s: (s["y"], s.get("x", 0)))
         ys = [s["y"] for s in secs] + [H]
         for i, s in enumerate(secs):
-            top = max(0, ys[i] - 30)
-            bot = min(H, ys[i + 1] - 30 if i + 1 < len(ys) else H)
             g = s["group"]
             ps = [p for p in idx["placements"] if p["group"] == g]
             if not ps:
                 continue
-            x0 = max(0, min(p["cell"][0] for p in ps) - 40)
-            x1 = min(W, max(p["cell"][0] + p["cell"][2] for p in ps) + 40)
+            if "bounds" in s and len(s["bounds"]) == 4:
+                x0 = max(0, int(s["bounds"][0]))
+                top = max(0, int(s["bounds"][1]))
+                x1 = min(W, int(s["bounds"][2]))
+                bot = min(H, int(s["bounds"][3]))
+            else:
+                top = max(0, ys[i] - 30)
+                bot = min(H, ys[i + 1] - 30 if i + 1 < len(ys) else H)
+                x0 = max(0, min(p["cell"][0] for p in ps) - 40)
+                x1 = min(W, max(p["cell"][0] + p["cell"][2] for p in ps) + 40)
             strip = im.crop((x0, top, x1, bot))
             strip.thumbnail((MAXW, MAXW), Image.Resampling.LANCZOS)
             p = out / f"{base}_{g}_查看用.jpg"

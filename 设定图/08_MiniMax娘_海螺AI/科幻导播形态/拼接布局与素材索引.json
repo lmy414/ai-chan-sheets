@@ -1,0 +1,1215 @@
+{
+  "character": "MiniMax 娘（海螺 AI · 科幻导播形态）",
+  "orientation": "landscape",
+  "board_dimensions": [
+    11300,
+    7090
+  ],
+  "board_aspect_ratio": 1.5938,
+  "preview_dimensions": [
+    4200,
+    2635
+  ],
+  "native_file": "08_MiniMax娘_科幻导播形态_横版完整设定图_原像素.png",
+  "preview_file": "08_MiniMax娘_科幻导播形态_横版完整设定图_浏览预览.jpg",
+  "original_scale": 1.0,
+  "geometry_resized": false,
+  "geometry_cropped": false,
+  "alpha_compositing": "原图透明像素合成白底，独立原图保持原文件",
+  "layout_mode": "compact（紧凑横版网格：左三视图+右4×2表情 / 中7列道具 / 左4列服装+右参考档案）",
+  "sections": [
+    {
+      "group": "01_三视图",
+      "title": "01 三视图",
+      "note": "正面 / 左侧 / 背面 · 忠实复原原作三视图",
+      "x": 64,
+      "y": 728,
+      "width": 4760,
+      "height": 2746,
+      "bounds": [
+        40,
+        708,
+        4848,
+        3494
+      ],
+      "count": 3
+    },
+    {
+      "group": "02_表情",
+      "title": "02 表情拆分 · 8 种",
+      "note": "统一胸像机位 · 锁定左侧发夹与耳麦",
+      "x": 4880,
+      "y": 78,
+      "width": 6356,
+      "height": 3396,
+      "bounds": [
+        4856,
+        58,
+        11260,
+        3494
+      ],
+      "count": 8
+    },
+    {
+      "group": "04_道具细节",
+      "title": "04 道具与饰品细节 · 7 项",
+      "note": "发夹 / 耳麦 / 机械盘 / 胶片触手 / 链扣 / 腿环 / 短靴",
+      "x": 78,
+      "y": 3518,
+      "width": 11144,
+      "height": 1722,
+      "bounds": [
+        54,
+        3498,
+        11246,
+        5260
+      ],
+      "count": 7
+    },
+    {
+      "group": "03_服装",
+      "title": "03 服装设计 · 4 项",
+      "note": "露肩夹克 / 挂脖抹胸 / 拼色短裙 / 黑丝短靴",
+      "x": 64,
+      "y": 5284,
+      "width": 6356,
+      "height": 1722,
+      "bounds": [
+        40,
+        5264,
+        6444,
+        7026
+      ],
+      "count": 4
+    }
+  ],
+  "selections": {},
+  "assets": [
+    {
+      "id": "A01_三视图_正面",
+      "selected_task": "A01_三视图_正面",
+      "label": "正面",
+      "group": "01_三视图",
+      "path": "01_三视图/A01_三视图_正面.png",
+      "dimensions": [
+        1536,
+        2560
+      ],
+      "mode": "RGB",
+      "sha256": "482e01a0a00ba0055d0e274b8524e833304b4f4e7fc7dfa4511886dfd8015a50",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": false,
+      "prompt_file": "提示词/A01_三视图_正面.json",
+      "generation_record": "生成记录/A01_三视图_正面.json"
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "selected_task": "A02_三视图_左侧",
+      "label": "左侧",
+      "group": "01_三视图",
+      "path": "01_三视图/A02_三视图_左侧.png",
+      "dimensions": [
+        1536,
+        2560
+      ],
+      "mode": "RGB",
+      "sha256": "aaf5592c55cc77076993896cb201349be2b819d64472f0d52d4cf8ad2d69bb34",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": false,
+      "prompt_file": "提示词/A02_三视图_左侧.json",
+      "generation_record": "生成记录/A02_三视图_左侧.json"
+    },
+    {
+      "id": "A03_三视图_背面",
+      "selected_task": "A03_三视图_背面",
+      "label": "背面",
+      "group": "01_三视图",
+      "path": "01_三视图/A03_三视图_背面.png",
+      "dimensions": [
+        1536,
+        2560
+      ],
+      "mode": "RGB",
+      "sha256": "4f74def7160f65f7be44a5338347b1fdf63da9894e160dfa04567254caffe199",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": false,
+      "prompt_file": "提示词/A03_三视图_背面.json",
+      "generation_record": "生成记录/A03_三视图_背面.json"
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "selected_task": "B01_表情_自然微笑",
+      "label": "自然微笑",
+      "group": "02_表情",
+      "path": "02_表情/B01_表情_自然微笑.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "1554be32dd04b5a93638a4f2a48b6247ad2edba284f2902f4e8f7be058b0d515",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B01_表情_自然微笑.json",
+      "generation_record": "生成记录/B01_表情_自然微笑.json"
+    },
+    {
+      "id": "B02_表情_专注导播",
+      "selected_task": "B02_表情_专注导播",
+      "label": "专注导播",
+      "group": "02_表情",
+      "path": "02_表情/B02_表情_专注导播.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "ae5a4cff282d1962cb7d790e67177424396ec2050075a181f83302766452aa3b",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B02_表情_专注导播.json",
+      "generation_record": "生成记录/B02_表情_专注导播.json"
+    },
+    {
+      "id": "B03_表情_自信眨眼",
+      "selected_task": "B03_表情_自信眨眼",
+      "label": "自信眨眼",
+      "group": "02_表情",
+      "path": "02_表情/B03_表情_自信眨眼.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "84f802cd8ab6d7b015a8658e2ec16404489708ae26769da1c855d9d70b7c9310",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B03_表情_自信眨眼.json",
+      "generation_record": "生成记录/B03_表情_自信眨眼.json"
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "selected_task": "B04_表情_惊讶",
+      "label": "惊讶",
+      "group": "02_表情",
+      "path": "02_表情/B04_表情_惊讶.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "6b518fbc0a76a42c92cc1f87b26ac7248b72e71bdc1bcd285bc3e2161eda2809",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B04_表情_惊讶.json",
+      "generation_record": "生成记录/B04_表情_惊讶.json"
+    },
+    {
+      "id": "B05_表情_元气开心",
+      "selected_task": "B05_表情_元气开心",
+      "label": "元气开心",
+      "group": "02_表情",
+      "path": "02_表情/B05_表情_元气开心.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "751a75c3f2348c872f34eaaccca4b248a9d73dde45be0f3913c63f24b26e4c94",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B05_表情_元气开心.json",
+      "generation_record": "生成记录/B05_表情_元气开心.json"
+    },
+    {
+      "id": "B06_表情_害羞",
+      "selected_task": "B06_表情_害羞",
+      "label": "害羞",
+      "group": "02_表情",
+      "path": "02_表情/B06_表情_害羞.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "6ddaa1241fd5587d146d7d037385c25f3a69f2527f0b77a54eb1cb9bfe6b8184",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B06_表情_害羞.json",
+      "generation_record": "生成记录/B06_表情_害羞.json"
+    },
+    {
+      "id": "B07_表情_认真思考",
+      "selected_task": "B07_表情_认真思考",
+      "label": "认真思考",
+      "group": "02_表情",
+      "path": "02_表情/B07_表情_认真思考.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "786d2caa6a8efa37f53775822931c90cf61a103fe150a2af12c2ef5e2462ddf9",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B07_表情_认真思考.json",
+      "generation_record": "生成记录/B07_表情_认真思考.json"
+    },
+    {
+      "id": "B08_表情_鼓腮不满",
+      "selected_task": "B08_表情_鼓腮不满",
+      "label": "鼓腮不满",
+      "group": "02_表情",
+      "path": "02_表情/B08_表情_鼓腮不满.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "1de1d4138a08cff0fc105e5273262575b1d43984e3bea9c89feeb5e6f82d71ca",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B08_表情_鼓腮不满.json",
+      "generation_record": "生成记录/B08_表情_鼓腮不满.json"
+    },
+    {
+      "id": "C01_服装_白色露肩机能夹克",
+      "selected_task": "C01_服装_白色露肩机能夹克",
+      "label": "白色露肩机能夹克",
+      "group": "03_服装",
+      "path": "03_服装/C01_服装_白色露肩机能夹克.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "364c7720eccf83c5f208dde51f11805d80aa0724aea6c7feb3b27863a5b973e4",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C01_服装_白色露肩机能夹克.json",
+      "generation_record": "生成记录/C01_服装_白色露肩机能夹克.json"
+    },
+    {
+      "id": "C02_服装_黑色挂脖抹胸上衣",
+      "selected_task": "C02_服装_黑色挂脖抹胸上衣",
+      "label": "黑色挂脖抹胸上衣",
+      "group": "03_服装",
+      "path": "03_服装/C02_服装_黑色挂脖抹胸上衣.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "79ca3d51161186bf6e627bb7a6e72fdebc911ca3da947e444cfa6c3a96c2307e",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C02_服装_黑色挂脖抹胸上衣.json",
+      "generation_record": "生成记录/C02_服装_黑色挂脖抹胸上衣.json"
+    },
+    {
+      "id": "C03_服装_黑白拼色不对称短裙",
+      "selected_task": "C03_服装_黑白拼色不对称短裙",
+      "label": "黑白拼色不对称短裙",
+      "group": "03_服装",
+      "path": "03_服装/C03_服装_黑白拼色不对称短裙.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "49a10950afdec0faf9db2b4def872428d89591118ab38ce57f8b9822373c37ce",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C03_服装_黑白拼色不对称短裙.json",
+      "generation_record": "生成记录/C03_服装_黑白拼色不对称短裙.json"
+    },
+    {
+      "id": "C04_服装_黑丝腿环与厚底短靴",
+      "selected_task": "C04_服装_黑丝腿环与厚底短靴",
+      "label": "黑丝腿环与厚底短靴",
+      "group": "03_服装",
+      "path": "03_服装/C04_服装_黑丝腿环与厚底短靴.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "b77a751117662e5a844d856cad24182e49c84084c5e637fa1874c71c930af444",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C04_服装_黑丝腿环与厚底短靴.json",
+      "generation_record": "生成记录/C04_服装_黑丝腿环与厚底短靴.json"
+    },
+    {
+      "id": "D01_道具_声波渐变发夹",
+      "selected_task": "D01_道具_声波渐变发夹",
+      "label": "声波渐变发夹",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D01_道具_声波渐变发夹.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "f3707d49b0a43c450d015a408584a077aea3077ce4006d3b93108e133a89ee99",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D01_道具_声波渐变发夹.json",
+      "generation_record": "生成记录/D01_道具_声波渐变发夹.json"
+    },
+    {
+      "id": "D02_道具_单耳导播耳麦",
+      "selected_task": "D02_道具_单耳导播耳麦",
+      "label": "单耳导播耳麦",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D02_道具_单耳导播耳麦.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "7ad641819677a77200237699d085fff6827120676efb4ceae1b77081786fc72d",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D02_道具_单耳导播耳麦.json",
+      "generation_record": "生成记录/D02_道具_单耳导播耳麦.json"
+    },
+    {
+      "id": "D03_道具_后腰机械接口盘",
+      "selected_task": "D03_道具_后腰机械接口盘",
+      "label": "后腰机械接口盘",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D03_道具_后腰机械接口盘.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "35d809c6d1c0985fe921f0c367c49cb894e509a5c8b02c2aa1c03bcd8f039176",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D03_道具_后腰机械接口盘.json",
+      "generation_record": "生成记录/D03_道具_后腰机械接口盘.json"
+    },
+    {
+      "id": "D04_道具_胶片纹半透明触手",
+      "selected_task": "D04_道具_胶片纹半透明触手",
+      "label": "胶片纹半透明触手",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D04_道具_胶片纹半透明触手.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "740f2b1edfdf17f1fb0511f3a52908f156e1de14bc86e72a4a60f46ad451856b",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D04_道具_胶片纹半透明触手.json",
+      "generation_record": "生成记录/D04_道具_胶片纹半透明触手.json"
+    },
+    {
+      "id": "D05_道具_腰侧金属链扣",
+      "selected_task": "D05_道具_腰侧金属链扣",
+      "label": "腰侧金属链扣",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D05_道具_腰侧金属链扣.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "f98eadd44f2d0329701978a72e07280143343798aef30838cca224845b7b9680",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D05_道具_腰侧金属链扣.json",
+      "generation_record": "生成记录/D05_道具_腰侧金属链扣.json"
+    },
+    {
+      "id": "D06_道具_玫红皮带腿环",
+      "selected_task": "D06_道具_玫红皮带腿环",
+      "label": "玫红皮带腿环",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D06_道具_玫红皮带腿环.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "f1a1fb6be4852267dc3f4ce20aed43a2a1bd7abc719fd68091e2b5eec10c43b3",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D06_道具_玫红皮带腿环.json",
+      "generation_record": "生成记录/D06_道具_玫红皮带腿环.json"
+    },
+    {
+      "id": "D07_道具_厚底系带短靴细节",
+      "selected_task": "D07_道具_厚底系带短靴细节",
+      "label": "厚底系带短靴细节",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D07_道具_厚底系带短靴细节.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "29822804af43ee2eccaa28c0dbe7e3b15fdbd40bdfc582fb2cc8471ba67e7680",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D07_道具_厚底系带短靴细节.json",
+      "generation_record": "生成记录/D07_道具_厚底系带短靴细节.json"
+    }
+  ],
+  "placements": [
+    {
+      "id": "A01_三视图_正面",
+      "file": "01_三视图/A01_三视图_正面.png",
+      "group": "01_三视图",
+      "x": 80,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
+      "cell": [
+        64,
+        804,
+        1568,
+        2670
+      ]
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "file": "01_三视图/A02_三视图_左侧.png",
+      "group": "01_三视图",
+      "x": 1676,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
+      "cell": [
+        1660,
+        804,
+        1568,
+        2670
+      ]
+    },
+    {
+      "id": "A03_三视图_背面",
+      "file": "01_三视图/A03_三视图_背面.png",
+      "group": "01_三视图",
+      "x": 3272,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
+      "cell": [
+        3256,
+        804,
+        1568,
+        2670
+      ]
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "file": "02_表情/B01_表情_自然微笑.png",
+      "group": "02_表情",
+      "x": 4896,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4880,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B02_表情_专注导播",
+      "file": "02_表情/B02_表情_专注导播.png",
+      "group": "02_表情",
+      "x": 6492,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6476,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B03_表情_自信眨眼",
+      "file": "02_表情/B03_表情_自信眨眼.png",
+      "group": "02_表情",
+      "x": 8088,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8072,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "file": "02_表情/B04_表情_惊讶.png",
+      "group": "02_表情",
+      "x": 9684,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9668,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B05_表情_元气开心",
+      "file": "02_表情/B05_表情_元气开心.png",
+      "group": "02_表情",
+      "x": 4896,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4880,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B06_表情_害羞",
+      "file": "02_表情/B06_表情_害羞.png",
+      "group": "02_表情",
+      "x": 6492,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6476,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B07_表情_认真思考",
+      "file": "02_表情/B07_表情_认真思考.png",
+      "group": "02_表情",
+      "x": 8088,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8072,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B08_表情_鼓腮不满",
+      "file": "02_表情/B08_表情_鼓腮不满.png",
+      "group": "02_表情",
+      "x": 9684,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9668,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D01_道具_声波渐变发夹",
+      "file": "04_道具细节/D01_道具_声波渐变发夹.png",
+      "group": "04_道具细节",
+      "x": 94,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        78,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D02_道具_单耳导播耳麦",
+      "file": "04_道具细节/D02_道具_单耳导播耳麦.png",
+      "group": "04_道具细节",
+      "x": 1690,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        1674,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D03_道具_后腰机械接口盘",
+      "file": "04_道具细节/D03_道具_后腰机械接口盘.png",
+      "group": "04_道具细节",
+      "x": 3286,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        3270,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D04_道具_胶片纹半透明触手",
+      "file": "04_道具细节/D04_道具_胶片纹半透明触手.png",
+      "group": "04_道具细节",
+      "x": 4882,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4866,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D05_道具_腰侧金属链扣",
+      "file": "04_道具细节/D05_道具_腰侧金属链扣.png",
+      "group": "04_道具细节",
+      "x": 6478,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6462,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D06_道具_玫红皮带腿环",
+      "file": "04_道具细节/D06_道具_玫红皮带腿环.png",
+      "group": "04_道具细节",
+      "x": 8074,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8058,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D07_道具_厚底系带短靴细节",
+      "file": "04_道具细节/D07_道具_厚底系带短靴细节.png",
+      "group": "04_道具细节",
+      "x": 9670,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9654,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C01_服装_白色露肩机能夹克",
+      "file": "03_服装/C01_服装_白色露肩机能夹克.png",
+      "group": "03_服装",
+      "x": 80,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        64,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C02_服装_黑色挂脖抹胸上衣",
+      "file": "03_服装/C02_服装_黑色挂脖抹胸上衣.png",
+      "group": "03_服装",
+      "x": 1676,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        1660,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C03_服装_黑白拼色不对称短裙",
+      "file": "03_服装/C03_服装_黑白拼色不对称短裙.png",
+      "group": "03_服装",
+      "x": 3272,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        3256,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C04_服装_黑丝腿环与厚底短靴",
+      "file": "03_服装/C04_服装_黑丝腿环与厚底短靴.png",
+      "group": "03_服装",
+      "x": 4868,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4852,
+        5360,
+        1568,
+        1646
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "id": "A01_三视图_正面",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 80,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 1676,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
+    },
+    {
+      "id": "A03_三视图_背面",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 3272,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4896,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B02_表情_专注导播",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6492,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B03_表情_自信眨眼",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8088,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9684,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B05_表情_元气开心",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4896,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B06_表情_害羞",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6492,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B07_表情_认真思考",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8088,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B08_表情_鼓腮不满",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9684,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D01_道具_声波渐变发夹",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 94,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D02_道具_单耳导播耳麦",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 1690,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D03_道具_后腰机械接口盘",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 3286,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D04_道具_胶片纹半透明触手",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4882,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D05_道具_腰侧金属链扣",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6478,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D06_道具_玫红皮带腿环",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8074,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D07_道具_厚底系带短靴细节",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9670,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C01_服装_白色露肩机能夹克",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 80,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C02_服装_黑色挂脖抹胸上衣",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 1676,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C03_服装_黑白拼色不对称短裙",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 3272,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C04_服装_黑丝腿环与厚底短靴",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4868,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    }
+  ]
+}

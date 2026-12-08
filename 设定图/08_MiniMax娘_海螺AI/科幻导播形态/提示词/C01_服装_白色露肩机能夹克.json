@@ -1,0 +1,16 @@
+{
+  "id": "C01_服装_白色露肩机能夹克",
+  "group": "03_服装",
+  "label": "白色露肩机能夹克",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@A03_三视图_背面",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body cropped off-shoulder white techwear jacket laid open facing front, floating cleanly with no wearer. Preserve exact details from reference: broad folded collar/lapels trimmed with a fine magenta-red edge line, subtle rainbow/warm-coral-to-violet iridescent inner lining peeking inside the front opening, straight long white sleeves with a thin horizontal magenta-red line just above the black cuff edge. Clean crisp seams, no inner black top, no skirt.",
+  "inferred_details": true
+}

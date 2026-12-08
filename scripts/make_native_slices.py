@@ -50,18 +50,24 @@ def iter_regions(idx: dict, W: int, H: int):
 
     box = (x0, top, x1, bot)，均为母版像素坐标、右/下开区间。
     """
-    secs = sorted(idx["sections"], key=lambda s: s["y"])
+    secs = sorted(idx["sections"], key=lambda s: (s["y"], s.get("x", 0)))
     ys = [s["y"] for s in secs] + [H]
     for i, s in enumerate(secs):
-        top = max(0, ys[i] - SECTION_TOP_MARGIN)
-        bot = min(H, ys[i + 1] - SECTION_TOP_MARGIN if i + 1 < len(ys) else H)
         g = s["group"]
         ps = [p for p in idx["placements"] if p["group"] == g]
         if not ps:
             yield g, None, "该分区在 placements 中没有素材，跳过"
             continue
-        x0 = max(0, min(p["cell"][0] for p in ps) - CELL_X_MARGIN)
-        x1 = min(W, max(p["cell"][0] + p["cell"][2] for p in ps) + CELL_X_MARGIN)
+        if "bounds" in s and len(s["bounds"]) == 4:
+            x0 = max(0, int(s["bounds"][0]))
+            top = max(0, int(s["bounds"][1]))
+            x1 = min(W, int(s["bounds"][2]))
+            bot = min(H, int(s["bounds"][3]))
+        else:
+            top = max(0, ys[i] - SECTION_TOP_MARGIN)
+            bot = min(H, ys[i + 1] - SECTION_TOP_MARGIN if i + 1 < len(ys) else H)
+            x0 = max(0, min(p["cell"][0] for p in ps) - CELL_X_MARGIN)
+            x1 = min(W, max(p["cell"][0] + p["cell"][2] for p in ps) + CELL_X_MARGIN)
         if x1 <= x0 or bot <= top:
             yield g, None, f"裁切范围越界: box=({x0}, {top}, {x1}, {bot}) 母版={W}x{H}"
             continue

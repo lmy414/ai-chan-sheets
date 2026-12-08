@@ -1,0 +1,15 @@
+{
+  "id": "D05_道具_腰侧金属链扣",
+  "group": "04_道具细节",
+  "label": "腰侧金属链扣",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the silver-and-black metallic waist carabiner and hanging chain loop worn on her left hip waistband. Sleek dark-silver belt loop clasp connected to a small linked metallic chain and an oval brushed-silver/black carabiner clip ring. Clean anime cel shading, no skirt.",
+  "inferred_details": true
+}

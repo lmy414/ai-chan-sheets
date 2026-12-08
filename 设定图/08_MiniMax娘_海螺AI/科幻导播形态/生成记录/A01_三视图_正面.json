@@ -1,0 +1,55 @@
+{
+  "id": "A01_三视图_正面",
+  "group": "01_三视图",
+  "label": "正面",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x2560",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/原图_科幻三视图_星野海螺导播.png"
+  ],
+  "prompt": "Use the supplied artist reference for the EXACT SAME anime character MiniMax-chan (Sci-Fi Broadcast Director form). Hair: shoulder-length layered bob with softly outward-curled ends, deep strawberry rose-red at top smoothly gradienting into warm coral-orange at the tips, with two symmetrical round high buns (odango) on top left and right. Eyes: luminous rose-red to warm amber-orange gradient eyes. Hair clip: ONE white-outlined rose-pink to orange-yellow gradient MiniMax audio-waveform hair clip pinned on HER LEFT side below the left bun (viewer RIGHT in front view; clearly visible in left-side view). Headset: ONE single-ear broadcast headset worn on HER LEFT ear (viewer RIGHT in front view; clearly visible in left-side view), silver-white and rose-pink circular earcup with a thin silver boom microphone curving forward to the left corner of her mouth. Top: black halter-neck fitted sweetheart-neckline bodice with a black high collar/choker clasp and open collarbone cutout, bare shoulders in back. Jacket: cropped off-shoulder white techwear jacket with broad folded lapels edged with thin magenta-red trim, subtle iridescent warm-pink/orange/violet inner lining, long white sleeves finishing in a thin magenta-red cuff stripe above black cuff trim. Skirt: high-waisted white waistband with a silver-and-black metallic carabiner/chain loop hanging on HER LEFT hip (viewer RIGHT in front view). Asymmetric color-block mini skirt: in FRONT view, HER RIGHT half (viewer LEFT) is a smooth white front panel with a thin straight magenta-red hem line and a small pink-orange MiniMax waveform emblem near the bottom-inner corner of the slit, while HER LEFT half (viewer RIGHT) is black pleated fabric with a wavy/pulse magenta-red line along the hem; in BACK view, center trapezoid panel is black with wavy magenta-red hem line flanked by white side panels with straight red hem line. Back hub & 6 tentacles: mounted centrally at her lower back waist is a circular silver-and-black mechanical hub/lens disc, from which EXACTLY SIX (3 on left, 3 on right) translucent glowing rose-pink to coral-orange octopus tentacles unfurl symmetrically; the tentacles feature subtle white cinema filmstrip perforations/frame lines along their outer surfaces and rows of translucent pale suction cups along their undersides. Stockings & garter: sheer charcoal-black thigh-high stockings with dark top bands; ONE magenta-red leather garter strap with dark buckle worn ONLY on HER RIGHT thigh (viewer LEFT in front view, viewer RIGHT in back view; NO garter strap on her left thigh). Boots: chunky white lace-up platform ankle boots with black laces, black tongue trim, small black-and-red side tab, thick black platform midsole, and vivid magenta-red chunky block heel and outsole bottom.\nClean, crisp 2D Japanese anime character reference illustration faithfully matching the linework, color palette, cel shading and proportions of the supplied reference art. Opaque pure solid white (#FFFFFF) background with no floor line, no cast shadow, no grid, no text, no letters, no watermark, no border, no callout lines. Draw strictly ONE centered requested asset with clean white margin on all four sides and zero cropping.\nOrthographic full-body STRICT FRONT VIEW character sheet pose, matching the exact front view in reference image 1. Character stands straight, centered, facing directly forward, head level, relaxed gentle closed-mouth smile, arms gently angled outward with open relaxed hands, legs straight and parallel, both white-black-magenta platform boots planted cleanly on a level baseline. Ensure ALL 6 translucent filmstrip-patterned rose-coral tentacles spread symmetrically behind her (3 on viewer left, 3 on viewer right) completely inside the 3:5 frame without clipping any tentacle tip. DOUBLE-CHECK LEFT/RIGHT: waveform hair clip and single-ear mic headset are on viewer RIGHT (her left); silver waist chain and black wavy-hem pleated half of skirt are on viewer RIGHT; white skirt panel with waveform emblem and the SINGLE magenta thigh garter strap are on viewer LEFT (her right). NO text, NO title, NO '正面 Front' label.",
+  "inferred_details": false,
+  "status": "success",
+  "started_at": "2026-12-08T15:19:47.680819+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png": "4d04f8edb2158d98874821d11325d27e1123eaf361ca7d132c7d893985fa4b5b",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/原图_科幻三视图_星野海螺导播.png": "da30e739b49139e3cc76384ff675d694e0cc9bb43911aee0c2a2c757a0aa363c"
+  },
+  "finished_at": "2026-12-08T15:20:30.744310+00:00",
+  "elapsed_seconds": 43.063,
+  "output": "01_三视图/A01_三视图_正面.png",
+  "dimensions": [
+    1536,
+    2560
+  ],
+  "output_sha256": "482e01a0a00ba0055d0e274b8524e833304b4f4e7fc7dfa4511886dfd8015a50",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-sunburst",
+  "returned_settings": {
+    "size": "1536x2560",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3631,
+    "input_tokens_details": {
+      "image_tokens": 2730,
+      "text_tokens": 901
+    },
+    "output_tokens": 2065,
+    "output_tokens_details": {
+      "image_tokens": 2065,
+      "text_tokens": 0
+    },
+    "total_tokens": 5696
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

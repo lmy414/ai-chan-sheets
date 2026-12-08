@@ -1,0 +1,15 @@
+{
+  "id": "D03_道具_后腰机械接口盘",
+  "group": "04_道具细节",
+  "label": "后腰机械接口盘",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_背面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated sci-fi hardware study of ONLY the circular silver-and-black mechanical hub disc worn on her lower back waist. Concentric glossy black central optical lens/core, white luminous inner ring, segmented brushed silver-grey metallic outer ring with dark recessed bolts/vents and side mounting sockets. Front-three-quarter technical view, no tentacles attached, no clothing.",
+  "inferred_details": true
+}

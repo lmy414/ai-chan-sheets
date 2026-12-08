@@ -1,0 +1,57 @@
+{
+  "id": "D01_道具_声波渐变发夹",
+  "group": "04_道具细节",
+  "label": "声波渐变发夹",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@B01_表情_自然微笑",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the MiniMax audio-waveform hair clip exactly as seen in reference image 1 and 2. CRITICAL SHAPE: It is ONE SINGLE CONTINUOUS unbroken sinuous ribbon/line winding up and down like a cursive audio sine-wave/pulse ('~M~' continuous loops connected at top and bottom bends—STRICTLY ONE continuous connected wavy line, NOT disconnected separate vertical bars!), outlined in crisp glossy white with a smooth strawberry-magenta to warm coral-orange-yellow gradient fill along the continuous wave. No hair, no head.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:34:45.719525+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/08_MiniMax娘_海螺AI/科幻导播形态/02_表情/B01_表情_自然微笑.png": "1554be32dd04b5a93638a4f2a48b6247ad2edba284f2902f4e8f7be058b0d515",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png": "2b4629b220ec7593fd5d1d9dfad34f33ca2b2637ab150d86e59fea90e937cd5b",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png": "4d04f8edb2158d98874821d11325d27e1123eaf361ca7d132c7d893985fa4b5b"
+  },
+  "finished_at": "2026-12-08T15:35:10.901175+00:00",
+  "elapsed_seconds": 25.182,
+  "output": "04_道具细节/D01_道具_声波渐变发夹.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "f3707d49b0a43c450d015a408584a077aea3077ce4006d3b93108e133a89ee99",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 4253,
+    "input_tokens_details": {
+      "image_tokens": 3981,
+      "text_tokens": 272
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 6764
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

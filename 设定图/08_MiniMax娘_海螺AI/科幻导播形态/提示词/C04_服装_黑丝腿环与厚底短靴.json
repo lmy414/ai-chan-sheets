@@ -1,0 +1,16 @@
+{
+  "id": "C04_服装_黑丝腿环与厚底短靴",
+  "group": "03_服装",
+  "label": "黑丝腿环与厚底短靴",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@A02_三视图_左侧",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated matching footwear & legwear set neatly arranged side-by-side centered on pure white with GENEROUS WHITE MARGIN (at least 10% empty white space) above the stocking tops and below the boot soles (NEVER touch the top or bottom frame edge): a pair of sheer charcoal-black thigh-high stockings (with ONLY ONE magenta-red leather buckle garter strap mounted near the top band of the viewer-LEFT stocking, matching her right leg; no strap on the viewer-RIGHT stocking) paired directly with the matching pair of chunky white lace-up platform ankle boots with black laces, black tongue trim, small black-red outer ankle tab, thick black platform soles and vivid magenta-red block heels. No human legs or skin.",
+  "inferred_details": true
+}

@@ -1,0 +1,15 @@
+{
+  "id": "D04_道具_胶片纹半透明触手",
+  "group": "04_道具细节",
+  "label": "胶片纹半透明触手",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_背面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated sci-fi material study of TWO graceful curving translucent octopus tentacles from the reference. Show the exact luminous jelly-like strawberry-pink to warm coral-orange gradient translucency, crisp white cinema filmstrip sprocket holes and frame lines running along the outer side, and neatly arrayed rows of pale translucent circular suction cups along the inner curve, tapering to curled glowing tips. No person, no hub.",
+  "inferred_details": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "D07_道具_厚底系带短靴细节",
+  "group": "04_道具细节",
+  "label": "厚底系带短靴细节",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_背面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated footwear detail study of ONE single chunky white lace-up platform ankle boot in clean 3/4 side-front angle matching the reference. White leather upper with black criss-cross laces, black top collar and tongue trim, small black-and-magenta side strap detail near the ankle, thick black platform midsole, and bold vivid magenta-red block heel and bottom outsole tread. No leg, no stocking.",
+  "inferred_details": true
+}

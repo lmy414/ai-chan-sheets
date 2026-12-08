@@ -1,0 +1,57 @@
+{
+  "id": "C03_服装_黑白拼色不对称短裙",
+  "group": "03_服装",
+  "label": "黑白拼色不对称短裙",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@A03_三视图_背面",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body high-waisted asymmetric white-and-black mini skirt facing front, floating cleanly with no wearer. Preserve exact left/right layout from reference: white waistband with silver-black metallic carabiner and chain loop attached at viewer RIGHT hip; viewer LEFT half is a smooth white skirt panel with a straight thin magenta-red hem line and a small coral-pink MiniMax audio-waveform icon printed at the lower inner corner next to the thigh slit; viewer RIGHT half is black pleated fabric with a wavy magenta-red pulse line along the hem. No legs, no top.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:31:36.209402+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/08_MiniMax娘_海螺AI/科幻导播形态/01_三视图/A01_三视图_正面.png": "482e01a0a00ba0055d0e274b8524e833304b4f4e7fc7dfa4511886dfd8015a50",
+    "设定图/08_MiniMax娘_海螺AI/科幻导播形态/01_三视图/A03_三视图_背面.png": "4f74def7160f65f7be44a5338347b1fdf63da9894e160dfa04567254caffe199",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png": "4d04f8edb2158d98874821d11325d27e1123eaf361ca7d132c7d893985fa4b5b"
+  },
+  "finished_at": "2026-12-08T15:32:00.245841+00:00",
+  "elapsed_seconds": 24.036,
+  "output": "03_服装/C03_服装_黑白拼色不对称短裙.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "49a10950afdec0faf9db2b4def872428d89591118ab38ce57f8b9822373c37ce",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 4503,
+    "input_tokens_details": {
+      "image_tokens": 4230,
+      "text_tokens": 273
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 7014
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

@@ -91,6 +91,384 @@ for task_id in manifest["tasks"]:
 assert len(assets) == len(manifest["tasks"]), "素材数量与清单不一致"
 assert len({a["sha256"] for a in assets}) == len(assets), "存在重复素材（sha256 相同）"
 
+def find_repo_root(start: Path) -> Path:
+    for p in [start, *start.parents]:
+        if (p / "参考原图").is_dir() and (p / "scripts").is_dir():
+            return p
+    return start
+
+
+def draw_wrapped_text(draw, text, x, y, max_w, f, fill, line_gap=10, max_lines=None):
+    """按字符宽度自动折行绘制中英文混合文本，返回绘制后的 y 坐标。"""
+    lines = []
+    for para in text.splitlines():
+        if not para:
+            lines.append("")
+            continue
+        cur = ""
+        for ch in para:
+            cand = cur + ch
+            if cur and draw.textlength(cand, font=f) > max_w:
+                lines.append(cur)
+                cur = ch
+            else:
+                cur = cand
+        if cur:
+            lines.append(cur)
+    if max_lines is not None and len(lines) > max_lines:
+        lines = lines[:max_lines]
+        if lines and len(lines[-1]) > 2:
+            lines[-1] = lines[-1][:-1] + "…"
+    bbox = f.getbbox("国Ag")
+    line_h = (bbox[3] - bbox[1]) + line_gap
+    cy = y
+    for line in lines:
+        if line:
+            draw.text((x, cy), line, font=f, fill=fill)
+        cy += line_h
+    return cy
+
+
+def compose_compact(manifest, selections, assets, record_dir):
+    """新版紧致横版网格拼板：尽量消除大片留白，同时严格保持 1:1 原生像素。"""
+    MARGIN = 64
+    TOP_STRIPE = 14
+    GAP_X = 28
+    GAP_Y = 28
+    PAD_X = 16
+    LABEL_H = 68
+    CELL_BOTTOM = 42
+    TITLE_H = 76
+    SEC_GAP_X = 56
+    SEC_GAP_Y = 44
+    FOOTER_H = 68
+    COL_BG = "#FAFAFD"
+    COL_LINE = "#E1E2EE"
+    PANEL_BG = "#F6F7FC"
+    INK = "#272840"
+    PURPLE = "#6767A9"
+    MUTED = "#666B7E"
+    ACCENT = manifest.get("accent", "#8E6FC0")
+
+    sec_by_group = {s["group"]: s for s in manifest["sections"]}
+    by_group = {}
+    for s in manifest["sections"]:
+        g_assets = [a for a in assets if a["group"] == s["group"]]
+        assert g_assets, f"分区没有素材：{s['group']}"
+        by_group[s["group"]] = g_assets
+
+    assert set(by_group.keys()) == {"01_三视图", "02_表情", "03_服装", "04_道具细节"}, (
+        "compact 模式需要标准四分区：01_三视图 / 02_表情 / 03_服装 / 04_道具细节"
+    )
+
+    def grid_spec(group, cols):
+        g_assets = by_group[group]
+        cw = max(a["dimensions"][0] for a in g_assets) + PAD_X * 2
+        ch = max(a["dimensions"][1] for a in g_assets) + LABEL_H + CELL_BOTTOM
+        rows_cnt = (len(g_assets) + cols - 1) // cols
+        w = cols * cw + (cols - 1) * GAP_X
+        h = TITLE_H + rows_cnt * ch + (rows_cnt - 1) * GAP_Y
+        return dict(group=group, sec=sec_by_group[group], assets=g_assets,
+                    cols=cols, rows=rows_cnt, cw=cw, ch=ch, w=w, h=h)
+
+    gA = grid_spec("01_三视图", 3)
+    gB = grid_spec("02_表情", 4)
+    gC = grid_spec("03_服装", 4)
+    gD = grid_spec("04_道具细节", 7)
+
+    top_w = gA["w"] + SEC_GAP_X + gB["w"]
+    block_w = max(top_w, gD["w"])
+    board_w = MARGIN * 2 + block_w
+
+    # 上带：右侧 B (4x2) 决定高度；左侧上方放标题信息卡，下方放 A (3x1)，底部严格齐平
+    band1_y = TOP_STRIPE + MARGIN
+    hdr_gap = 36
+    hdr_min_h = 460
+    if gB["h"] >= gA["h"] + hdr_min_h + hdr_gap:
+        band1_h = gB["h"]
+        hdr_h = band1_h - gA["h"] - hdr_gap
+        a_y = band1_y + hdr_h + hdr_gap
+        b_y = band1_y
+    else:
+        hdr_h = hdr_min_h
+        band1_h = max(gA["h"] + hdr_h + hdr_gap, gB["h"])
+        a_y = band1_y + hdr_h + hdr_gap
+        b_y = band1_y + (band1_h - gB["h"]) // 2
+
+    top_x0 = MARGIN + (block_w - top_w) // 2
+    a_x = top_x0
+    b_x = a_x + gA["w"] + SEC_GAP_X
+
+    # 中带：04_道具细节 7 列满宽一字排开
+    band2_y = band1_y + band1_h + SEC_GAP_Y
+    d_x = MARGIN + (block_w - gD["w"]) // 2
+    d_y = band2_y
+
+    # 下带：左侧 03_服装 4 列 + 右侧 3 列参考原图与设定档案卡（与服装区底齐平）
+    band3_y = band2_y + gD["h"] + SEC_GAP_Y
+    c_x = top_x0
+    c_y = band3_y
+    info_x = c_x + gC["w"] + SEC_GAP_X
+    info_w = (top_x0 + top_w) - info_x
+    info_y = c_y
+    info_h = gC["h"]
+
+    board_h = band3_y + gC["h"] + FOOTER_H + 16
+    assert board_w > board_h, f"未满足横版要求：{board_w} x {board_h}"
+
+    placements = []
+    section_layout = []
+
+    def place_grid(g, sx, sy):
+        section_layout.append(dict(
+            group=g["group"], title=g["sec"]["title"], note=g["sec"].get("note", ""),
+            x=sx, y=sy, width=g["w"], height=g["h"],
+            line_y=sy + TITLE_H - 16, count=len(g["assets"]),
+            bounds=[max(0, sx - 24), max(0, sy - 20),
+                    min(board_w, sx + g["w"] + 24), min(board_h, sy + g["h"] + 20)],
+        ))
+        grid_y0 = sy + TITLE_H
+        for idx, asset in enumerate(g["assets"]):
+            r_i, c_i = divmod(idx, g["cols"])
+            cell_x = sx + c_i * (g["cw"] + GAP_X)
+            cell_y = grid_y0 + r_i * (g["ch"] + GAP_Y)
+            w, h = asset["dimensions"]
+            x = cell_x + PAD_X + (g["cw"] - PAD_X * 2 - w) // 2
+            y = cell_y + LABEL_H + (g["ch"] - LABEL_H - CELL_BOTTOM - h) // 2
+            placements.append(dict(
+                id=asset["id"], file=asset["path"], group=asset["group"],
+                x=x, y=y, width=w, height=h, scale=1.0,
+                cell=[cell_x, cell_y, g["cw"], g["ch"]],
+            ))
+
+    place_grid(gA, a_x, a_y)
+    place_grid(gB, b_x, b_y)
+    place_grid(gD, d_x, d_y)
+    place_grid(gC, c_x, c_y)
+
+    board = Image.new("RGB", (board_w, board_h), "white")
+    draw = ImageDraw.Draw(board)
+    draw.rectangle((0, 0, board_w, TOP_STRIPE), fill=ACCENT)
+
+    # ---- 绘制左上标题与规格信息面板 ----
+    draw.rounded_rectangle((a_x, band1_y, a_x + gA["w"], band1_y + hdr_h),
+                           radius=28, fill=PANEL_BG, outline=COL_LINE, width=3)
+    draw.rounded_rectangle((a_x, band1_y, a_x + 20, band1_y + hdr_h),
+                           radius=8, fill=ACCENT)
+    hx = a_x + 68
+    hw = gA["w"] - 120
+    hy = band1_y + 44
+
+    tag_text = manifest.get("form_badge") or "紧致横版设定板 · 1:1 原生像素"
+    tag_font = font(42, bold=True)
+    tag_w = int(draw.textlength(tag_text, font=tag_font)) + 52
+    draw.rounded_rectangle((hx, hy, hx + tag_w, hy + 72), radius=36, fill=ACCENT)
+    draw.text((hx + 26, hy + 10), tag_text, font=tag_font, fill="white")
+
+    spec_text = f"横版 {board_w:,} × {board_h:,} px  ·  宽高比 {board_w / board_h:.2f} : 1  ·  22 张 1:1"
+    spec_font = fit_font(draw, spec_text, hw - tag_w - 36, 40, minimum=24)
+    spec_w = draw.textlength(spec_text, font=spec_font)
+    draw.text((a_x + gA["w"] - 52 - spec_w, hy + 14), spec_text, font=spec_font, fill=MUTED)
+
+    hy += 102
+    title_font = fit_font(draw, manifest["board_title"], hw, 112, minimum=52, bold=True)
+    draw.text((hx, hy), manifest["board_title"], font=title_font, fill=INK)
+    hy += title_font.getbbox("国Ag")[3] + 28
+
+    sub_font = fit_font(draw, manifest["board_subtitle"], hw, 48, minimum=26)
+    draw.text((hx, hy), manifest["board_subtitle"], font=sub_font, fill=MUTED)
+    hy += sub_font.getbbox("国Ag")[3] + 34
+
+    summary_text = manifest.get("board_summary") or manifest.get("unseen_design", "")
+    if summary_text:
+        sum_font = font(46)
+        draw_wrapped_text(draw, summary_text, hx, hy, hw, sum_font, INK, line_gap=18, max_lines=3)
+
+    # ---- 绘制各分区标题栏 ----
+    for s in section_layout:
+        sx, sy, sw = s["x"], s["y"], s["width"]
+        tf = fit_font(draw, s["title"], int(sw * 0.48), 54, minimum=34, bold=True)
+        draw.text((sx, sy), s["title"], font=tf, fill=PURPLE)
+        if s["note"]:
+            nf = fit_font(draw, s["note"], int(sw * 0.50), 34, minimum=22)
+            nw = draw.textlength(s["note"], font=nf)
+            draw.text((sx + sw - nw, sy + 16), s["note"], font=nf, fill=MUTED)
+        draw.line((sx, s["line_y"], sx + sw, s["line_y"]), fill=COL_LINE, width=4)
+
+    # ---- 绘制右下「参考原图与设定档案」面板（严格填满下带右侧 3 列）----
+    panel_title = "参考原图对照与核心设定"
+    pt_font = fit_font(draw, panel_title, int(info_w * 0.60), 54, minimum=34, bold=True)
+    draw.text((info_x, info_y), panel_title, font=pt_font, fill=PURPLE)
+    pn_text = manifest.get("source_credit", "原始立绘与配色色卡")
+    pn_font = fit_font(draw, pn_text, int(info_w * 0.42), 32, minimum=20)
+    pn_w = draw.textlength(pn_text, font=pn_font)
+    draw.text((info_x + info_w - pn_w, info_y + 18), pn_text, font=pn_font, fill=MUTED)
+    draw.line((info_x, info_y + TITLE_H - 16, info_x + info_w, info_y + TITLE_H - 16),
+              fill=COL_LINE, width=4)
+
+    card_y0 = info_y + TITLE_H
+    card_h = info_h - TITLE_H
+    draw.rounded_rectangle((info_x, card_y0, info_x + info_w, card_y0 + card_h),
+                           radius=28, fill=PANEL_BG, outline=COL_LINE, width=3)
+
+    # 左侧放原始参考图等比预览，右侧放色卡与核对要点
+    repo_root = find_repo_root(ROOT)
+    ref_rel = manifest.get("board_reference_image") or manifest.get("primary_reference")
+    ref_path = None
+    if ref_rel:
+        for cand in [repo_root / ref_rel, ROOT / ref_rel]:
+            if cand.is_file():
+                ref_path = cand
+                break
+
+    pad = 48
+    ref_box_w = int(info_w * 0.45) if ref_path else 0
+    if ref_path:
+        rx0, ry0 = info_x + pad, card_y0 + pad
+        rw_max, rh_max = ref_box_w - pad, card_h - pad * 2 - 64
+        draw.rounded_rectangle((rx0, ry0, rx0 + rw_max, ry0 + rh_max),
+                               radius=20, fill="white", outline=COL_LINE, width=2)
+        with Image.open(ref_path) as rim:
+            r_rgba = rim.convert("RGBA")
+            r_bg = Image.new("RGBA", r_rgba.size, "white")
+            r_bg.alpha_composite(r_rgba)
+            r_rgb = r_bg.convert("RGB")
+            r_rgb.thumbnail((rw_max - 32, rh_max - 32), Image.Resampling.LANCZOS)
+            px = rx0 + (rw_max - r_rgb.width) // 2
+            py = ry0 + (rh_max - r_rgb.height) // 2
+            board.paste(r_rgb, (px, py))
+        rcap = "原始参考立绘对照（仅作参照展示，非 1:1 计分素材）"
+        rcap_f = fit_font(draw, rcap, rw_max, 34, minimum=20)
+        rcap_w = draw.textlength(rcap, font=rcap_f)
+        draw.text((rx0 + (rw_max - rcap_w) / 2, ry0 + rh_max + 16), rcap, font=rcap_f, fill=MUTED)
+
+    tx0 = info_x + ref_box_w + pad
+    tw = (info_x + info_w - pad) - tx0
+    ty = card_y0 + pad
+
+    palette = manifest.get("palette") or []
+    if palette:
+        draw.text((tx0, ty), "核心配色色卡", font=font(56, bold=True), fill=INK)
+        ty += 84
+        cols_p = min(3, max(1, len(palette)))
+        sw_gap = 24
+        sw_w = (tw - (cols_p - 1) * sw_gap) // cols_p
+        sw_h = 160
+        for idx_p, item in enumerate(palette[:6]):
+            pr, pc = divmod(idx_p, cols_p)
+            sx0 = tx0 + pc * (sw_w + sw_gap)
+            sy0 = ty + pr * (sw_h + 24)
+            color_hex = item["hex"]
+            draw.rounded_rectangle((sx0, sy0, sx0 + sw_w, sy0 + sw_h),
+                                   radius=20, fill="white", outline=COL_LINE, width=2)
+            draw.rounded_rectangle((sx0 + 18, sy0 + 18, sx0 + 142, sy0 + sw_h - 18),
+                                   radius=14, fill=color_hex, outline="#D0D3E2", width=2)
+            lbl_f = fit_font(draw, item["name"], sw_w - 178, 42, minimum=24, bold=True)
+            draw.text((sx0 + 160, sy0 + 28), item["name"], font=lbl_f, fill=INK)
+            draw.text((sx0 + 160, sy0 + 92), color_hex.upper(), font=font(34), fill=MUTED)
+        rows_p = (min(6, len(palette)) + cols_p - 1) // cols_p
+        ty += rows_p * (sw_h + 24) + 38
+
+    notes = manifest.get("design_highlights") or []
+    if notes:
+        draw.text((tx0, ty), "关键设定核对要点", font=font(56, bold=True), fill=INK)
+        ty += 84
+        nf = font(46)
+        for line in notes:
+            if ty > card_y0 + card_h - 240:
+                break
+            ty = draw_wrapped_text(draw, "• " + line, tx0, ty, tw, nf, INK, line_gap=16, max_lines=2)
+            ty += 22
+
+    credit_block = manifest.get("rights") or manifest.get("footnote", "")
+    if credit_block and ty < card_y0 + card_h - 100:
+        div_y = card_y0 + card_h - 204
+        draw.line((tx0, div_y, tx0 + tw, div_y), fill=COL_LINE, width=3)
+        draw_wrapped_text(draw, credit_block, tx0, div_y + 24, tw, font(38), MUTED, line_gap=14, max_lines=3)
+
+    # ---- 粘贴全部 22 张 1:1 原生素材并逐字节自检 ----
+    by_id = {a["id"]: a for a in assets}
+    verification = []
+    for place in placements:
+        asset = by_id[place["id"]]
+        cx, cy, cw, ch = place["cell"]
+        draw.rounded_rectangle((cx, cy, cx + cw, cy + ch), radius=24,
+                               fill=COL_BG, outline=COL_LINE, width=3)
+        label = place["id"].split("_", 2)[-1]
+        note = (asset.get("label") or "").strip()
+        if note in ("", label):
+            note = ""
+        label_font = fit_font(draw, label, cw - PAD_X * 2, 44, minimum=22, bold=True)
+        lw = draw.textlength(label, font=label_font)
+        draw.text((cx + (cw - lw) / 2, cy + 14), label, font=label_font, fill=INK)
+        with Image.open(ROOT / asset["path"]) as im:
+            rgba = im.convert("RGBA")
+            white = Image.new("RGBA", rgba.size, "white")
+            white.alpha_composite(rgba)
+            original_on_white = white.convert("RGB")
+            board.paste(original_on_white, (place["x"], place["y"]))
+            patch = board.crop((place["x"], place["y"],
+                                place["x"] + place["width"], place["y"] + place["height"]))
+            assert patch.tobytes() == original_on_white.tobytes(), f"像素校验失败：{asset['id']}"
+        caption = f'{asset["dimensions"][0]} × {asset["dimensions"][1]} px · 1:1'
+        if note:
+            caption = f"{note} · {caption}"
+        cap_font = fit_font(draw, caption, cw - PAD_X * 2, 30, minimum=18)
+        cap_w = draw.textlength(caption, font=cap_font)
+        draw.text((cx + (cw - cap_w) / 2, cy + ch - CELL_BOTTOM + 6), caption,
+                  font=cap_font, fill=MUTED)
+        verification.append(dict(id=asset["id"], pixel_match=True, scale=1.0,
+                                 x=place["x"], y=place["y"],
+                                 width=place["width"], height=place["height"]))
+
+    footnote = manifest["footnote"]
+    draw.text((MARGIN, board_h - 58), footnote,
+              font=fit_font(draw, footnote, board_w - MARGIN * 2, 32, minimum=20), fill=MUTED)
+
+    native = OUT / manifest["native_name"]
+    board.save(native, optimize=False, compress_level=6)
+
+    preview = board.copy()
+    preview.thumbnail((4200, 4200), Image.Resampling.LANCZOS)
+    preview_path = OUT / manifest["preview_name"]
+    preview.save(preview_path, quality=92, subsampling=0)
+    assert preview.size[0] > preview.size[1], "预览图未保持横版"
+
+    with Image.open(native) as saved:
+        assert saved.size == (board_w, board_h)
+        saved.verify()
+
+    layout = dict(
+        character=manifest["character"], orientation="landscape",
+        board_dimensions=[board_w, board_h],
+        board_aspect_ratio=round(board_w / board_h, 4),
+        preview_dimensions=list(preview.size),
+        native_file=native.name, preview_file=preview_path.name,
+        original_scale=1.0, geometry_resized=False, geometry_cropped=False,
+        alpha_compositing="原图透明像素合成白底，独立原图保持原文件",
+        layout_mode="compact（紧凑横版网格：左三视图+右4×2表情 / 中7列道具 / 左4列服装+右参考档案）",
+        sections=[dict(group=s["group"], title=s["title"], note=s["note"],
+                       x=s["x"], y=s["y"], width=s["width"], height=s["height"],
+                       bounds=s["bounds"], count=s["count"]) for s in section_layout],
+        selections=selections, assets=assets, placements=placements,
+        verification=verification,
+    )
+    (OUT / "拼接布局与素材索引.json").write_text(
+        json.dumps(layout, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    print(json.dumps(dict(status="success", layout_mode="compact",
+                          native=str(native), preview=str(preview_path),
+                          dimensions=[board_w, board_h],
+                          aspect_ratio=round(board_w / board_h, 3),
+                          preview_dimensions=list(preview.size),
+                          asset_count=len(assets), pixel_match_count=len(verification)),
+                     ensure_ascii=False))
+    sys.exit(0)
+
+
+if manifest.get("layout_mode") == "compact":
+    compose_compact(manifest, selections, assets, record_dir)
+
 # ---------------------------------------------------------------- 横版布局参数
 MARGIN = 110
 GAP_X = 56

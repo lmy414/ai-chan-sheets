@@ -1,0 +1,54 @@
+{
+  "character": "MiniMax 娘（海螺 AI · 科幻导播形态）",
+  "form": "科幻导播形态",
+  "source_page": "https://xn--pssy23gqgbz2d718b.com/works/minimax-39e3cc76384f.html",
+  "author": "@甶丶（pixiv 72492206）",
+  "license": "CC BY-NC-SA 4.0",
+  "note": "原始参考为 2640×1560 科幻三视图（星野×海螺导播），三张裁切图仅用于生图时按单视角独立参照，已去除标题与右下角角标以防模型复制文字。",
+  "reference_images": [
+    {
+      "file": "原图_科幻三视图_星野海螺导播.png",
+      "size": [
+        2640,
+        1560
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 2188987,
+      "sha256": "da30e739b49139e3cc76384ff675d694e0cc9bb43911aee0c2a2c757a0aa363c"
+    },
+    {
+      "file": "裁切_正面.png",
+      "size": [
+        950,
+        1295
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 829676,
+      "sha256": "4d04f8edb2158d98874821d11325d27e1123eaf361ca7d132c7d893985fa4b5b"
+    },
+    {
+      "file": "裁切_左侧.png",
+      "size": [
+        934,
+        1295
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 690748,
+      "sha256": "2b4629b220ec7593fd5d1d9dfad34f33ca2b2637ab150d86e59fea90e937cd5b"
+    },
+    {
+      "file": "裁切_背面.png",
+      "size": [
+        960,
+        1295
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 622069,
+      "sha256": "065d0a54a14194950cccb61d804cbb1c6e20b3d60aac97eeb4c5c68b99c2a580"
+    }
+  ]
+}

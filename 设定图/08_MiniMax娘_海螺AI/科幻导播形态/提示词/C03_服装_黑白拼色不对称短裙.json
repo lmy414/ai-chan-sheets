@@ -1,0 +1,16 @@
+{
+  "id": "C03_服装_黑白拼色不对称短裙",
+  "group": "03_服装",
+  "label": "黑白拼色不对称短裙",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@A03_三视图_背面",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body high-waisted asymmetric white-and-black mini skirt facing front, floating cleanly with no wearer. Preserve exact left/right layout from reference: white waistband with silver-black metallic carabiner and chain loop attached at viewer RIGHT hip; viewer LEFT half is a smooth white skirt panel with a straight thin magenta-red hem line and a small coral-pink MiniMax audio-waveform icon printed at the lower inner corner next to the thigh slit; viewer RIGHT half is black pleated fabric with a wavy magenta-red pulse line along the hem. No legs, no top.",
+  "inferred_details": true
+}

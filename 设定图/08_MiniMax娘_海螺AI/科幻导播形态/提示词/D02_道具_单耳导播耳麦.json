@@ -1,0 +1,15 @@
+{
+  "id": "D02_道具_单耳导播耳麦",
+  "group": "04_道具细节",
+  "label": "单耳导播耳麦",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_左侧.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the single-ear sci-fi broadcast headset from the reference. Sleek silver-white circular earcup with glowing rose-pink ring accent and metallic housing, slim curved over-ear clip/mount, and a slender silver-grey flexible boom arm ending in a neat compact white-silver microphone capsule. No head, no ear.",
+  "inferred_details": true
+}

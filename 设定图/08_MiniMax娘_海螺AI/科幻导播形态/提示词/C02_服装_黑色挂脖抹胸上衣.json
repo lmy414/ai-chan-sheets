@@ -1,0 +1,15 @@
+{
+  "id": "C02_服装_黑色挂脖抹胸上衣",
+  "group": "03_服装",
+  "label": "黑色挂脖抹胸上衣",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body black fitted halter-neck sweetheart-neckline bodice/crop top facing front, floating cleanly with no wearer. Preserve exact structure from reference: fitted matte-black sweetheart bust silhouette tapering neatly to the waist, narrow black halter straps rising to a high black choker-like neck collar with small central dark-metal clasp, forming a clean teardrop/diamond collarbone cutout. No jacket, no skirt.",
+  "inferred_details": true
+}

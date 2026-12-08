@@ -1,0 +1,55 @@
+{
+  "id": "D04_道具_胶片纹半透明触手",
+  "group": "04_道具细节",
+  "label": "胶片纹半透明触手",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_背面.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated sci-fi material study of TWO graceful curving translucent octopus tentacles from the reference. Show the exact luminous jelly-like strawberry-pink to warm coral-orange gradient translucency, crisp white cinema filmstrip sprocket holes and frame lines running along the outer side, and neatly arrayed rows of pale translucent circular suction cups along the inner curve, tapering to curled glowing tips. No person, no hub.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:32:16.058212+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_正面.png": "4d04f8edb2158d98874821d11325d27e1123eaf361ca7d132c7d893985fa4b5b",
+    "参考原图/08_MiniMax娘_海螺AI/科幻导播形态/裁切_背面.png": "065d0a54a14194950cccb61d804cbb1c6e20b3d60aac97eeb4c5c68b99c2a580"
+  },
+  "finished_at": "2026-12-08T15:32:33.637471+00:00",
+  "elapsed_seconds": 17.579,
+  "output": "04_道具细节/D04_道具_胶片纹半透明触手.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "740f2b1edfdf17f1fb0511f3a52908f156e1de14bc86e72a4a60f46ad451856b",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 2689,
+    "input_tokens_details": {
+      "image_tokens": 2460,
+      "text_tokens": 229
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5200
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}
