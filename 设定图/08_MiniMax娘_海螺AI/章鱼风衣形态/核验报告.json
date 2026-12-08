@@ -1,0 +1,106 @@
+{
+  "status": "pass",
+  "date": "2026-12-08",
+  "character": "MiniMax 娘（海螺 AI · 章鱼风衣形态）",
+  "layout_mode": "compact",
+  "asset_fill_ratio": 0.7068,
+  "expected_assets": 22,
+  "asset_count": 22,
+  "prompt_count": 22,
+  "record_count": 22,
+  "generation_channel": "本机直连 OpenAI /v1/images/edits（未经过 Magpie 网关）",
+  "models": {
+    "gpt-image-2.6-sunburst": 5,
+    "gpt-image-2.6-flare": 17
+  },
+  "quality": "high",
+  "reference_hash_checks": 45,
+  "source_files_verified": 2,
+  "board": {
+    "project": "章鱼风衣形态",
+    "status": "pass",
+    "native": "08_MiniMax娘_章鱼风衣形态_横版完整设定图_原像素.png",
+    "native_size": [
+      11300,
+      7090
+    ],
+    "aspect_ratio": 1.5938,
+    "placements": 22,
+    "byte_match": 22,
+    "byte_mismatch": [],
+    "size_issues": [],
+    "asset_overlaps": 0,
+    "cell_overlaps": 0,
+    "duplicate_assets": 0,
+    "problems": []
+  },
+  "slices": [
+    {
+      "group": "01_三视图",
+      "file": "横版完整设定图_01_三视图_原图.png",
+      "crop": [
+        40,
+        708,
+        4848,
+        3494
+      ],
+      "size": [
+        4808,
+        2786
+      ],
+      "sha256": "2122b787628811589aadce52206fd9aa901918208a5d97d0f2888ed5c09b2206"
+    },
+    {
+      "group": "02_表情",
+      "file": "横版完整设定图_02_表情_原图.png",
+      "crop": [
+        4856,
+        58,
+        11260,
+        3494
+      ],
+      "size": [
+        6404,
+        3436
+      ],
+      "sha256": "a9f37a1077ad1b42dfc6968df3b118885f4dff0c281902934de3bd467174a539"
+    },
+    {
+      "group": "04_道具细节",
+      "file": "横版完整设定图_04_道具细节_原图.png",
+      "crop": [
+        54,
+        3498,
+        11246,
+        5260
+      ],
+      "size": [
+        11192,
+        1762
+      ],
+      "sha256": "f716e513bdc836a079f3bc2421f38dc83313ea2eead2ee162ff87f60f5ee4676"
+    },
+    {
+      "group": "03_服装",
+      "file": "横版完整设定图_03_服装_原图.png",
+      "crop": [
+        40,
+        5264,
+        6444,
+        7026
+      ],
+      "size": [
+        6404,
+        1762
+      ],
+      "sha256": "c874014d2eabd0fabe725db0efe4903a18453608e844ae2a7dda05be7294735a"
+    }
+  ],
+  "accepted_asset_usage": {
+    "input_tokens": 79027,
+    "output_tokens": 53904,
+    "note": "仅统计当前采用的 22 张素材；精修前版本保存在 审图历史/。"
+  },
+  "primary_reference_sha256": "f5039f25a0c674ab103e3bbbc98d89d8db905c43c78b762faa1b635b116c107d",
+  "note": "已独立核验母版内 22 张素材逐字节一致与 4 张原像素切片逐字节一致。原像素母版归档在本地工作区，可用 scripts/compose_landscape.py 直接从本目录独立素材 1:1 重建。"
+}

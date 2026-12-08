@@ -1,0 +1,32 @@
+{
+  "character": "MiniMax 娘（海螺 AI · 章鱼风衣形态）",
+  "form": "章鱼风衣形态",
+  "source": "用户于 2026-12-08 提供的原始立绘附件（透明底 PNG，1052×1870）",
+  "author": "未标注",
+  "license": "unknown",
+  "note": "保留原始透明底 PNG，同时提供白底 RGB 合成副本供图像编辑接口安全读取（避免 alpha 通道被误判为编辑遮罩）。",
+  "reference_images": [
+    {
+      "file": "原图_立绘_章鱼风衣.png",
+      "size": [
+        1052,
+        1870
+      ],
+      "format": "PNG",
+      "mode": "RGBA",
+      "bytes": 1499630,
+      "sha256": "f5039f25a0c674ab103e3bbbc98d89d8db905c43c78b762faa1b635b116c107d"
+    },
+    {
+      "file": "白底参考_立绘_章鱼风衣.png",
+      "size": [
+        1052,
+        1870
+      ],
+      "format": "PNG",
+      "mode": "RGB",
+      "bytes": 1014320,
+      "sha256": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "C04_服装_声波短袜与红白运动鞋",
+  "group": "03_服装",
+  "label": "声波短袜与红白运动鞋",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated matching pair of cream-white crew socks (each with one coral-red horizontal stripe near top cuff and a coral-red MiniMax audio-waveform logo on front) paired directly with the matching pair of chunky cream-white and coral-red dad sneakers (coral-red laces, small red waveform logo on tongue top, coral-red wing side accent, chunky white sculpted midsole with coral-red toe tip). No legs or skin.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:31:38.261589+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/01_三视图/A01_三视图_正面.png": "d0c65466d622bb5a0e8dca1a400be28f02bab5c5ffb2106f204cb6f8524e3a18",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a"
+  },
+  "finished_at": "2026-12-08T15:31:56.215371+00:00",
+  "elapsed_seconds": 17.954,
+  "output": "03_服装/C04_服装_声波短袜与红白运动鞋.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "93d1b0e10b079c263e961309c36aad03f50e42b662487b74c87965f903e43b5d",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3239,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 231
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5750
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

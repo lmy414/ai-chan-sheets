@@ -1,0 +1,15 @@
+{
+  "id": "D01_道具_小章鱼贝雷帽",
+  "group": "04_道具细节",
+  "label": "小章鱼贝雷帽",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated headwear study of ONLY the cream-white beret with the mini coral-red octopus mascot perched on top. Faithfully preserve every detail: soft cream-white beret crown, dark slate-grey band with white square filmstrip perforations around the rim, coral-red ribbon bow pinned on viewer-LEFT side, embroidered red MiniMax waveform emblem on viewer-RIGHT front of crown, and the plump cute glossy coral-red mini octopus with two big black eyes (white shines), tiny ear fins and little rounded tentacle feet sitting on top. No hair, no head.",
+  "inferred_details": false
+}

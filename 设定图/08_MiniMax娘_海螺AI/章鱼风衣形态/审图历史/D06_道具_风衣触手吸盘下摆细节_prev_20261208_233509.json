@@ -1,0 +1,56 @@
+{
+  "id": "D06_道具_风衣触手吸盘下摆细节",
+  "group": "04_道具细节",
+  "label": "风衣触手吸盘下摆细节",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated costume fabric detail study showing a curved cluster of the split octopus-tentacle coat tail strips from the coral-red trench coat. Highlight the glossy salmon/coral-red fabric curving into elegant curled tentacle tips, the neatly spaced dark charcoal round rivet buttons mimicking suction cups along the front strips, and the layered warm-orange and rose-pink inner lining strips underneath. No legs, no skirt.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:32:36.493871+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a",
+    "设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/01_三视图/A01_三视图_正面.png": "d0c65466d622bb5a0e8dca1a400be28f02bab5c5ffb2106f204cb6f8524e3a18"
+  },
+  "finished_at": "2026-12-08T15:32:55.698914+00:00",
+  "elapsed_seconds": 19.205,
+  "output": "04_道具细节/D06_道具_风衣触手吸盘下摆细节.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "566dfe960927bb2694d46f76600f5acd784fce4a6d9c45b8c1b6fb656afbc73b",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3237,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 229
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5748
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。",
+  "archived_reason": "去除多余感叹号、修正连续声波标与留白"
+}

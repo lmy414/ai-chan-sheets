@@ -1,0 +1,15 @@
+{
+  "id": "C03_服装_灰蓝格纹短裙与腰带",
+  "group": "03_服装",
+  "label": "灰蓝格纹短裙与腰带",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body high-waisted slate blue-grey fine white grid plaid A-line mini skirt paired with its thin black leather belt and rectangular gold buckle, facing front, floating cleanly with no wearer. Include the two small gold D-ring belt loops on the belt (without the voice recorder or clapperboard hanging, as those are separate props). Clean plaid lines, no coat, no legs.",
+  "inferred_details": true
+}

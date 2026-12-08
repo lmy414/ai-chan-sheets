@@ -1,0 +1,55 @@
+{
+  "id": "B01_表情_元气大笑",
+  "group": "02_表情",
+  "label": "元气大笑",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png"
+  ],
+  "prompt": "Use the supplied reference illustration for the EXACT SAME anime character MiniMax-chan (Octopus Trench-Coat form). Hair: fluffy lively wavy shoulder-length bob, warm peach-orange on top smoothly gradienting into vivid strawberry-pink at the curled outward-flicking tips. Eyes: bright vivid coral-red/crimson anime eyes. Tiny white stud earring on ear. Beret & mini octopus mascot: cream-white beret tilted toward HER RIGHT (viewer LEFT in front view), featuring a dark slate-grey hatband patterned with small white cinema filmstrip squares, a coral-red ribbon bow pinned on HER RIGHT brim (viewer LEFT), a red MiniMax audio-waveform emblem embroidered on the front-left of the beret crown (viewer RIGHT), and a plump cute glossy coral-red mini octopus mascot plush perched right on top of the beret (two large round black eyes with white shines, two little ear fins, tiny rounded tentacle nubs). Neckwear & badge: thin black choker with a small gold clasp holding a coral-red round bead drop; a dark charcoal-brown lanyard around her neck with a gold lobster clasp holding a vertical rounded-rectangle cream-white press ID badge printed with the red MiniMax waveform emblem resting over her torso above the belt. Inner top: simple cream-white crewneck T-shirt (subtle pink-red collar stitching) tucked cleanly into the skirt. Signature octopus-tentacle trench coat: open long vibrant coral-red/salmon-red glossy trench coat featuring double-layered capelet storm flaps over the shoulders (coral-red top layer, warm orange under-layer), relaxed long sleeves with wide upturned slate blue-grey cuffs, and a dramatic split skirted lower hem dividing below the waist into multiple gracefully curling octopus-tentacle coat tails—each front coral-red tentacle tail lined along its inner curve with a row of dark charcoal circular rivet buttons mimicking suction cups, and inner/back coat tails fanning out in layered coral-pink, warm orange, and rose-red curled tentacle tips. Skirt & belt charms: high-waisted slate blue-grey fine white plaid mini skirt, secured with a thin black leather belt and rectangular gold buckle. Hanging from the belt via gold rings and lobster clasps are TWO exact charms: on HER RIGHT hip (viewer LEFT-center) a cream-white mini voice recorder with black top cap and red circular record button; on HER LEFT hip (viewer RIGHT) a tiny black-and-white striped movie clapperboard charm. Socks & sneakers: cream-white crew socks with one coral-red stripe near the cuff and a coral-red MiniMax waveform logo on the front shin; chunky cream-white dad sneakers with coral-red laces, small red waveform logo on tongue top, coral-red wing/chevron side panel accent, and coral-red toe-tip outsole.\nClean, crisp 2D Japanese anime character reference illustration faithfully matching the linework, color palette, cel shading and proportions of the supplied reference art. Opaque pure solid white (#FFFFFF) background with no floor line, no cast shadow, no grid, no text, no letters, no watermark, no border, no callout lines. Draw strictly ONE centered requested asset with clean white margin on all four sides and zero cropping.\nSquare head-and-shoulders expression portrait, level front-facing view, keeping the entire mini red octopus on top of the cream beret and full peach-pink wavy hair inside frame, showing black bead choker, lanyard top, white tee neckline and coral-orange layered trench-coat shoulders along bottom edge. No hands in frame. Expression: bright radiant open-mouth laugh matching the original reference art—sparkling wide coral-red eyes, upbeat arched brows, cheerful wide open laughing mouth, light rosy cheeks.",
+  "inferred_details": false,
+  "status": "success",
+  "started_at": "2026-12-08T15:26:14.554689+00:00",
+  "attempt": 2,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/01_三视图/A01_三视图_正面.png": "d0c65466d622bb5a0e8dca1a400be28f02bab5c5ffb2106f204cb6f8524e3a18",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a"
+  },
+  "finished_at": "2026-12-08T15:27:05.908840+00:00",
+  "elapsed_seconds": 51.354,
+  "output": "02_表情/B01_表情_元气大笑.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "e1c3be78a1e0eab31f00adbbc34909cea3e04bb27f45f6921422cca80f634a8e",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-sunburst",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3797,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 789
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 6308
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

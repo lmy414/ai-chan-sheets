@@ -1,0 +1,16 @@
+{
+  "id": "C01_服装_珊瑚红章鱼触手风衣",
+  "group": "03_服装",
+  "label": "珊瑚红章鱼触手风衣",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "@A03_三视图_背面",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated off-body open long coral-red octopus-tentacle trench coat displayed front-facing, floating cleanly with no wearer. Faithfully preserve every detail: glossy coral-red body, double-layered capelet shoulder storm flaps (coral-red top, warm orange under-layer), long sleeves with wide slate blue-grey upturned cuffs, and the signature lower hem splitting into multiple curling octopus-tentacle tails lined with dark charcoal circular rivet buttons (suction cups) along the front strips and warm-orange/rose-pink layered inner tentacle tails. No tee, no skirt.",
+  "inferred_details": true
+}

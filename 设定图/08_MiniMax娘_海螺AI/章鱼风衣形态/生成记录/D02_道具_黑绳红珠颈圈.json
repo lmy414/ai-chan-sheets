@@ -1,0 +1,55 @@
+{
+  "id": "D02_道具_黑绳红珠颈圈",
+  "group": "04_道具细节",
+  "label": "黑绳红珠颈圈",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated accessory study of ONLY the thin black leather choker necklace from the reference. Slender matte-black choker loop with a tiny brushed-gold front bail/clasp suspending a single smooth round glossy coral-red pearl/bead pendant at the center. No neck, no lanyard.",
+  "inferred_details": true,
+  "status": "success",
+  "started_at": "2026-12-08T15:31:56.255708+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a",
+    "设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/01_三视图/A01_三视图_正面.png": "d0c65466d622bb5a0e8dca1a400be28f02bab5c5ffb2106f204cb6f8524e3a18"
+  },
+  "finished_at": "2026-12-08T15:32:16.404631+00:00",
+  "elapsed_seconds": 20.149,
+  "output": "04_道具细节/D02_道具_黑绳红珠颈圈.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "29da12d47d383070b48149ce87632bb926787494099a19b2c563873ce5babc76",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3213,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 205
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5724
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}

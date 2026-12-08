@@ -1,0 +1,15 @@
+{
+  "id": "C04_服装_声波短袜与红白运动鞋",
+  "group": "03_服装",
+  "label": "声波短袜与红白运动鞋",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "@A01_三视图_正面",
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nIsolated matching pair of cream-white crew socks (each with one coral-red horizontal stripe near top cuff and a coral-red MiniMax audio-waveform logo on front) paired directly with the matching pair of chunky cream-white and coral-red dad sneakers (coral-red laces, small red waveform logo on tongue top, coral-red wing side accent, chunky white sculpted midsole with coral-red toe tip). No legs or skin.",
+  "inferred_details": true
+}

@@ -1,0 +1,55 @@
+{
+  "id": "D05_道具_迷你场记板挂件",
+  "group": "04_道具细节",
+  "label": "迷你场记板挂件",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Match the exact item shown in the supplied reference art—preserving its exact silhouette, proportions, colors, stitching, hardware, and material finish. Clean 2D anime linework and restrained cel shading matching the reference art. Large centered readable isolated product silhouette on opaque pure solid white (#FFFFFF) in a 1:1 square with comfortable white margin on all four sides. Show ONLY the requested detached item (or explicitly named matching pair). NO person, NO head, NO hands, NO skin, NO mannequin, NO stand, NO text, NO labels, NO border, NO extra props.\nClose-up isolated prop study of ONLY the mini movie clapperboard belt charm from the reference. Compact matte-black square film slate with a hinged angled clapper stick on top featuring crisp black-and-white diagonal stripes, attached at the upper corner to a polished gold keyring and swivel lobster clasp. No text written on slate, no belt.",
+  "inferred_details": false,
+  "status": "success",
+  "started_at": "2026-12-08T15:32:25.553746+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "参考原图/08_MiniMax娘_海螺AI/章鱼风衣形态/白底参考_立绘_章鱼风衣.png": "435ff830603a9c6fe2573624f004f02d49ae1556bd518445668ff976942d977a",
+    "设定图/08_MiniMax娘_海螺AI/章鱼风衣形态/01_三视图/A01_三视图_正面.png": "d0c65466d622bb5a0e8dca1a400be28f02bab5c5ffb2106f204cb6f8524e3a18"
+  },
+  "finished_at": "2026-12-08T15:32:42.816860+00:00",
+  "elapsed_seconds": 17.263,
+  "output": "04_道具细节/D05_道具_迷你场记板挂件.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "c09b8a95ee6f41063322b39971d3e10af53d3d3266fc7976aeae476303d57ff0",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3220,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 212
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5731
+  },
+  "revised_prompt": null,
+  "settings_note": "通过本机直连 OpenAI /v1/images/edits 生成（未经过 Magpie 网关），不回退纯文生图。"
+}
