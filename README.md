@@ -20,6 +20,24 @@
   <strong>简体中文</strong> · <a href="README.en.md">English</a>
 </p>
 
+<blockquote>
+  <p><strong>赞助合作 · Infistar 无限星河AI</strong> · <a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link">注册领 ¥5</a></p>
+  <details>
+    <summary>查看横幅和介绍</summary>
+    <p><a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link"><img src="https://xn--pssy23gqgbz2d718b.com/sponsors/infistar-zh-2x1-single.png" width="360" alt="Infistar 无限星河AI 赞助横幅"></a></p>
+    <p>Claude、GPT、Gemini、Grok、DeepSeek 等全家桶，一个 Key 接入主流大模型。</p>
+    <ul>
+      <li><strong>优惠费率接入：</strong>同样的主流模型，按实际用量计费更省心</li>
+      <li><strong>官方直连渠道：</strong>支持模型能力验真，使用稳定放心</li>
+      <li><strong>上千线路安全冗余自动切换：</strong>一条线出问题马上换下一条，不再总是报错</li>
+      <li><strong>200+ 个模型、16 个品牌：</strong>文本、图片、视频一个 Key 全搞定</li>
+      <li>100+ 顶级开源项目都在推荐，最高 10 万+ star</li>
+      <li>AI 娘化设定图补全与二创生图工作流跑起来，不再心疼模型额度</li>
+    </ul>
+    <p>通过<a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link">专属链接</a>注册直接送 ¥5</p>
+  </details>
+</blockquote>
+
 ---
 
 ![AI 娘设定图集封面：展示 DeepSeek 娘、通义千问娘、Gemini 娘和 Claude 娘横版完整设定板](docs/cover.webp)
