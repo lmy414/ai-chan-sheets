@@ -21,10 +21,10 @@
 </p>
 
 <blockquote>
-  <p><strong>赞助合作 · Infistar 无限星河AI</strong> · <a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link">注册领 ¥5</a></p>
+  <p><strong>赞助合作 · Infistar 无限星河AI</strong> · <a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&ref_source=link">注册领 ¥5</a></p>
   <details>
     <summary>查看横幅和介绍</summary>
-    <p><a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link"><img src="https://xn--pssy23gqgbz2d718b.com/sponsors/infistar-zh-2x1-single.png" width="360" alt="Infistar 无限星河AI 赞助横幅"></a></p>
+    <p><a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&ref_source=link"><img src="https://xn--pssy23gqgbz2d718b.com/sponsors/infistar-zh-2x1-single.png" width="360" alt="Infistar 无限星河AI 赞助横幅"></a></p>
     <p>Claude、GPT、Gemini、Grok、DeepSeek 等全家桶，一个 Key 接入主流大模型。</p>
     <ul>
       <li><strong>优惠费率接入：</strong>同样的主流模型，按实际用量计费更省心</li>
@@ -34,7 +34,7 @@
       <li>100+ 顶级开源项目都在推荐，最高 10 万+ star</li>
       <li>AI 娘化设定图补全与二创生图工作流跑起来，不再心疼模型额度</li>
     </ul>
-    <p>通过<a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&amp;ref_source=link">专属链接</a>注册直接送 ¥5</p>
+    <p>通过<a href="https://www.infistar.cc/register?aff=MIRROR7EMAOSTUDI&ref_source=link">专属链接</a>注册直接送 ¥5</p>
   </details>
 </blockquote>
 
