@@ -153,9 +153,9 @@
 <sub>12B · Q 版冬装 · 冬装小肥鱼 2</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/13_GPT娘_Q版白紫龙娘/完整设定图_浏览预览.jpg"><img src="docs/previews/13.webp" alt="GPT 娘（Q 版白紫龙娘）的横版设定图" width="100%"></a><br>
+<a href="设定图/13_GPT娘_Q版白紫龙娘/完整设定图_浏览预览.jpg"><img src="docs/previews/13.webp" alt="GPT 娘（Q 版降智白紫龙娘）的横版设定图" width="100%"></a><br>
 <strong><a href="设定图/13_GPT娘_Q版白紫龙娘/">GPT 娘</a></strong><br>
-<sub>13 · Q 版白紫龙娘 · 含独立素材</sub>
+<sub>13 · Q 版降智白紫龙娘 · 含独立素材</sub>
 </td>
 </tr>
 <tr>
@@ -239,7 +239,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 10 | [Gemini 娘（四角星猫耳）](设定图/10_Gemini娘/) | Google | 22 | 16,152 × 7,648 | 2.11 : 1 | 仅本地工程 |
 | 11 | [Claude 娘（橘发与菊花纹）](设定图/11_Claude娘_Anthropic/) | Anthropic | 22 | 10,596 × 7,698 | 1.38 : 1 | 仅本地工程 |
 | 12 | [DeepSeek 娘（Q 版冬装）](设定图/12_DeepSeek娘_Q版冬装/) | DeepSeek | 44（2 套 × 22） | 11,700 × 7,052 / 11,700 × 7,261 | 1.66 : 1 / 1.61 : 1 | 仅本地工程 |
-| 13 | [GPT 娘（Q 版白紫龙娘）](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 | 已收录 |
+| 13 | [GPT 娘（Q 版降智白紫龙娘）](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 | 已收录 |
 | 14 | [DeepSeek 娘（Claude 工牌工作服）](设定图/14_DeepSeek娘_Claude工牌工作服/) | DeepSeek | 22 | 13,366 × 7,348 | 1.82 : 1 | 已收录 |
 | 15 | [MiMo 兔娘（@甶丶 · 机能外套）](设定图/15_MiMo兔娘_甶丶_机能外套/) | 小米 / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | 已收录 |
 | 16 | [MiMo 兔娘（@Immyxxr · 女仆装）](设定图/16_MiMo兔娘_Immyxxr_女仆装/) | 小米 / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | 已收录 |

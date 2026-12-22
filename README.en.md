@@ -135,9 +135,9 @@ The gallery includes 19 entries and 23 sheets. Select a thumbnail for a larger p
 <sub>12B · Chibi winter outfit · Winter Little Fish 2</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/13_GPT娘_Q版白紫龙娘/完整设定图_浏览预览.jpg"><img src="docs/previews/13.webp" alt="GPT-chan character sheet (Chibi white-and-purple dragon girl)" width="100%"></a><br>
+<a href="设定图/13_GPT娘_Q版白紫龙娘/完整设定图_浏览预览.jpg"><img src="docs/previews/13.webp" alt="GPT-chan character sheet (Chibi derp white-and-purple dragon girl)" width="100%"></a><br>
 <strong><a href="设定图/13_GPT娘_Q版白紫龙娘/">GPT-chan</a></strong><br>
-<sub>13 · Chibi white-and-purple dragon girl · Standalone assets</sub>
+<sub>13 · Chibi derp white-and-purple dragon girl · Standalone assets</sub>
 </td>
 </tr>
 <tr>
@@ -221,7 +221,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 10 | [Gemini-chan (four-point stars and cat ears)](设定图/10_Gemini娘/) | Google | 22 | 16,152 × 7,648 | 2.11 : 1 | Local master only |
 | 11 | [Claude-chan (orange hair and chrysanthemum motifs)](设定图/11_Claude娘_Anthropic/) | Anthropic | 22 | 10,596 × 7,698 | 1.38 : 1 | Local master only |
 | 12 | [DeepSeek-chan (chibi winter outfits)](设定图/12_DeepSeek娘_Q版冬装/) | DeepSeek | 44 (2 sheets × 22) | 11,700 × 7,052 / 11,700 × 7,261 | 1.66 : 1 / 1.61 : 1 | Local master only |
-| 13 | [GPT-chan (chibi white-and-purple dragon girl)](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 | Included |
+| 13 | [GPT-chan (chibi derp white-and-purple dragon girl)](设定图/13_GPT娘_Q版白紫龙娘/) | OpenAI | 22 | 12,001 × 7,981 | 1.50 : 1 | Included |
 | 14 | [DeepSeek-chan (workwear with a Claude badge)](设定图/14_DeepSeek娘_Claude工牌工作服/) | DeepSeek | 22 | 13,366 × 7,348 | 1.82 : 1 | Included |
 | 15 | [MiMo Bunny-chan (techwear jacket by @甶丶)](设定图/15_MiMo兔娘_甶丶_机能外套/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
 | 16 | [MiMo Bunny-chan (maid outfit by @Immyxxr)](设定图/16_MiMo兔娘_Immyxxr_女仆装/) | Xiaomi / MiMo | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
