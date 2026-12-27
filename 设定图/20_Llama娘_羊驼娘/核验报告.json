@@ -1,0 +1,28 @@
+{
+  "project": "20_Llama娘_羊驼娘",
+  "status": "pass",
+  "native": "Llama娘_三视图_原像素.png",
+  "native_size": [
+    3091,
+    2271
+  ],
+  "aspect_ratio": 1.3611,
+  "placements": 3,
+  "byte_match": 3,
+  "byte_mismatch": [],
+  "size_issues": [],
+  "asset_overlaps": 0,
+  "cell_overlaps": 0,
+  "duplicate_assets": 0,
+  "problems": [],
+  "tile": {
+    "file": "原图切片/三视图_原图.png",
+    "sha256": "69533d2e15a11591a349eb3ce4e0d0b34acff19b7be43adb141025c08191c290",
+    "dimensions": [
+      3011,
+      1905
+    ],
+    "pixel_match": true
+  },
+  "native_sha256": "fabbb83de3ae5cfaf9ee7c70b6354d2e5b17c2dc66c8c6f65c5601ada0a5483e"
+}

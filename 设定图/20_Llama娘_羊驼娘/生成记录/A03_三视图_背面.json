@@ -1,0 +1,48 @@
+{
+  "id": "A03_三视图_背面",
+  "group": "01_三视图",
+  "label": "背面",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x2560",
+  "route": "gateway",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面",
+    "@A02_三视图_左侧"
+  ],
+  "prompt": "Draw Llama-chan from the supplied original illustration (image 1). Preserve that exact delicate Japanese anime illustration style, fine warm-brown contours, soft creamy tonal shading, dusty pastel blue accents, proportions and sleepy face. Ivory wavy long loose hair in distinct ringlets to the waist, wispy heavy bangs, a looped cowlick, two tall fluffy ivory pointed animal ears with pink inner fur. Small blue infinity clip over two pale crossed pins ONLY on HER LEFT temple. Lavender sleepy eye, soft blush. Oversized warm ivory pullover hoodie with fleecy hood down, very full long balloon sleeves ending in broad ribbed cuffs, raised curved hem in front, a single small fluffy flap pouch with blue infinity embroidery and dangling narrow blue pull ONLY on HER LEFT upper sleeve. Front only: one blue infinity emblem centered on chest, two blue drawstrings ending in two white pompoms, blue ribbon tied at the front waist a little to her left, one tasselled square infinity charm and one small pompom. Long flowing ivory skirt nearly to the ankles, a pale beige woven band of repeating little standing llama silhouettes between geometric borders just above a separate pleated ruffle hem. One short fluffy upward-tipped cream tail curving towards HER LEFT behind her hip. Two scrunched ivory socks and matching open-heel house slippers with lamb-like llama faces and two little ears on the toes, a small blue infinity patch on each outer side. No glasses, bags, added jewelry, or other accessories.\nSingle full-length orthographic character view. Preserve the sleepy eye-rubbing gesture of image 1, HER RIGHT hand raised with curled fingers rubbing her closed RIGHT eye, HER LEFT arm hanging loosely with hand tucked fully inside the long cuff. Relaxed upright stance, feet close together, level soles, no foreshortening. Keep entire figure centered with tips of ears at 4% and soles at 96% of image height. Clean opaque pure white background, clear margins on all sides. No shadows on ground, bubbles, lettering, watermark, diagrams, frames, insets, or multiple views.\nDraw only a strict straight BACK VIEW of the same character seen from behind, facing away completely. Rotate the approved pose in image 2 (front) and image 3 (left profile), preserve the proportions, warm soft colors and vertical landmarks. Top of ears about 1% down and bottom of soles about 98.5% down. From behind, HER LEFT is SCREEN LEFT: let the left arm hang straight down on the LEFT, loose cuff at 59% height and the one outer left sleeve pocket and narrow blue pull visible from the side edge. HER RIGHT is SCREEN RIGHT: the raised bent right elbow and puffed sleeve project outward on the RIGHT with the forearm reaching forward and hand completely hidden on the far side of her head. No face, hair clips, front strings, chest logo or waist ornaments visible from behind. Two backs of ivory ears. Match the side reference for the depth and length of voluminous layered loose wavy curls flowing down to 45% height, covering most of the folded hood and back of the ivory sweatshirt, ending just above the single short fluffy tail at the center back of the upper skirt curving slightly to her own left. Plain back, no new accessories or extra graphics. Repeat the delicate beige llama silhouette motif and ruffle around the hem at 83%. Both scrunched sock heels and low open backs of plush slippers visible, no animal faces on heels. Both feet point directly away. Same framing as the approved front. No inset views.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T06:08:15.436060+00:00",
+  "attempt": 1,
+  "endpoint": "/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A02_三视图_左侧.png": "02a21d8684a6526e88cf6651022ff82bc7bb3503fcf1a977f0ae0a7b4099d7e8"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T06:11:29.140962+00:00",
+  "elapsed_seconds": 193.667,
+  "output": "01_三视图/A03_三视图_背面.png",
+  "dimensions": [
+    937,
+    1678
+  ],
+  "output_sha256": "99e7dd3e3df295ee67e0a655e99051200bc3cce9d7f5d3b4dd279e87a53ace77",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "codex/gpt-image-2.6-sunburst",
+  "returned_settings": {
+    "size": null,
+    "quality": null,
+    "output_format": null,
+    "background": null
+  },
+  "usage": {
+    "input_tokens": 5284,
+    "output_tokens": 1158,
+    "total_tokens": 6442
+  },
+  "revised_prompt": null
+}

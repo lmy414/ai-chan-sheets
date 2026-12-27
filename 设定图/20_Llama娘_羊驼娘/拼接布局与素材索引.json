@@ -1,0 +1,198 @@
+{
+  "character": "Llama 娘（羊驼娘）",
+  "orientation": "landscape",
+  "layout_mode": "compact",
+  "board_dimensions": [
+    3091,
+    2271
+  ],
+  "board_aspect_ratio": 1.3611,
+  "preview_dimensions": [
+    3091,
+    2271
+  ],
+  "native_file": "Llama娘_三视图_原像素.png",
+  "preview_file": "三视图_浏览预览.jpg",
+  "original_scale": 1.0,
+  "geometry_resized": false,
+  "geometry_cropped": false,
+  "alpha_compositing": "透明像素合成白底",
+  "sections": [
+    {
+      "group": "01_三视图",
+      "title": "三视图   /   Turnaround",
+      "note": "右手揉眼   ·   发夹与袖袋均在角色左侧",
+      "x": 64,
+      "y": 322,
+      "width": 2963,
+      "height": 1865,
+      "count": 3,
+      "bounds": [
+        40,
+        302,
+        3051,
+        2207
+      ]
+    }
+  ],
+  "selections": {},
+  "assets": [
+    {
+      "id": "A01_三视图_正面",
+      "selected_task": "A01_三视图_正面",
+      "label": "正面",
+      "group": "01_三视图",
+      "path": "01_三视图/A01_三视图_正面.png",
+      "dimensions": [
+        937,
+        1679
+      ],
+      "mode": "RGB",
+      "sha256": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": null,
+        "quality": null,
+        "output_format": null,
+        "background": null
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/A01_三视图_正面.json",
+      "generation_record": "生成记录/A01_三视图_正面.json"
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "selected_task": "A02_三视图_左侧",
+      "label": "左侧",
+      "group": "01_三视图",
+      "path": "01_三视图/A02_三视图_左侧.png",
+      "dimensions": [
+        937,
+        1678
+      ],
+      "mode": "RGB",
+      "sha256": "02a21d8684a6526e88cf6651022ff82bc7bb3503fcf1a977f0ae0a7b4099d7e8",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": null,
+        "quality": null,
+        "output_format": null,
+        "background": null
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/A02_三视图_左侧.json",
+      "generation_record": "生成记录/A02_三视图_左侧.json"
+    },
+    {
+      "id": "A03_三视图_背面",
+      "selected_task": "A03_三视图_背面",
+      "label": "背面",
+      "group": "01_三视图",
+      "path": "01_三视图/A03_三视图_背面.png",
+      "dimensions": [
+        937,
+        1678
+      ],
+      "mode": "RGB",
+      "sha256": "99e7dd3e3df295ee67e0a655e99051200bc3cce9d7f5d3b4dd279e87a53ace77",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x2560",
+      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": null,
+        "quality": null,
+        "output_format": null,
+        "background": null
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/A03_三视图_背面.json",
+      "generation_record": "生成记录/A03_三视图_背面.json"
+    }
+  ],
+  "placements": [
+    {
+      "id": "A01_三视图_正面",
+      "x": 80,
+      "y": 466,
+      "width": 937,
+      "height": 1679,
+      "scale": 1.0,
+      "group": "01_三视图",
+      "file": "01_三视图/A01_三视图_正面.png",
+      "cell": [
+        64,
+        398,
+        969,
+        1789
+      ]
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "x": 1077,
+      "y": 466,
+      "width": 937,
+      "height": 1678,
+      "scale": 1.0,
+      "group": "01_三视图",
+      "file": "01_三视图/A02_三视图_左侧.png",
+      "cell": [
+        1061,
+        398,
+        969,
+        1789
+      ]
+    },
+    {
+      "id": "A03_三视图_背面",
+      "x": 2074,
+      "y": 466,
+      "width": 937,
+      "height": 1678,
+      "scale": 1.0,
+      "group": "01_三视图",
+      "file": "01_三视图/A03_三视图_背面.png",
+      "cell": [
+        2058,
+        398,
+        969,
+        1789
+      ]
+    }
+  ],
+  "verification": [
+    {
+      "id": "A01_三视图_正面",
+      "x": 80,
+      "y": 466,
+      "width": 937,
+      "height": 1679,
+      "scale": 1.0,
+      "pixel_match": true
+    },
+    {
+      "id": "A02_三视图_左侧",
+      "x": 1077,
+      "y": 466,
+      "width": 937,
+      "height": 1678,
+      "scale": 1.0,
+      "pixel_match": true
+    },
+    {
+      "id": "A03_三视图_背面",
+      "x": 2074,
+      "y": 466,
+      "width": 937,
+      "height": 1678,
+      "scale": 1.0,
+      "pixel_match": true
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "credit": "ZipZipPipe",
+  "author_url": "https://space.bilibili.com/4168597",
+  "source_page": "https://www.bilibili.com/opus/1236803362705375305",
+  "post_title": "AI娘第二批，有Seed（豆包底模）",
+  "published_at": "2026-08-15T22:28+08:00",
+  "post_image_number": 9,
+  "image_url": "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+  "sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+  "download_bytes": 20073538,
+  "dimensions": [
+    3072,
+    5504
+  ],
+  "archive": "https://xn--pssy23gqgbz2d718b.com/works/llama202610170001.html",
+  "issue": "https://github.com/lmy414/ai-chan-sheets/issues/15",
+  "verification": {
+    "verified_at": "2026-12-27",
+    "issue_image_url": "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png@1052w_!web-dynamic.avif",
+    "issue_image_sha256": "b029ed94e6954928e1995a936bc793f30945a828c762fc1a23e4a5d2d54b2439",
+    "issue_image_size": [
+      1052,
+      1885
+    ],
+    "comparison": "将原帖 PNG 按预览尺寸用 Lanczos 重采样，仅用于比对。三通道取值为 0～255。",
+    "resized_mean_absolute_rgb_difference": [
+      1.1526,
+      1.167,
+      1.3275
+    ],
+    "archive_asset_id_matches_sha256": true
+  },
+  "pixiv": {
+    "page": "https://www.pixiv.net/artworks/148186519",
+    "page_number": 14,
+    "author_id": 18604994,
+    "title": "AI娘化",
+    "sha256": "efe928d775e432353cd9067a54f4fe4cf5a5bf7a9dd3611b27fb9f2b3867a120",
+    "dimensions": [
+      3072,
+      5504
+    ],
+    "mean_absolute_rgb_difference": [
+      2.6541,
+      2.7564,
+      3.5355
+    ],
+    "statement": "作为保存用，方便所有人取用，需要标注作者，不可商用。"
+  },
+  "license": "署名 ZipZipPipe，禁止商用（作者说明）",
+  "rights": "Pixiv 作品说明中 CC BY-NC-SA 4.0 仅指 DeepSeek。Llama 的 AI 改绘、原图再分发和再许可范围未明确。仓库许可仅适用于补全工作。"
+}

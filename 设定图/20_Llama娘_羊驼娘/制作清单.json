@@ -1,0 +1,29 @@
+{
+  "character": "Llama 娘（羊驼娘）",
+  "layout_mode": "compact",
+  "scope": "turnaround_only",
+  "composer": "compose_turnaround.py",
+  "board_title": "Llama 娘 · 羊驼娘",
+  "board_subtitle": "奶白连帽衫与羊驼纹长裙   /   原作 ZipZipPipe   ·   非商业二创",
+  "form_badge": "20   /   独立三视图",
+  "accent": "#4978AC",
+  "footnote": "侧面、背面和遮挡处由模型推定。原作须署名 ZipZipPipe，禁止商用。",
+  "tasks": [
+    "A01_三视图_正面",
+    "A02_三视图_左侧",
+    "A03_三视图_背面"
+  ],
+  "sections": [
+    {
+      "group": "01_三视图",
+      "title": "三视图   /   Turnaround",
+      "note": "右手揉眼   ·   发夹与袖袋均在角色左侧"
+    }
+  ],
+  "native_name": "Llama娘_三视图_原像素.png",
+  "preview_name": "三视图_浏览预览.jpg",
+  "source_credit": "ZipZipPipe",
+  "provenance": "参考原图/20_Llama娘_羊驼娘/来源记录.json",
+  "unseen_design": "正面视角校正、右手遮挡处、侧面轮廓、帽背与后发、尾根、裙后纹样和拖鞋后跟含推定。",
+  "generation_note": "每张均请求 gpt-image-2.6-sunburst、high、1536x2560。网关回显 codex/gpt-image-2.6-sunburst，未返回质量档位。按实际返回尺寸拼接。"
+}

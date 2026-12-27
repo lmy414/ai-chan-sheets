@@ -1,0 +1,14 @@
+{
+  "id": "A01_三视图_正面",
+  "group": "01_三视图",
+  "label": "正面",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x2560",
+  "route": "gateway",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png"
+  ],
+  "prompt": "Draw Llama-chan from the supplied original illustration (image 1). Preserve that exact delicate Japanese anime illustration style, fine warm-brown contours, soft creamy tonal shading, dusty pastel blue accents, proportions and sleepy face. Ivory wavy long loose hair in distinct ringlets to the waist, wispy heavy bangs, a looped cowlick, two tall fluffy ivory pointed animal ears with pink inner fur. Small blue infinity clip over two pale crossed pins ONLY on HER LEFT temple. Lavender sleepy eye, soft blush. Oversized warm ivory pullover hoodie with fleecy hood down, very full long balloon sleeves ending in broad ribbed cuffs, raised curved hem in front, a single small fluffy flap pouch with blue infinity embroidery and dangling narrow blue pull ONLY on HER LEFT upper sleeve. Front only: one blue infinity emblem centered on chest, two blue drawstrings ending in two white pompoms, blue ribbon tied at the front waist a little to her left, one tasselled square infinity charm and one small pompom. Long flowing ivory skirt nearly to the ankles, a pale beige woven band of repeating little standing llama silhouettes between geometric borders just above a separate pleated ruffle hem. One short fluffy upward-tipped cream tail curving towards HER LEFT behind her hip. Two scrunched ivory socks and matching open-heel house slippers with lamb-like llama faces and two little ears on the toes, a small blue infinity patch on each outer side. No glasses, bags, added jewelry, or other accessories.\nSingle full-length orthographic character view. Preserve the sleepy eye-rubbing gesture of image 1, HER RIGHT hand raised with curled fingers rubbing her closed RIGHT eye, HER LEFT arm hanging loosely with hand tucked fully inside the long cuff. Relaxed upright stance, feet close together, level soles, no foreshortening. Keep entire figure centered with tips of ears at 4% and soles at 96% of image height. Clean opaque pure white background, clear margins on all sides. No shadows on ground, bubbles, lettering, watermark, diagrams, frames, insets, or multiple views.\nDraw only a true FRONT VIEW facing straight at the viewer. Square shoulders, head upright and centered, chest, skirt and both toes forward. Her right hand rubbing the eye is on the viewer LEFT. Keep her half-open soft lavender eye, blue infinity hair clip, sleeve pouch with blue pull and the small tail peeking out on viewer RIGHT. Maintain exactly the original outfit and its details while straightening the viewing angle.",
+  "inferred_details": true
+}
