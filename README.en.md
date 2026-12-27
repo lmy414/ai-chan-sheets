@@ -117,6 +117,7 @@ The 20 entries include 24 complete sheets. Select a thumbnail for a larger previ
 <a href="设定图/11_Claude娘_Anthropic/完整设定图_浏览预览.jpg"><img src="docs/previews/11.webp" alt="Claude-chan character sheet (Orange hair and chrysanthemum motifs)" width="100%"></a><br>
 <strong><a href="设定图/11_Claude娘_Anthropic/">Claude-chan</a></strong><br>
 <sub>11 · Orange hair and chrysanthemum motifs</sub>
+<br><sub><a href="https://github.com/TaoismDeepLake/ai-chan-sheets/releases/tag/claude-chan-v0.1">Fan-made 3D model (external)</a> · TaoismDeepLake</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/完整设定图_浏览预览.jpg"><img src="docs/previews/12a.webp" alt="DeepSeek-chan character sheet (Chibi winter outfit, Winter Little Fish)" width="100%"></a><br>

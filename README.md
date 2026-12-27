@@ -123,6 +123,7 @@
 <a href="设定图/11_Claude娘_Anthropic/完整设定图_浏览预览.jpg"><img src="docs/previews/11.webp" alt="Claude 娘（橘发与菊花纹）的横版设定图" width="100%"></a><br>
 <strong><a href="设定图/11_Claude娘_Anthropic/">Claude 娘</a></strong><br>
 <sub>11 · 橘发与菊花纹</sub>
+<br><sub><a href="https://github.com/TaoismDeepLake/ai-chan-sheets/releases/tag/claude-chan-v0.1">3D 同人模型（外链）</a> · TaoismDeepLake</sub>
 </td>
 <td width="50%" align="center" valign="top">
 <a href="设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/完整设定图_浏览预览.jpg"><img src="docs/previews/12a.webp" alt="DeepSeek 娘（Q 版冬装 · 冬装小肥鱼）的横版设定图" width="100%"></a><br>
