@@ -260,6 +260,6 @@ To report detail errors, attribution corrections, or character suggestions, open
 
 ## Credits and License
 
-Most original character designs and illustrations come from [ZipZipPipe (胖次狐)](https://space.bilibili.com/4168597). Original artists for entries 12–14 are uncredited on their source pages. Entry 08's Sci-Fi Director form and entries 15 and 17 credit @甶丶, entry 16 credits @Immyxxr, and entry 19's initial work page credits Bilibili user 识知不失智. Entry 08's Octopus Coat form and entry 19's Snowy-Owl Loungewear form are built from user-supplied illustrations with uncredited original artists (`unknown`).
+Most original character designs and illustrations come from [ZipZipPipe (穿胖次的狐狸)](https://space.bilibili.com/4168597). Original artists for entries 12–14 are uncredited on their source pages. Entry 08's Sci-Fi Director form and entries 15 and 17 credit @甶丶, entry 16 credits @Immyxxr, and entry 19's initial work page credits Bilibili user 识知不失智. Entry 08's Octopus Coat form and entry 19's Snowy-Owl Loungewear form are built from user-supplied illustrations with uncredited original artists (`unknown`).
 
 This repository's additions are licensed under [CC BY-NC-SA 4.0](LICENSE) (attribution, noncommercial, share-alike). Original artwork remains subject to its respective rights and permissions; see [Rights and permissions by entry (Chinese)](版权与授权.md). Original artists or rights holders may open an Issue for immediate removal.
