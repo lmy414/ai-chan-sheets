@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="docs/logo.png" width="120" height="120" alt="AI 娘设定图集 · Qwen 娘 Q 版 Logo" />
-</p>
-
 <h1 align="center">AI 娘设定图集</h1>
 
 <p align="center">
@@ -266,6 +262,6 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 
 ## 出处与授权
 
-角色形象与原始设定主要来自 [ZipZipPipe（穿胖次的狐狸）](https://space.bilibili.com/4168597)。第 12～14 条的原作者未标注；第 08 条科幻导播形态与第 15、17 条署名 @甶丶，第 16 条署名 @Immyxxr。第 19 条初版作品页署名为 B 站“识知不失智”，第 08 条章鱼风衣形态与第 19 条雪鸮居家形态的附件原图作者未标注。
+角色形象与原始设定主要来自 [ZipZipPipe](https://space.bilibili.com/4168597)。第 12～14 条的原作者未标注；第 08 条科幻导播形态与第 15、17 条署名 @甶丶，第 16 条署名 @Immyxxr。第 19 条初版作品页署名为 B 站“识知不失智”，第 08 条章鱼风衣形态与第 19 条雪鸮居家形态的附件原图作者未标注。
 
 本仓库收录非商业设定图补全，补全部分采用 [CC BY-NC-SA 4.0](LICENSE) 许可。各原作的权利状态和使用范围以 [版权与授权记录](版权与授权.md) 为准。原作者或权利方若认为收录内容不妥，请提 Issue，我们会立即删除。

@@ -16,7 +16,7 @@
 
 ## 来源与授权
 
-- 原作者：[ZipZipPipe（穿胖次的狐狸）](https://space.bilibili.com/4168597)。
+- 原作者：[ZipZipPipe](https://space.bilibili.com/4168597)。
 - 原帖：[《AI 娘第二批，有 Seed（豆包底模）》第 4 张](https://www.bilibili.com/opus/1236803362705375305)。
 - 本次输入：用户指定的本地收藏导出图，与原帖为同一张画。
 - [来源原图、裁切与核对记录](../../参考原图/18_Mistral娘_法棍猫猫/)。
