@@ -1,0 +1,15 @@
+{
+  "id": "C02_服装_羊驼纹荷叶边长裙",
+  "group": "03_服装",
+  "label": "羊驼纹荷叶边长裙",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOne full standalone long flowing ivory skirt with a soft gathered high waist and narrow blue looped waist cord, square infinity tag and white tassel and pompom slightly to viewer right. Front product view. Follow the references for the subtle vertical folds and the border. A whole row of tiny beige standing llama silhouettes just above a separate softly pleated ruffle trim between pale geometric diamond bands. Legless, no top, no feet, no tail. Preserve the exact cream-on-cream contrast. Use the whole square with adequate white margins. Image 2 is the approved front for consistency.",
+  "inferred_details": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "D06_道具_短绒尾",
+  "group": "04_道具细节",
+  "label": "短绒尾",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A02_三视图_左侧",
+    "local:sha256:5228cdc37ac9547fd96944a5af5b2671ec9e64c61bde6e5e2269a07467f891bf"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      2020,
+      2000,
+      2800,
+      2940
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "9217054f0ba306b924a0c7dd83d304a4bffc0dca72943e43dcb1f1624e875f2d",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Product detail close-up for a Japanese anime model sheet, fine warm brown outlines, pastel blue and ivory palette. Match image 2 to confirm the shape and proportions. The approved back of the character in image 3 is the reference for the tail volume. No face, hair around the object, hands or body. One isolated small fluffy llama tail in side view as glimpsed behind the skirt in image 1. A short compact soft ivory tuft projecting sideways with a single slightly upward-hooked point, warm subdued shadow under the layered wool, rounded base, fluffy outer edges. No long fox tail, no straps or mount, no skirt, no extra tufts floating away.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true
+}

@@ -1,0 +1,28 @@
+{
+  "id": "B05_表情_害羞",
+  "group": "02_表情",
+  "label": "害羞",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面",
+    "@B01_表情_自然微笑"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      600,
+      0,
+      2500,
+      2000
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "8713f77fdce0dd4f57c2ad137f3f8bf8f911ee67bf5d63aa8eca88984cbce363",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Use image 1 as the authoritative original design for Llama-chan. Match its delicate warm Japanese anime illustration exactly: very fine brown linework, luminous milky ivory, gentle warm taupe and blush cel shadows, pale highlights, no thick black edges. Keep her original face and proportions. Both eyes are soft lavender with dark brown upper lashes. Her heavy tousled bangs frame the eyes, loose ivory waves curl to her waist, one fine looped cowlick between two very fluffy tall tapered ivory llama ears with soft pink interiors. A tiny sky-blue infinity hairpin stacked over an ivory crossover pin only at HER LEFT temple. No glasses or new accessories.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nImage 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Make one centered chest-up portrait from the front, matched to image 3 for exactly the same crop at upper chest, both ears entirely visible. The character in image 2 defines her eyes and cream hoodie. Keep blue cords, left temple clip on viewer RIGHT, warm fluffy long white hair over shoulders. No hands or symbols. Expression: Shy and blushing strongly on both cheeks. Look slightly down and to one side, softened eyebrows, small bashful pressed-lip smile.",
+  "inferred_details": true
+}

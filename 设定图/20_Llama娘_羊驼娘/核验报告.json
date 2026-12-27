@@ -1,28 +1,58 @@
 {
   "project": "20_Llama娘_羊驼娘",
   "status": "pass",
-  "native": "Llama娘_三视图_原像素.png",
+  "native": "20_Llama娘_羊驼娘_横版完整设定图_原像素.png",
   "native_size": [
-    3091,
-    2271
+    11300,
+    7090
   ],
-  "aspect_ratio": 1.3611,
-  "placements": 3,
-  "byte_match": 3,
+  "aspect_ratio": 1.5938,
+  "placements": 22,
+  "byte_match": 22,
   "byte_mismatch": [],
   "size_issues": [],
   "asset_overlaps": 0,
   "cell_overlaps": 0,
   "duplicate_assets": 0,
   "problems": [],
-  "tile": {
-    "file": "原图切片/三视图_原图.png",
-    "sha256": "69533d2e15a11591a349eb3ce4e0d0b34acff19b7be43adb141025c08191c290",
-    "dimensions": [
-      3011,
-      1905
-    ],
-    "pixel_match": true
-  },
-  "native_sha256": "fabbb83de3ae5cfaf9ee7c70b6354d2e5b17c2dc66c8c6f65c5601ada0a5483e"
+  "tiles": [
+    {
+      "file": "原图切片/横版完整设定图_01_三视图_原图.png",
+      "sha256": "374e9ba65f250c9ed8f58d76e3f74533bf121f15d8431cdbc289555f7fbaba59",
+      "dimensions": [
+        4808,
+        2786
+      ],
+      "byte_match": 3
+    },
+    {
+      "file": "原图切片/横版完整设定图_02_表情_原图.png",
+      "sha256": "fa2e6c9182f2df2965c667eeff18ca18a70baf6afbd2d5cfc76ffd7be67d4aee",
+      "dimensions": [
+        6404,
+        3436
+      ],
+      "byte_match": 8
+    },
+    {
+      "file": "原图切片/横版完整设定图_04_道具细节_原图.png",
+      "sha256": "de000766aee94656ff3a5c6110ace3a3ad402a88e100ea26a83cfac458809017",
+      "dimensions": [
+        11192,
+        1762
+      ],
+      "byte_match": 7
+    },
+    {
+      "file": "原图切片/横版完整设定图_03_服装_原图.png",
+      "sha256": "48f7bb28f657d93b7f6a231e311d97ce5489f336ed6c335bde76916635afc7f6",
+      "dimensions": [
+        6404,
+        1762
+      ],
+      "byte_match": 4
+    }
+  ],
+  "asset_area_ratio": 0.70676,
+  "native_sha256": "00fc8bf7770b0949d6a43ec5dba3dd68d0d5ebcdeaba8c7fbb3dfa68b72ec1ca"
 }

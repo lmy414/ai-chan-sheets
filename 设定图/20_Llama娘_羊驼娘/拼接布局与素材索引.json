@@ -1,38 +1,86 @@
 {
   "character": "Llama 娘（羊驼娘）",
   "orientation": "landscape",
-  "layout_mode": "compact",
   "board_dimensions": [
-    3091,
-    2271
+    11300,
+    7090
   ],
-  "board_aspect_ratio": 1.3611,
+  "board_aspect_ratio": 1.5938,
   "preview_dimensions": [
-    3091,
-    2271
+    4200,
+    2635
   ],
-  "native_file": "Llama娘_三视图_原像素.png",
-  "preview_file": "三视图_浏览预览.jpg",
+  "native_file": "20_Llama娘_羊驼娘_横版完整设定图_原像素.png",
+  "preview_file": "20_Llama娘_羊驼娘_横版完整设定图_浏览预览.jpg",
   "original_scale": 1.0,
   "geometry_resized": false,
   "geometry_cropped": false,
-  "alpha_compositing": "透明像素合成白底",
+  "alpha_compositing": "原图透明像素合成白底，独立原图保持原文件",
+  "layout_mode": "compact（紧凑横版网格：左三视图+右4×2表情 / 中7列道具 / 左4列服装+右参考档案）",
   "sections": [
     {
       "group": "01_三视图",
-      "title": "三视图   /   Turnaround",
-      "note": "右手揉眼   ·   发夹与袖袋均在角色左侧",
+      "title": "01 三视图",
+      "note": "正面 / 左侧 / 背面 · 空手中立站姿",
       "x": 64,
-      "y": 322,
-      "width": 2963,
-      "height": 1865,
-      "count": 3,
+      "y": 728,
+      "width": 4760,
+      "height": 2746,
       "bounds": [
         40,
-        302,
-        3051,
-        2207
-      ]
+        708,
+        4848,
+        3494
+      ],
+      "count": 3
+    },
+    {
+      "group": "02_表情",
+      "title": "02 表情拆分 · 8 种",
+      "note": "奶白长卷发 / 淡紫眼睛 / 左侧发夹",
+      "x": 4880,
+      "y": 78,
+      "width": 6356,
+      "height": 3396,
+      "bounds": [
+        4856,
+        58,
+        11260,
+        3494
+      ],
+      "count": 8
+    },
+    {
+      "group": "04_道具细节",
+      "title": "04 道具与饰品细节 · 7 项",
+      "note": "羊驼耳 / 发夹 / 绒球帽绳 / 左袖袋 / 腰绳方牌 / 短尾 / 拖鞋后沿",
+      "x": 78,
+      "y": 3518,
+      "width": 11144,
+      "height": 1722,
+      "bounds": [
+        54,
+        3498,
+        11246,
+        5260
+      ],
+      "count": 7
+    },
+    {
+      "group": "03_服装",
+      "title": "03 服装设计 · 4 项",
+      "note": "连帽卫衣 / 羊驼纹长裙 / 堆堆袜 / 毛绒拖鞋",
+      "x": 64,
+      "y": 5284,
+      "width": 6356,
+      "height": 1722,
+      "bounds": [
+        40,
+        5264,
+        6444,
+        7026
+      ],
+      "count": 4
     }
   ],
   "selections": {},
@@ -44,20 +92,20 @@
       "group": "01_三视图",
       "path": "01_三视图/A01_三视图_正面.png",
       "dimensions": [
-        937,
-        1679
+        1536,
+        2560
       ],
       "mode": "RGB",
-      "sha256": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
+      "sha256": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468",
       "model_requested": "gpt-image-2.6-sunburst",
       "quality_requested": "high",
       "size_requested": "1536x2560",
-      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_model": "gpt-image-2.6-sunburst",
       "returned_settings": {
-        "size": null,
-        "quality": null,
-        "output_format": null,
-        "background": null
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
       },
       "inferred_details": true,
       "prompt_file": "提示词/A01_三视图_正面.json",
@@ -70,20 +118,20 @@
       "group": "01_三视图",
       "path": "01_三视图/A02_三视图_左侧.png",
       "dimensions": [
-        937,
-        1678
+        1536,
+        2560
       ],
       "mode": "RGB",
-      "sha256": "02a21d8684a6526e88cf6651022ff82bc7bb3503fcf1a977f0ae0a7b4099d7e8",
+      "sha256": "45aed9d23fbd2eba0f1ee657be477a02bcf35d3e671257a2272745f0598c3270",
       "model_requested": "gpt-image-2.6-sunburst",
       "quality_requested": "high",
       "size_requested": "1536x2560",
-      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_model": "gpt-image-2.6-sunburst",
       "returned_settings": {
-        "size": null,
-        "quality": null,
-        "output_format": null,
-        "background": null
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
       },
       "inferred_details": true,
       "prompt_file": "提示词/A02_三视图_左侧.json",
@@ -96,103 +144,1072 @@
       "group": "01_三视图",
       "path": "01_三视图/A03_三视图_背面.png",
       "dimensions": [
-        937,
-        1678
+        1536,
+        2560
       ],
       "mode": "RGB",
-      "sha256": "99e7dd3e3df295ee67e0a655e99051200bc3cce9d7f5d3b4dd279e87a53ace77",
+      "sha256": "07a86a007fd23fd2e1ad122c53c9f0d20380c3b3332fbdc05af41dcfa36b71e6",
       "model_requested": "gpt-image-2.6-sunburst",
       "quality_requested": "high",
       "size_requested": "1536x2560",
-      "returned_model": "codex/gpt-image-2.6-sunburst",
+      "returned_model": "gpt-image-2.6-sunburst",
       "returned_settings": {
-        "size": null,
-        "quality": null,
-        "output_format": null,
-        "background": null
+        "size": "1536x2560",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
       },
       "inferred_details": true,
       "prompt_file": "提示词/A03_三视图_背面.json",
       "generation_record": "生成记录/A03_三视图_背面.json"
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "selected_task": "B01_表情_自然微笑",
+      "label": "自然微笑",
+      "group": "02_表情",
+      "path": "02_表情/B01_表情_自然微笑.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "ae71331df234576138f05739bec03fbb5d39a5fc3b3ebb37c4ee4585669ba119",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B01_表情_自然微笑.json",
+      "generation_record": "生成记录/B01_表情_自然微笑.json"
+    },
+    {
+      "id": "B02_表情_睡意朦胧",
+      "selected_task": "B02_表情_睡意朦胧",
+      "label": "睡意朦胧",
+      "group": "02_表情",
+      "path": "02_表情/B02_表情_睡意朦胧.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "5d66eeb2485af4a5eb5bd711348a8157605c63a5755eaa5c7fc582d3366b9da3",
+      "model_requested": "gpt-image-2.6-sunburst",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-sunburst",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B02_表情_睡意朦胧.json",
+      "generation_record": "生成记录/B02_表情_睡意朦胧.json"
+    },
+    {
+      "id": "B03_表情_平静",
+      "selected_task": "B03_表情_平静",
+      "label": "平静",
+      "group": "02_表情",
+      "path": "02_表情/B03_表情_平静.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "18026d6129b1d78ba824c51357cb88f65f0c29daf4ecd249464ecca7764ca66c",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B03_表情_平静.json",
+      "generation_record": "生成记录/B03_表情_平静.json"
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "selected_task": "B04_表情_惊讶",
+      "label": "惊讶",
+      "group": "02_表情",
+      "path": "02_表情/B04_表情_惊讶.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "222d0aae59e162cedaf90a56ce80b7fb5833a7879aa9f74113acca81d42dea1d",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B04_表情_惊讶.json",
+      "generation_record": "生成记录/B04_表情_惊讶.json"
+    },
+    {
+      "id": "B05_表情_害羞",
+      "selected_task": "B05_表情_害羞",
+      "label": "害羞",
+      "group": "02_表情",
+      "path": "02_表情/B05_表情_害羞.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "9d1b2141785e0e9d48b37301ffd58f10b8180679ea4c7ec4027af90173e6c3fc",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B05_表情_害羞.json",
+      "generation_record": "生成记录/B05_表情_害羞.json"
+    },
+    {
+      "id": "B06_表情_开心闭眼",
+      "selected_task": "B06_表情_开心闭眼",
+      "label": "开心闭眼",
+      "group": "02_表情",
+      "path": "02_表情/B06_表情_开心闭眼.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "97de34228edf44f43f339670a747506d0cdc59aa9d35624353ac09d657033ed4",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B06_表情_开心闭眼.json",
+      "generation_record": "生成记录/B06_表情_开心闭眼.json"
+    },
+    {
+      "id": "B07_表情_认真",
+      "selected_task": "B07_表情_认真",
+      "label": "认真",
+      "group": "02_表情",
+      "path": "02_表情/B07_表情_认真.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "3b39c6cd7c8223b140003b38d6f5180e6232d1af3f3b6153fd754508fc3296db",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B07_表情_认真.json",
+      "generation_record": "生成记录/B07_表情_认真.json"
+    },
+    {
+      "id": "B08_表情_委屈",
+      "selected_task": "B08_表情_委屈",
+      "label": "委屈",
+      "group": "02_表情",
+      "path": "02_表情/B08_表情_委屈.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "80c96e5fe6314599711f375bafc5db3b22bc5df16e000633d7207356eb4b9420",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/B08_表情_委屈.json",
+      "generation_record": "生成记录/B08_表情_委屈.json"
+    },
+    {
+      "id": "C01_服装_奶白连帽卫衣",
+      "selected_task": "C01_服装_奶白连帽卫衣",
+      "label": "奶白连帽卫衣",
+      "group": "03_服装",
+      "path": "03_服装/C01_服装_奶白连帽卫衣.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "a60634f17c03df57cd736c14dd8228a230e83f6799433d86086c9a8ac6fcf649",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C01_服装_奶白连帽卫衣.json",
+      "generation_record": "生成记录/C01_服装_奶白连帽卫衣.json"
+    },
+    {
+      "id": "C02_服装_羊驼纹荷叶边长裙",
+      "selected_task": "C02_服装_羊驼纹荷叶边长裙",
+      "label": "羊驼纹荷叶边长裙",
+      "group": "03_服装",
+      "path": "03_服装/C02_服装_羊驼纹荷叶边长裙.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "fe07f141e00e81000be67978bdb82e07aaa2ffaf961a7963b9f6f407e9d69af2",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C02_服装_羊驼纹荷叶边长裙.json",
+      "generation_record": "生成记录/C02_服装_羊驼纹荷叶边长裙.json"
+    },
+    {
+      "id": "C03_服装_奶白堆堆袜",
+      "selected_task": "C03_服装_奶白堆堆袜",
+      "label": "奶白堆堆袜",
+      "group": "03_服装",
+      "path": "03_服装/C03_服装_奶白堆堆袜.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "e5ace8b5c0aa10a0bb6dac41acedabbd6e53e2f135491c03f907d5a10fe75a5d",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C03_服装_奶白堆堆袜.json",
+      "generation_record": "生成记录/C03_服装_奶白堆堆袜.json"
+    },
+    {
+      "id": "C04_服装_羊驼毛绒拖鞋",
+      "selected_task": "C04_服装_羊驼毛绒拖鞋",
+      "label": "羊驼毛绒拖鞋",
+      "group": "03_服装",
+      "path": "03_服装/C04_服装_羊驼毛绒拖鞋.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "6afed8ad8eac08362e4ea92f25b852957371f09e8a7cb7f24e7a53c2cb69eac2",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/C04_服装_羊驼毛绒拖鞋.json",
+      "generation_record": "生成记录/C04_服装_羊驼毛绒拖鞋.json"
+    },
+    {
+      "id": "D01_道具_羊驼耳",
+      "selected_task": "D01_道具_羊驼耳",
+      "label": "羊驼耳",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D01_道具_羊驼耳.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "d70e27871fee3b06057cfc103c41e2a22c8017d7c189daa42d2b1b0a34d31dca",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D01_道具_羊驼耳.json",
+      "generation_record": "生成记录/D01_道具_羊驼耳.json"
+    },
+    {
+      "id": "D02_道具_蓝色无限符号发夹",
+      "selected_task": "D02_道具_蓝色无限符号发夹",
+      "label": "蓝色无限符号发夹",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D02_道具_蓝色无限符号发夹.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "acf76e54ab75d75e4d71e2758475d1d7a6f07f8de3a5049795d82d5f6cd281fe",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D02_道具_蓝色无限符号发夹.json",
+      "generation_record": "生成记录/D02_道具_蓝色无限符号发夹.json"
+    },
+    {
+      "id": "D03_道具_双绒球帽绳",
+      "selected_task": "D03_道具_双绒球帽绳",
+      "label": "双绒球帽绳",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D03_道具_双绒球帽绳.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "02546fcb0318f4a41fb3ad5867b0ebaff3e7ae0d98139865939c56f519747fc9",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D03_道具_双绒球帽绳.json",
+      "generation_record": "生成记录/D03_道具_双绒球帽绳.json"
+    },
+    {
+      "id": "D04_道具_左袖小袋与蓝色拉带",
+      "selected_task": "D04_道具_左袖小袋与蓝色拉带",
+      "label": "左袖小袋与蓝色拉带",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D04_道具_左袖小袋与蓝色拉带.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "8e0f423bf30be29502bbdc28ed5c0902d7c1d8fdd3c08f20d8539556342cee2f",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D04_道具_左袖小袋与蓝色拉带.json",
+      "generation_record": "生成记录/D04_道具_左袖小袋与蓝色拉带.json"
+    },
+    {
+      "id": "D05_道具_腰绳与流苏方牌",
+      "selected_task": "D05_道具_腰绳与流苏方牌",
+      "label": "腰绳与流苏方牌",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D05_道具_腰绳与流苏方牌.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "c402e8e29a972f62da156a81285f776ae90a54a95e67bdf85a549aebf16c38bb",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D05_道具_腰绳与流苏方牌.json",
+      "generation_record": "生成记录/D05_道具_腰绳与流苏方牌.json"
+    },
+    {
+      "id": "D06_道具_短绒尾",
+      "selected_task": "D06_道具_短绒尾",
+      "label": "短绒尾",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D06_道具_短绒尾.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "141f4a13b36b159c1814988db36ccc8645751f6ef59dce39ccbd1cb9580ebc62",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D06_道具_短绒尾.json",
+      "generation_record": "生成记录/D06_道具_短绒尾.json"
+    },
+    {
+      "id": "D07_道具_羊驼拖鞋侧面与后沿",
+      "selected_task": "D07_道具_羊驼拖鞋侧面与后沿",
+      "label": "羊驼拖鞋侧面与后沿",
+      "group": "04_道具细节",
+      "path": "04_道具细节/D07_道具_羊驼拖鞋侧面与后沿.png",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "mode": "RGB",
+      "sha256": "7ca5e5edb0ea367ccf182959a8a732cad84346a92cbea0a3287eed7d3d74a4f1",
+      "model_requested": "gpt-image-2.6-flare",
+      "quality_requested": "high",
+      "size_requested": "1536x1536",
+      "returned_model": "gpt-image-2.6-flare",
+      "returned_settings": {
+        "size": "1536x1536",
+        "quality": "high",
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "inferred_details": true,
+      "prompt_file": "提示词/D07_道具_羊驼拖鞋侧面与后沿.json",
+      "generation_record": "生成记录/D07_道具_羊驼拖鞋侧面与后沿.json"
     }
   ],
   "placements": [
     {
       "id": "A01_三视图_正面",
-      "x": 80,
-      "y": 466,
-      "width": 937,
-      "height": 1679,
-      "scale": 1.0,
-      "group": "01_三视图",
       "file": "01_三视图/A01_三视图_正面.png",
+      "group": "01_三视图",
+      "x": 80,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
       "cell": [
         64,
-        398,
-        969,
-        1789
+        804,
+        1568,
+        2670
       ]
     },
     {
       "id": "A02_三视图_左侧",
-      "x": 1077,
-      "y": 466,
-      "width": 937,
-      "height": 1678,
-      "scale": 1.0,
-      "group": "01_三视图",
       "file": "01_三视图/A02_三视图_左侧.png",
+      "group": "01_三视图",
+      "x": 1676,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
       "cell": [
-        1061,
-        398,
-        969,
-        1789
+        1660,
+        804,
+        1568,
+        2670
       ]
     },
     {
       "id": "A03_三视图_背面",
-      "x": 2074,
-      "y": 466,
-      "width": 937,
-      "height": 1678,
-      "scale": 1.0,
-      "group": "01_三视图",
       "file": "01_三视图/A03_三视图_背面.png",
+      "group": "01_三视图",
+      "x": 3272,
+      "y": 872,
+      "width": 1536,
+      "height": 2560,
+      "scale": 1.0,
       "cell": [
-        2058,
-        398,
-        969,
-        1789
+        3256,
+        804,
+        1568,
+        2670
+      ]
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "file": "02_表情/B01_表情_自然微笑.png",
+      "group": "02_表情",
+      "x": 4896,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4880,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B02_表情_睡意朦胧",
+      "file": "02_表情/B02_表情_睡意朦胧.png",
+      "group": "02_表情",
+      "x": 6492,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6476,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B03_表情_平静",
+      "file": "02_表情/B03_表情_平静.png",
+      "group": "02_表情",
+      "x": 8088,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8072,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "file": "02_表情/B04_表情_惊讶.png",
+      "group": "02_表情",
+      "x": 9684,
+      "y": 222,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9668,
+        154,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B05_表情_害羞",
+      "file": "02_表情/B05_表情_害羞.png",
+      "group": "02_表情",
+      "x": 4896,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4880,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B06_表情_开心闭眼",
+      "file": "02_表情/B06_表情_开心闭眼.png",
+      "group": "02_表情",
+      "x": 6492,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6476,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B07_表情_认真",
+      "file": "02_表情/B07_表情_认真.png",
+      "group": "02_表情",
+      "x": 8088,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8072,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "B08_表情_委屈",
+      "file": "02_表情/B08_表情_委屈.png",
+      "group": "02_表情",
+      "x": 9684,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9668,
+        1828,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D01_道具_羊驼耳",
+      "file": "04_道具细节/D01_道具_羊驼耳.png",
+      "group": "04_道具细节",
+      "x": 94,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        78,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D02_道具_蓝色无限符号发夹",
+      "file": "04_道具细节/D02_道具_蓝色无限符号发夹.png",
+      "group": "04_道具细节",
+      "x": 1690,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        1674,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D03_道具_双绒球帽绳",
+      "file": "04_道具细节/D03_道具_双绒球帽绳.png",
+      "group": "04_道具细节",
+      "x": 3286,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        3270,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D04_道具_左袖小袋与蓝色拉带",
+      "file": "04_道具细节/D04_道具_左袖小袋与蓝色拉带.png",
+      "group": "04_道具细节",
+      "x": 4882,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4866,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D05_道具_腰绳与流苏方牌",
+      "file": "04_道具细节/D05_道具_腰绳与流苏方牌.png",
+      "group": "04_道具细节",
+      "x": 6478,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        6462,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D06_道具_短绒尾",
+      "file": "04_道具细节/D06_道具_短绒尾.png",
+      "group": "04_道具细节",
+      "x": 8074,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        8058,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "D07_道具_羊驼拖鞋侧面与后沿",
+      "file": "04_道具细节/D07_道具_羊驼拖鞋侧面与后沿.png",
+      "group": "04_道具细节",
+      "x": 9670,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        9654,
+        3594,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C01_服装_奶白连帽卫衣",
+      "file": "03_服装/C01_服装_奶白连帽卫衣.png",
+      "group": "03_服装",
+      "x": 80,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        64,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C02_服装_羊驼纹荷叶边长裙",
+      "file": "03_服装/C02_服装_羊驼纹荷叶边长裙.png",
+      "group": "03_服装",
+      "x": 1676,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        1660,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C03_服装_奶白堆堆袜",
+      "file": "03_服装/C03_服装_奶白堆堆袜.png",
+      "group": "03_服装",
+      "x": 3272,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        3256,
+        5360,
+        1568,
+        1646
+      ]
+    },
+    {
+      "id": "C04_服装_羊驼毛绒拖鞋",
+      "file": "03_服装/C04_服装_羊驼毛绒拖鞋.png",
+      "group": "03_服装",
+      "x": 4868,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536,
+      "scale": 1.0,
+      "cell": [
+        4852,
+        5360,
+        1568,
+        1646
       ]
     }
   ],
   "verification": [
     {
       "id": "A01_三视图_正面",
-      "x": 80,
-      "y": 466,
-      "width": 937,
-      "height": 1679,
+      "pixel_match": true,
       "scale": 1.0,
-      "pixel_match": true
+      "x": 80,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
     },
     {
       "id": "A02_三视图_左侧",
-      "x": 1077,
-      "y": 466,
-      "width": 937,
-      "height": 1678,
+      "pixel_match": true,
       "scale": 1.0,
-      "pixel_match": true
+      "x": 1676,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
     },
     {
       "id": "A03_三视图_背面",
-      "x": 2074,
-      "y": 466,
-      "width": 937,
-      "height": 1678,
+      "pixel_match": true,
       "scale": 1.0,
-      "pixel_match": true
+      "x": 3272,
+      "y": 872,
+      "width": 1536,
+      "height": 2560
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4896,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B02_表情_睡意朦胧",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6492,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B03_表情_平静",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8088,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9684,
+      "y": 222,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B05_表情_害羞",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4896,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B06_表情_开心闭眼",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6492,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B07_表情_认真",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8088,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "B08_表情_委屈",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9684,
+      "y": 1896,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D01_道具_羊驼耳",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 94,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D02_道具_蓝色无限符号发夹",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 1690,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D03_道具_双绒球帽绳",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 3286,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D04_道具_左袖小袋与蓝色拉带",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4882,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D05_道具_腰绳与流苏方牌",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 6478,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D06_道具_短绒尾",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 8074,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "D07_道具_羊驼拖鞋侧面与后沿",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 9670,
+      "y": 3662,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C01_服装_奶白连帽卫衣",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 80,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C02_服装_羊驼纹荷叶边长裙",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 1676,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C03_服装_奶白堆堆袜",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 3272,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
+    },
+    {
+      "id": "C04_服装_羊驼毛绒拖鞋",
+      "pixel_match": true,
+      "scale": 1.0,
+      "x": 4868,
+      "y": 5428,
+      "width": 1536,
+      "height": 1536
     }
   ]
 }

@@ -1,0 +1,15 @@
+{
+  "id": "C01_服装_奶白连帽卫衣",
+  "group": "03_服装",
+  "label": "奶白连帽卫衣",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nDraw a single EMPTY loose ivory pullover HOODIE, front view with sleeves slightly out to either side. Copy the one worn by the model. Very roomy slouchy silhouette, fleece-lined hood folded open, TWO pale blue drawstrings each with ONE round fluffy ivory pompom, one sky blue infinity emblem in the center of the chest. Long balloon sleeves with pale beige geometric block pattern above the wide ribbed cuffs. The single fluffy flap pouch with blue infinity embroidery and narrow hanging blue pull tab is on the garment's LEFT arm (viewer RIGHT) only. Ribbed diagonal curved front hem, higher on viewer right. No zipper or kangaroo pocket, skirt, ribbon or waist decorations. Use the whole square with adequate white margins. Image 2 is the approved front for consistency.",
+  "inferred_details": true
+}

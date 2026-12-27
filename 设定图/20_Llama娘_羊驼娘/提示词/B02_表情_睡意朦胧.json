@@ -1,0 +1,16 @@
+{
+  "id": "B02_表情_睡意朦胧",
+  "group": "02_表情",
+  "label": "睡意朦胧",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面",
+    "@B01_表情_自然微笑"
+  ],
+  "prompt": "Use image 1 as the authoritative original design for Llama-chan. Match its delicate warm Japanese anime illustration exactly: very fine brown linework, luminous milky ivory, gentle warm taupe and blush cel shadows, pale highlights, no thick black edges. Keep her original face and proportions. Both eyes are soft lavender with dark brown upper lashes. Her heavy tousled bangs frame the eyes, loose ivory waves curl to her waist, one fine looped cowlick between two very fluffy tall tapered ivory llama ears with soft pink interiors. A tiny sky-blue infinity hairpin stacked over an ivory crossover pin only at HER LEFT temple. No glasses or new accessories.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOnly ONE straight-on chest-up anime expression portrait on a square white canvas. Image 2 is the approved front view and defines exact facial features, hair, color and outfit. Image 3 defines the framing of the ears, face and bust; change the expression as instructed below. Centered head with both ears COMPLETELY inside frame with clean white margin above. Face fills most of the square, ends at upper chest. Keep her left temple pin on viewer RIGHT, ears upright, long wavy hair draped over shoulders, cream fleece-lined hood down with pale blue cords. No hands, no gesturing, no props, no small symbols. Expression: Recreate her original drowsy sleepiness without the hand. HER RIGHT eye (image left) closed, HER LEFT lavender eye half-open. Small round parted mouth.",
+  "inferred_details": true
+}

@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/lmy414/ai-chan-sheets/stargazers"><img src="https://img.shields.io/github/stars/lmy414/ai-chan-sheets?style=flat&color=5b45e0" alt="GitHub Stars" /></a>
-  <a href="#character-gallery"><img src="https://img.shields.io/badge/Collection-20_Entries_%C2%B7_23_Sheets-5b45e0?style=flat" alt="20 Entries · 23 Sheets" /></a>
+  <a href="#character-gallery"><img src="https://img.shields.io/badge/Collection-20_Entries_%C2%B7_24_Sheets-5b45e0?style=flat" alt="20 Entries · 24 Sheets" /></a>
   <a href="#assets-and-workflow"><img src="https://img.shields.io/badge/Assembly-1%3A1_Native_Pixels-4f46e5?style=flat" alt="1:1 Native Pixels" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-555555?style=flat" alt="CC BY-NC-SA 4.0" /></a>
   <a href="https://蓝色大肥鱼.com"><img src="https://img.shields.io/badge/Site-bluedafeiyu.com-2563eb?style=flat" alt="bluedafeiyu.com" /></a>
@@ -28,16 +28,16 @@ This repository organizes, completes, and assembles original AI-chan illustratio
 
 | Item | Details |
 | --- | --- |
-| Collection size | 20 entries, including a standalone Llama turnaround, and 23 complete landscape sheets (including 3 forms for entry 08 MiniMax-chan, 2 for entry 12, and 2 forms for entry 19 Muse-chan), plus an exposed-thigh variant for entry 09 (Grok-chan). |
+| Collection size | 20 entries and 24 complete landscape sheets (including 3 forms for entry 08 MiniMax-chan, 2 for entry 12, and 2 forms for entry 19 Muse-chan), plus an exposed-thigh variant for entry 09 (Grok-chan). |
 | Asset layout | 22 assets per complete sheet: 3 turnaround views, 8 expressions, 4 outfit pieces, and 7 props and accessories. |
 | Pixel fidelity | Assets are assembled at 1:1 native pixels with no scaling or cropping. Full sheet widths range from 10,596 px to 16,152 px; new forms adopt the `compact` low-whitespace grid (11,300 × 7,090 px, 70.7% asset fill). |
 | Independent verification | Each assembled sheet is self-checked during composition and re-verified from disk by `scripts/verify_board.py` for dimensions, SHA-256 hashes, overlap, and bounds. |
-| Deliverables | Web previews, 4 section views, and 4 full-resolution tiles per complete sheet. Entries 13–19, the new forms under entries 08 and 19, and entry 09 revisions also include standalone assets for local rebuilds. |
+| Deliverables | Web previews, 4 section views, and 4 full-resolution tiles per complete sheet. Entries 13–20, the new forms under entries 08 and 19, and entry 09 revisions also include standalone assets for local rebuilds. |
 | Licensing scope | Noncommercial derivative sheets under CC BY-NC-SA 4.0. Original artwork and character designs remain under their respective rights. |
 
 ## Character Gallery
 
-The 20 entries include 23 complete sheets and one standalone Llama turnaround. Select a thumbnail for a larger preview or a character name for section views, full-resolution tiles, and production notes.
+The 20 entries include 24 complete sheets. Select a thumbnail for a larger preview or a character name for section views, full-resolution tiles, and production notes.
 
 <table width="100%">
 <tr>
@@ -179,9 +179,9 @@ The 20 entries include 23 complete sheets and one standalone Llama turnaround. S
 <sub>19B · Snowy-Owl loungewear · Compact layout · Standalone assets</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/20_Llama娘_羊驼娘/三视图_浏览预览.jpg"><img src="docs/previews/20.webp" alt="Llama-chan in a hoodie and llama-pattern skirt, front, left and back views" width="100%"></a><br>
+<a href="设定图/20_Llama娘_羊驼娘/完整设定图_浏览预览.jpg"><img src="docs/previews/20.webp" alt="Llama-chan character sheet with a hoodie, llama-print skirt and plush slippers" width="100%"></a><br>
 <strong><a href="设定图/20_Llama娘_羊驼娘/">Llama-chan</a></strong><br>
-<sub>20 · Turnaround only · ZipZipPipe</sub>
+<sub>20 · Loungewear · ZipZipPipe · Standalone assets</sub>
 </td>
 </tr>
 </table>
@@ -194,7 +194,7 @@ For single-view illustrations such as Qwen-chan, an image model inferred the sid
 
 [Qwen original artwork](参考原图/05_通义千问娘_Qwen/原图_立绘_全身.jpg) · [Qwen sheet by section](设定图/05_通义千问娘_Qwen/便于查看/) · [Full-resolution tiles](设定图/05_通义千问娘_Qwen/原图切片/)
 
-Each complete sheet assembles 22 assets: 3 turnaround views, 8 expressions, 4 outfit pieces, and 7 props and accessories. The repository stores web previews, section views, and 4 full-resolution tiles; full-size masters stay in the local production workspace. Entries 13–19 include standalone assets and can be rebuilt and verified locally with Pillow:
+Each complete sheet assembles 22 assets: 3 turnaround views, 8 expressions, 4 outfit pieces, and 7 props and accessories. The repository stores web previews, section views, and 4 full-resolution tiles; full-size masters stay in the local production workspace. Entries 13–20 include standalone assets and can be rebuilt and verified locally with Pillow:
 
 ```bash
 pip install Pillow
@@ -228,7 +228,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 17 | [LongCat-chan (modern coat by @甶丶)](设定图/17_LongCat娘_美团龙猫_现代外套/) | Meituan / LongCat | 22 | 11,092 × 6,842 | 1.62 : 1 | Included |
 | 18 | [Mistral-chan (baguette catgirl)](设定图/18_Mistral娘_法棍猫猫/) | Mistral AI | 22 | 13,348 × 8,712 | 1.53 : 1 | Included |
 | 19 | [Muse-chan (Meta AI · 2 forms)](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 44 (2 sheets × 22) | 13,348 × 8,712 / 11,300 × 7,090 ([Snowy-Owl Loungewear](设定图/19_Muse娘_Meta_AI/雪鸮居家形态/)) | 1.53 : 1 / 1.59 : 1 | Included |
-| 20 | [Llama-chan · Turnaround only](设定图/20_Llama娘_羊驼娘/) | Meta / Llama | 3 | 3,091 × 2,271 | 1.36 : 1 | Included |
+| 20 | [Llama-chan](设定图/20_Llama娘_羊驼娘/) | Meta / Llama | 22 | 11,300 × 7,090 | 1.59 : 1 | Included |
 
 Entry 12 includes two sheets with 22 assets each: [Winter Little Fish](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/) and [Winter Little Fish 2](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/).
 
@@ -263,6 +263,6 @@ To report detail errors, attribution corrections, or character suggestions, open
 
 Most original character designs and illustrations come from [ZipZipPipe](https://space.bilibili.com/4168597). Original artists for entries 12–14 are uncredited on their source pages. Entry 08's Sci-Fi Director form and entries 15 and 17 credit @甶丶, entry 16 credits @Immyxxr, and entry 19's initial work page credits Bilibili user 识知不失智. Entry 08's Octopus Coat form and entry 19's Snowy-Owl Loungewear form are built from user-supplied illustrations with uncredited original artists (`unknown`).
 
-For [entry 20, Llama-chan](设定图/20_Llama娘_羊驼娘/), credit ZipZipPipe and use the work only for noncommercial purposes. The [artist’s Pixiv statement](https://www.pixiv.net/artworks/148186519) mentions CC BY-NC-SA 4.0 only for DeepSeek. The model inferred Llama’s side and back views. The artist has not confirmed these details.
+For [entry 20, Llama-chan](设定图/20_Llama娘_羊驼娘/), credit ZipZipPipe and use the work only for noncommercial purposes. The [artist’s Pixiv statement](https://www.pixiv.net/artworks/148186519) mentions CC BY-NC-SA 4.0 only for DeepSeek. The model inferred Llama’s neutral pose, right eye, side and back views, expressions and hidden details. The artist has not confirmed these details.
 
 This repository's additions are licensed under [CC BY-NC-SA 4.0](LICENSE) (attribution, noncommercial, share-alike). Original artwork remains subject to its respective rights and permissions; see [Rights and permissions by entry (Chinese)](版权与授权.md). Original artists or rights holders may open an Issue for immediate removal.

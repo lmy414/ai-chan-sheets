@@ -5,40 +5,48 @@
   "model": "gpt-image-2.6-sunburst",
   "quality": "high",
   "size": "1536x2560",
-  "route": "gateway",
+  "route": "direct",
   "refs": [
     "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png"
   ],
-  "prompt": "Draw Llama-chan from the supplied original illustration (image 1). Preserve that exact delicate Japanese anime illustration style, fine warm-brown contours, soft creamy tonal shading, dusty pastel blue accents, proportions and sleepy face. Ivory wavy long loose hair in distinct ringlets to the waist, wispy heavy bangs, a looped cowlick, two tall fluffy ivory pointed animal ears with pink inner fur. Small blue infinity clip over two pale crossed pins ONLY on HER LEFT temple. Lavender sleepy eye, soft blush. Oversized warm ivory pullover hoodie with fleecy hood down, very full long balloon sleeves ending in broad ribbed cuffs, raised curved hem in front, a single small fluffy flap pouch with blue infinity embroidery and dangling narrow blue pull ONLY on HER LEFT upper sleeve. Front only: one blue infinity emblem centered on chest, two blue drawstrings ending in two white pompoms, blue ribbon tied at the front waist a little to her left, one tasselled square infinity charm and one small pompom. Long flowing ivory skirt nearly to the ankles, a pale beige woven band of repeating little standing llama silhouettes between geometric borders just above a separate pleated ruffle hem. One short fluffy upward-tipped cream tail curving towards HER LEFT behind her hip. Two scrunched ivory socks and matching open-heel house slippers with lamb-like llama faces and two little ears on the toes, a small blue infinity patch on each outer side. No glasses, bags, added jewelry, or other accessories.\nSingle full-length orthographic character view. Preserve the sleepy eye-rubbing gesture of image 1, HER RIGHT hand raised with curled fingers rubbing her closed RIGHT eye, HER LEFT arm hanging loosely with hand tucked fully inside the long cuff. Relaxed upright stance, feet close together, level soles, no foreshortening. Keep entire figure centered with tips of ears at 4% and soles at 96% of image height. Clean opaque pure white background, clear margins on all sides. No shadows on ground, bubbles, lettering, watermark, diagrams, frames, insets, or multiple views.\nDraw only a true FRONT VIEW facing straight at the viewer. Square shoulders, head upright and centered, chest, skirt and both toes forward. Her right hand rubbing the eye is on the viewer LEFT. Keep her half-open soft lavender eye, blue infinity hair clip, sleeve pouch with blue pull and the small tail peeking out on viewer RIGHT. Maintain exactly the original outfit and its details while straightening the viewing angle.",
+  "prompt": "Use image 1 as the authoritative original design for Llama-chan. Match its delicate warm Japanese anime illustration exactly: very fine brown linework, luminous milky ivory, gentle warm taupe and blush cel shadows, pale highlights, no thick black edges. Keep her original face and proportions. Both eyes are soft lavender with dark brown upper lashes. Her heavy tousled bangs frame the eyes, loose ivory waves curl to her waist, one fine looped cowlick between two very fluffy tall tapered ivory llama ears with soft pink interiors. A tiny sky-blue infinity hairpin stacked over an ivory crossover pin only at HER LEFT temple. No glasses or new accessories. Oversized warm cream pullover hoodie with fluffy hood down, two sky-blue drawstrings with one fluffy ivory pompom per end, crisp blue infinity chest emblem, long balloon sleeves with broad rib-knit cuffs and subtle pale beige block motifs above the cuffs. ONE ivory flap pocket embroidered with a blue infinity mark and one narrow dangling blue pull on the outside of HER LEFT upper sleeve only. Ribbed hem arches up in front, revealing the skirt waistband, slim blue looped waist cord with a square ivory blue-infinity tag, tassel and fluffy ball slightly toward HER LEFT. Long warm ivory flared full skirt with a distinctive low-contrast pale beige woven row of repeated standing little llama silhouettes between fine geometric bands, separate ruffle below. One small, fluffy, cream upturned tail at center back just below hoodie, behind the skirt. Two identical cream slouch SOCKS, ribbed and scrunched, fully enclosing the whole foot from above ankle over heel, sole and toes. These are closed socks. A small gap of bare calf only BETWEEN skirt hem and top of sock. Plush cream backless house slippers with big round fuzzy llama heads, two tiny ears each and dark bead eyes on the toe box, blue infinity patches on the outer sides, low flat beige soles. No skin visible anywhere below the tops of the socks.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nModel-sheet neutral standing pose, eye level, straight relaxed body with shoulders level. BOTH arms lowered naturally alongside the body slightly separated from skirt. No hand touching the face. Oversized sleeves hang over her wrists with just a hint of relaxed fingertips visible below the cuffs, empty hands. Both feet planted evenly, legs parallel, toes straight. Show the entire silhouette, top of ears about 4% down, shoe soles about 96% down. Retain the original height, head size, garment proportions, fine soft shading and delicate eyes. Draw ONLY a full body straight FRONT VIEW looking directly at camera. Replace the eye-rubbing gesture by the neutral pose. BOTH EYES OPEN and clearly visible, matching delicate pale lavender irises and sleepy relaxed neutral expression, small closed mouth. Her single hair clip and the single sleeve pocket with pull are on the viewer RIGHT. The other sleeve on viewer left is plain. Keep the tiny short centered tail hidden behind the skirt from this angle. Show both plush slipper animal faces in full from the front, matching the reference. No extra shirt layer or extra bow.",
   "inferred_details": true,
-  "started_at": "2026-12-27T06:03:06.190588+00:00",
+  "started_at": "2026-12-27T07:03:51.074862+00:00",
   "attempt": 1,
-  "endpoint": "/v1/images/edits",
+  "endpoint": "https://api.openai.com/v1/images/edits",
   "reference_sha256": {
     "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9"
   },
   "status": "success",
-  "finished_at": "2026-12-27T06:05:19.335116+00:00",
-  "elapsed_seconds": 133.114,
+  "finished_at": "2026-12-27T07:05:45.382398+00:00",
+  "elapsed_seconds": 114.276,
   "output": "01_三视图/A01_三视图_正面.png",
   "dimensions": [
-    937,
-    1679
+    1536,
+    2560
   ],
-  "output_sha256": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
+  "output_sha256": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468",
   "returned_file_format": "PNG",
   "returned_mode": "RGB",
-  "returned_model": "codex/gpt-image-2.6-sunburst",
+  "returned_model": "gpt-image-2.6-sunburst",
   "returned_settings": {
-    "size": null,
-    "quality": null,
-    "output_format": null,
-    "background": null
+    "size": "1536x2560",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
   },
   "usage": {
-    "input_tokens": 2031,
-    "output_tokens": 1158,
-    "total_tokens": 3189
+    "input_tokens": 2214,
+    "input_tokens_details": {
+      "image_tokens": 1508,
+      "text_tokens": 706
+    },
+    "output_tokens": 2065,
+    "output_tokens_details": {
+      "image_tokens": 2065,
+      "text_tokens": 0
+    },
+    "total_tokens": 4279
   },
   "revised_prompt": null
 }

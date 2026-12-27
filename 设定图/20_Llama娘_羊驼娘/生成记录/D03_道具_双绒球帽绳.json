@@ -1,0 +1,66 @@
+{
+  "id": "D03_道具_双绒球帽绳",
+  "group": "04_道具细节",
+  "label": "双绒球帽绳",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      907,
+      1173,
+      2039,
+      2076
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "8aa41395865cd8ed6ece5599a5472fa83771414486b2d871c0fbd43468e9a558",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Product detail close-up for a Japanese anime model sheet, fine warm brown outlines, pastel blue and ivory palette. Match image 2 to confirm the shape and proportions. No face, hair around the object, hands or body. One pair of hoodie drawstrings as a single garment detail. Two slender soft blue cords each emerge from a small ivory eyelet and terminate in ONE cream fluffy round pompom. Slightly uneven lengths and natural bends as in the original, two pompoms total, finely feathered wool, no full garment, no bow or tassel or badge.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:33:32.890477+00:00",
+  "attempt": 2,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "8aa41395865cd8ed6ece5599a5472fa83771414486b2d871c0fbd43468e9a558",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:33:58.670172+00:00",
+  "elapsed_seconds": 25.774,
+  "output": "04_道具细节/D03_道具_双绒球帽绳.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "02546fcb0318f4a41fb3ad5867b0ebaff3e7ae0d98139865939c56f519747fc9",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 2778,
+    "input_tokens_details": {
+      "image_tokens": 2544,
+      "text_tokens": 234
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5289
+  },
+  "revised_prompt": null
+}

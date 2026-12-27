@@ -1,57 +1,394 @@
 {
   "date": "2026-12-27",
-  "reference": "参考原图/20_Llama娘_羊驼娘/来源记录.json",
-  "scope": "3 张独立视图，逐图检查全身及局部，再与原图并排比对。",
-  "method": "按 Pillow L 灰度 ≤ 208 的外接矩形估算左、上、右、下留白，单位为像素。",
-  "reviews": [
+  "review_method": "原作与三面等比例对照，鞋底线单独对齐，A01～03、C03、C04、D07 联查。逐张审视手足、左右、边缘、单件轮廓与标志。留白按灰度不高于 210 的外接框估算，胸像下缘按构图截在胸前。",
+  "accepted_assets": 22,
+  "revised_assets": [
+    "A03_三视图_背面",
+    "C04_服装_羊驼毛绒拖鞋"
+  ],
+  "history": "背面首版与两张鞋稿、局部编辑返回及遮罩仅在本地留存，不计入 22 项。记录中的 local: 标识代表未公开的中间素材，哈希用于核对。背面保留原裙摆轮廓，仅采用裙摆下方局部重绘像素。",
+  "unchanged_outside_mask": true,
+  "bounds_xyxy": [
+    500,
+    2093,
+    1021,
+    2516
+  ],
+  "items": [
     {
       "id": "A01_三视图_正面",
+      "file": "01_三视图/A01_三视图_正面.png",
+      "sha256": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468",
       "dimensions": [
-        937,
-        1679
+        1536,
+        2560
       ],
       "margin_px_left_top_right_bottom": [
-        169,
+        272,
         17,
-        173,
-        24
+        273,
+        28
       ],
-      "sha256": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
-      "status": "accepted",
-      "notes": "正面右手揉右眼，左眼半睁。发夹、袖袋和拉带在画面右侧。胸前双绳毛球、蓝色腰结、方牌和拖鞋齐全。尾巴从左袖旁露出。"
+      "status": "pass",
+      "note": "双眼可见，均为淡紫色。双臂下垂，未拿物品。发夹与袖袋在画面右侧，帽绳各有一颗绒球，胸标无遮挡。"
     },
     {
       "id": "A02_三视图_左侧",
+      "file": "01_三视图/A02_三视图_左侧.png",
+      "sha256": "45aed9d23fbd2eba0f1ee657be477a02bcf35d3e671257a2272745f0598c3270",
       "dimensions": [
-        937,
-        1678
+        1536,
+        2560
       ],
       "margin_px_left_top_right_bottom": [
-        218,
-        10,
-        236,
-        36
+        382,
+        25,
+        387,
+        64
       ],
-      "sha256": "02a21d8684a6526e88cf6651022ff82bc7bb3503fcf1a977f0ae0a7b4099d7e8",
-      "status": "accepted",
-      "notes": "鼻尖和鞋尖朝画面左侧。可见角色左眼、左侧发夹和左袖袋，右手在远侧，远脚大部分遮挡。裙底羊驼纹和荷叶边延续到侧面。"
+      "status": "pass",
+      "note": "面向画面左侧，左鬓夹和左袖袋朝向镜头。袜面从踝部延续至鞋内。绒面包头止于脚背，后半鞋底开放。"
     },
     {
       "id": "A03_三视图_背面",
+      "file": "01_三视图/A03_三视图_背面.png",
+      "sha256": "07a86a007fd23fd2e1ad122c53c9f0d20380c3b3332fbdc05af41dcfa36b71e6",
       "dimensions": [
-        937,
-        1678
+        1536,
+        2560
       ],
       "margin_px_left_top_right_bottom": [
-        188,
-        15,
-        191,
-        29
+        261,
+        26,
+        271,
+        63
       ],
-      "sha256": "99e7dd3e3df295ee67e0a655e99051200bc3cce9d7f5d3b4dd279e87a53ace77",
-      "status": "accepted",
-      "notes": "背面右肘在画面右侧，袖袋回到画面左侧。后发覆盖帽背，单条短尾居中上翘。后跟与袜口露出，鞋面图案没有画到鞋后。"
+      "status": "pass",
+      "note": "沿用原背面裙摆、后发、袖袋和居中的尾根，改正双层袜口和脚后绒边。袜口以上露一截小腿，两只袜跟踩在平底，蓝标未移至后跟。"
+    },
+    {
+      "id": "B01_表情_自然微笑",
+      "file": "02_表情/B01_表情_自然微笑.png",
+      "sha256": "ae71331df234576138f05739bec03fbb5d39a5fc3b3ebb37c4ee4585669ba119",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        84,
+        21,
+        82,
+        0
+      ],
+      "status": "pass",
+      "note": "两眼睁开、嘴角上扬。完整双耳及左发夹，肩部衣领和蓝色帽绳可见。"
+    },
+    {
+      "id": "B02_表情_睡意朦胧",
+      "file": "02_表情/B02_表情_睡意朦胧.png",
+      "sha256": "5d66eeb2485af4a5eb5bd711348a8157605c63a5755eaa5c7fc582d3366b9da3",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        80,
+        21,
+        79,
+        0
+      ],
+      "status": "pass",
+      "note": "保留原作半睁困倦表情，去掉遮脸的手。右眼合拢，左眼半睁。"
+    },
+    {
+      "id": "B03_表情_平静",
+      "file": "02_表情/B03_表情_平静.png",
+      "sha256": "18026d6129b1d78ba824c51357cb88f65f0c29daf4ecd249464ecca7764ca66c",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        26,
+        11,
+        20,
+        0
+      ],
+      "status": "pass",
+      "note": "平视、双眼张开、嘴角放松，耳尖与发夹在画面内。"
+    },
+    {
+      "id": "B04_表情_惊讶",
+      "file": "02_表情/B04_表情_惊讶.png",
+      "sha256": "222d0aae59e162cedaf90a56ce80b7fb5833a7879aa9f74113acca81d42dea1d",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        37,
+        20,
+        3,
+        0
+      ],
+      "status": "pass",
+      "note": "双眼睁大、双眉上扬，嘴微张，未添加文字或气泡。"
+    },
+    {
+      "id": "B05_表情_害羞",
+      "file": "02_表情/B05_表情_害羞.png",
+      "sha256": "9d1b2141785e0e9d48b37301ffd58f10b8180679ea4c7ec4027af90173e6c3fc",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        40,
+        17,
+        22,
+        0
+      ],
+      "status": "pass",
+      "note": "脸颊泛红，视线下移。保留双耳、左夹和卷发。"
+    },
+    {
+      "id": "B06_表情_开心闭眼",
+      "file": "02_表情/B06_表情_开心闭眼.png",
+      "sha256": "97de34228edf44f43f339670a747506d0cdc59aa9d35624353ac09d657033ed4",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        29,
+        14,
+        22,
+        0
+      ],
+      "status": "pass",
+      "note": "双眼笑弯闭合，张口笑。头肩构图与其他表情相近。"
+    },
+    {
+      "id": "B07_表情_认真",
+      "file": "02_表情/B07_表情_认真.png",
+      "sha256": "3b39c6cd7c8223b140003b38d6f5180e6232d1af3f3b6153fd754508fc3296db",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        42,
+        15,
+        8,
+        0
+      ],
+      "status": "pass",
+      "note": "双眉向中间收拢，嘴唇闭合，视线正向。"
+    },
+    {
+      "id": "B08_表情_委屈",
+      "file": "02_表情/B08_表情_委屈.png",
+      "sha256": "80c96e5fe6314599711f375bafc5db3b22bc5df16e000633d7207356eb4b9420",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        57,
+        20,
+        52,
+        0
+      ],
+      "status": "pass",
+      "note": "眼眶湿润，眉梢低垂，嘴角下弯。无手或额外道具。"
+    },
+    {
+      "id": "C01_服装_奶白连帽卫衣",
+      "file": "03_服装/C01_服装_奶白连帽卫衣.png",
+      "sha256": "a60634f17c03df57cd736c14dd8228a230e83f6799433d86086c9a8ac6fcf649",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        91,
+        91,
+        89,
+        133
+      ],
+      "status": "pass",
+      "note": "卫衣脱体，前摆上提、胸前蓝色标志与绒球、针织袖口俱全，左袖小袋和拉带在画右。"
+    },
+    {
+      "id": "C02_服装_羊驼纹荷叶边长裙",
+      "file": "03_服装/C02_服装_羊驼纹荷叶边长裙.png",
+      "sha256": "fe07f141e00e81000be67978bdb82e07aaa2ffaf961a7963b9f6f407e9d69af2",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        145,
+        81,
+        133,
+        91
+      ],
+      "status": "pass",
+      "note": "长裙独立，腰绳、流苏方牌和绒球可见。羊驼纹织带在荷叶边上方。"
+    },
+    {
+      "id": "C03_服装_奶白堆堆袜",
+      "file": "03_服装/C03_服装_奶白堆堆袜.png",
+      "sha256": "e5ace8b5c0aa10a0bb6dac41acedabbd6e53e2f135491c03f907d5a10fe75a5d",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        85,
+        195,
+        80,
+        149
+      ],
+      "status": "pass",
+      "note": "两只奶白堆袜均保留单层袜口、连续袜底和包覆脚跟，未混入裸足或鞋底。"
+    },
+    {
+      "id": "C04_服装_羊驼毛绒拖鞋",
+      "file": "03_服装/C04_服装_羊驼毛绒拖鞋.png",
+      "sha256": "6afed8ad8eac08362e4ea92f25b852957371f09e8a7cb7f24e7a53c2cb69eac2",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        62,
+        199,
+        57,
+        241
+      ],
+      "status": "pass",
+      "note": "成对无后帮平底拖鞋。两只鞋错开，正斜面能见耳朵、羊驼脸与蓝标，另一只从斜后方展示绒面足入口、空腔和软垫。"
+    },
+    {
+      "id": "D01_道具_羊驼耳",
+      "file": "04_道具细节/D01_道具_羊驼耳.png",
+      "sha256": "d70e27871fee3b06057cfc103c41e2a22c8017d7c189daa42d2b1b0a34d31dca",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        107,
+        283,
+        106,
+        382
+      ],
+      "status": "pass",
+      "note": "成对毛耳，内侧粉色、根部绒毛保留，没有头箍或头发。"
+    },
+    {
+      "id": "D02_道具_蓝色无限符号发夹",
+      "file": "04_道具细节/D02_道具_蓝色无限符号发夹.png",
+      "sha256": "acf76e54ab75d75e4d71e2758475d1d7a6f07f8de3a5049795d82d5f6cd281fe",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        395,
+        411,
+        395,
+        512
+      ],
+      "status": "pass",
+      "note": "上层蓝色无限符号，下层浅色交叉夹，无头发或其他装饰。"
+    },
+    {
+      "id": "D03_道具_双绒球帽绳",
+      "file": "04_道具细节/D03_道具_双绒球帽绳.png",
+      "sha256": "02546fcb0318f4a41fb3ad5867b0ebaff3e7ae0d98139865939c56f519747fc9",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        352,
+        74,
+        361,
+        121
+      ],
+      "status": "pass",
+      "note": "两根蓝色帽绳，各一颗奶白绒球，未混入腰部流苏方牌。"
+    },
+    {
+      "id": "D04_道具_左袖小袋与蓝色拉带",
+      "file": "04_道具细节/D04_道具_左袖小袋与蓝色拉带.png",
+      "sha256": "8e0f423bf30be29502bbdc28ed5c0902d7c1d8fdd3c08f20d8539556342cee2f",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        454,
+        242,
+        449,
+        139
+      ],
+      "status": "pass",
+      "note": "左袖单袋、翻盖、蓝标和一条拉带，未画手臂。"
+    },
+    {
+      "id": "D05_道具_腰绳与流苏方牌",
+      "file": "04_道具细节/D05_道具_腰绳与流苏方牌.png",
+      "sha256": "c402e8e29a972f62da156a81285f776ae90a54a95e67bdf85a549aebf16c38bb",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        462,
+        37,
+        473,
+        65
+      ],
+      "status": "pass",
+      "note": "蓝色腰绳单独拆出，方牌有蓝标，流苏和小绒球分开。"
+    },
+    {
+      "id": "D06_道具_短绒尾",
+      "file": "04_道具细节/D06_道具_短绒尾.png",
+      "sha256": "141f4a13b36b159c1814988db36ccc8645751f6ef59dce39ccbd1cb9580ebc62",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        453,
+        306,
+        396,
+        321
+      ],
+      "status": "pass",
+      "note": "一条上翘短绒尾，与侧面位置相符，根部为推定。"
+    },
+    {
+      "id": "D07_道具_羊驼拖鞋侧面与后沿",
+      "file": "04_道具细节/D07_道具_羊驼拖鞋侧面与后沿.png",
+      "sha256": "7ca5e5edb0ea367ccf182959a8a732cad84346a92cbea0a3287eed7d3d74a4f1",
+      "dimensions": [
+        1536,
+        1536
+      ],
+      "margin_px_left_top_right_bottom": [
+        70,
+        263,
+        63,
+        288
+      ],
+      "status": "pass",
+      "note": "单鞋外侧斜面。蓝标在鞋面外侧，毛绒包头与鞋底相连，后半软垫开放，无后帮。"
     }
   ],
-  "limitations": "三张图均保留完整耳尖和鞋底，背景近白。不同角度的发卷、裙褶和羊驼纹间距略有差别。正面能看到短尾从左侧露出，背面尾根居中，尾尖弯向角色右侧。尾巴的摆向与位置并非严格几何投影。后发、尾根、帽背、足跟等细节均为推定。"
+  "limitations": "原画仅为揉眼立绘。站姿、右眼、侧背、尾根、袜跟、鞋口和拆件隐藏面均含推定。不同视角的发卷、裙褶、羊驼纹间距和鞋口细线存在绘制差异。"
 }

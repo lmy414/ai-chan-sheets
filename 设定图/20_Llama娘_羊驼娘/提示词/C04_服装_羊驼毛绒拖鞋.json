@@ -1,0 +1,28 @@
+{
+  "id": "C04_服装_羊驼毛绒拖鞋",
+  "group": "03_服装",
+  "label": "羊驼毛绒拖鞋",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A02_三视图_左侧",
+    "@A01_三视图_正面"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      766,
+      4340,
+      2360,
+      5504
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "709cafd52593c182db84984e239353544475b293f8cd0af9c50106aba6471e87",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "One isolated footwear design. Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Image 2 is the approved side view showing the exact slipper proportions when worn. Image 3 is the front. Match both. Draw a pair of actual wearable EMPTY warm indoor mule slippers, matching LEFT and RIGHT, one three-quarter front angle, the other TURNED AROUND toward the upper right in rear three-quarter view showing the opening. Asymmetrical product arrangement with two equally sized whole slippers and a gap between them. Both are backless, flat-soled, thick and soft ivory padded winter slippers. CRITICAL: show a very obvious WIDE DARK SHADED EMPTY CAVITY for the foot to slide into, seen under a curved plush arch on the second slipper. From behind the opening is a hollow arch, sheepskin lined, oval above an unbroken soft cushioned cream insole. The vamp is a single piece over the toes and instep, attached along both sides all the way forward. Thick plush vamp extends over 65 percent of the entire sole, its two sides slope down to meet the sole at midfoot. Only the back THIRD of the soft padded footbed is exposed. Compact oval soles, about twice as long as wide, with natural curves and rounded heels. Side profile shows two continuous layers with even thickness all the way from heel to toe: thick ivory soft cushioned footbed and light tan outsole, together about 1/10 of the full length, a flat horizontal platform, never a raised heel. Back third COMPLETELY OPEN with NO upright heel fabric, NO raised side rim around heel, NO backstrap or heel cup, NO heel counter. Toe is rounded fluffy ivory wool with two pink-lined small upright ears and a stitched smiling llama face integrated directly into the plush vamp. Soft pink cheeks, tiny dark oval eyes, delicate smile and small muzzle like the original. Small light ivory square tab with blue infinity on the OUTSIDE of vamp only where visible. No animal toy on top, no flat paper soles, no long tails or tongues. Do not show human feet or socks at all, only the shoes. Detailed fine soft warm anime linework, pastel cream colors. No markings on backs, no accessories. Center the pair in frame on a plain white square.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true
+}

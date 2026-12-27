@@ -1,0 +1,28 @@
+{
+  "id": "D07_道具_羊驼拖鞋侧面与后沿",
+  "group": "04_道具细节",
+  "label": "羊驼拖鞋侧面与后沿",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A02_三视图_左侧",
+    "@C04_服装_羊驼毛绒拖鞋"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      766,
+      4340,
+      2360,
+      5504
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "709cafd52593c182db84984e239353544475b293f8cd0af9c50106aba6471e87",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Draw exactly ONE individual empty wearable backless llama slide slipper, in a larger side closeup from slightly ABOVE and slightly behind, toe to left and heel to right. Use image 3 as the definitive final product design. Match the proportions of the slipper worn on the foot in image 2. Rounded llama face embroidered on the front of an integrated plush ivory vamp, little ears with pink lining above, square ivory tab with blue infinity on its outer side at midfoot. The closed fluffy vamp covers the FRONT 60% of the shoe and slopes toward the sole at midfoot. A recognizable roomy shaded arch-shaped opening under the upper where a foot can slide in. Expose the padded heel section: absolutely backless with NO heel counter and NO raised rim whatsoever, only a uniformly thick flat cushion of off-white fleece on a warm light beige flat outsole with softly rounded contour. The whole shoe should be compact with a comfortable wider toe area, not long or thin. Show the outsole thickness and open heel profile clearly. No second slipper, no detached toy, no feet, no socks, no arrows or labels. Same precise warm anime linework and subtle warm cream shadows as image 3.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true
+}

@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/lmy414/ai-chan-sheets/stargazers"><img src="https://img.shields.io/github/stars/lmy414/ai-chan-sheets?style=flat&color=5b45e0" alt="GitHub Stars" /></a>
-  <a href="#角色图鉴"><img src="https://img.shields.io/badge/条目-20_个_%C2%B7_23_套设定板-5b45e0?style=flat" alt="20 个条目 · 23 套设定板" /></a>
+  <a href="#角色图鉴"><img src="https://img.shields.io/badge/条目-20_个_%C2%B7_24_套设定板-5b45e0?style=flat" alt="20 个条目 · 24 套设定板" /></a>
   <a href="#素材与制作"><img src="https://img.shields.io/badge/拼板规范-1%3A1_原生像素-4f46e5?style=flat" alt="1:1 原生像素" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-555555?style=flat" alt="CC BY-NC-SA 4.0" /></a>
   <a href="https://蓝色大肥鱼.com"><img src="https://img.shields.io/badge/站点-蓝色大肥鱼.com-2563eb?style=flat" alt="蓝色大肥鱼.com" /></a>
@@ -34,16 +34,16 @@
 
 | 项 | 说明 |
 | --- | --- |
-| 收录规模 | 共 20 个角色条目，含第 20 条 Llama 娘独立三视图和 23 套完整设定板（含第 08 条 MiniMax 娘 3 套形态、第 12 条 2 套、第 19 条 Muse 娘 2 套形态），另含第 09 条 Grok 娘腿环露肤变体。 |
+| 收录规模 | 共 20 个角色条目、24 套完整设定板（含第 08 条 MiniMax 娘 3 套形态、第 12 条 2 套、第 19 条 Muse 娘 2 套形态），另含第 09 条 Grok 娘腿环露肤变体。 |
 | 素材结构 | 每套完整设定板固定包含 22 张独立素材：3 张三视图、8 张表情、4 件服装和 7 项道具饰品。 |
 | 像素保真 | 所有素材按原生像素 1:1 拼入横版母版，不缩放、不裁切。完整设定板宽度为 10,596 px～16,152 px；新增形态采用新版 `compact` 紧致网格（11,300 × 7,090 px，素材填充率 70.7%），大幅压缩大片留白。 |
 | 独立核验 | 拼板后原地回裁校验，并由 `scripts/verify_board.py` 从磁盘重算尺寸、哈希、重叠与越界情况。 |
-| 交付内容 | 每套完整设定板提供浏览预览、4 张分区查看图和 4 张 1:1 原像素切片。第 13～19 条、第 08/19 条新增形态及第 09 条修正另附独立素材，可用脚本重建母版。 |
+| 交付内容 | 每套完整设定板提供浏览预览、4 张分区查看图和 4 张 1:1 原像素切片。第 13～20 条、第 08/19 条新增形态及第 09 条修正另附独立素材，可用脚本重建母版。 |
 | 版权边界 | 本仓库收录非商业二次创作，补全部分采用 CC BY-NC-SA 4.0 许可。原始立绘与角色形象权利归原作者所有。 |
 
 ## 角色图鉴
 
-20 个条目共收录 23 套完整设定板和 1 套 Llama 娘独立三视图。点击缩略图查看浏览大图，点击角色名进入目录获取分区查看图、原像素切片和制作记录。
+20 个条目共收录 24 套完整设定板。点击缩略图查看浏览大图，点击角色名进入目录获取分区查看图、原像素切片和制作记录。
 
 <table width="100%">
 <tr>
@@ -185,9 +185,9 @@
 <sub>19B · 雪鸮居家 · 紧致版 · 含独立素材</sub>
 </td>
 <td width="50%" align="center" valign="top">
-<a href="设定图/20_Llama娘_羊驼娘/三视图_浏览预览.jpg"><img src="docs/previews/20.webp" alt="Llama 娘穿奶白连帽衫和羊驼纹长裙的正面、左侧和背面" width="100%"></a><br>
+<a href="设定图/20_Llama娘_羊驼娘/完整设定图_浏览预览.jpg"><img src="docs/previews/20.webp" alt="Llama 娘（羊驼娘）居家卫衣、羊驼纹长裙与毛绒拖鞋横版完整设定板" width="100%"></a><br>
 <strong><a href="设定图/20_Llama娘_羊驼娘/">Llama 娘（羊驼娘）</a></strong><br>
-<sub>20 · 独立三视图 · ZipZipPipe</sub>
+<sub>20 · 居家卫衣 · ZipZipPipe · 含独立素材</sub>
 </td>
 </tr>
 </table>
@@ -200,7 +200,7 @@
 
 [Qwen 原始立绘](参考原图/05_通义千问娘_Qwen/原图_立绘_全身.jpg) · [四个分区的查看图](设定图/05_通义千问娘_Qwen/便于查看/) · [原像素切片](设定图/05_通义千问娘_Qwen/原图切片/)
 
-每套完整设定板包含 22 张素材：3 张三视图、8 张表情、4 件服装和 7 项道具与饰品。仓库保留浏览预览、分区查看图和 4 张原像素切片；全尺寸母版留在本地制作工程中。第 13～19 条另附独立素材，安装 Pillow 后可直接用仓库脚本重建和核验母版：
+每套完整设定板包含 22 张素材：3 张三视图、8 张表情、4 件服装和 7 项道具与饰品。仓库保留浏览预览、分区查看图和 4 张原像素切片；全尺寸母版留在本地制作工程中。第 13～20 条另附独立素材，安装 Pillow 后可直接用仓库脚本重建和核验母版：
 
 ```bash
 pip install Pillow
@@ -234,7 +234,7 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 | 17 | [LongCat 娘（美团龙猫 · 现代外套）](设定图/17_LongCat娘_美团龙猫_现代外套/) | 美团 / LongCat | 22 | 11,092 × 6,842 | 1.62 : 1 | 已收录 |
 | 18 | [Mistral 娘（法棍猫猫）](设定图/18_Mistral娘_法棍猫猫/) | Mistral AI | 22 | 13,348 × 8,712 | 1.53 : 1 | 已收录 |
 | 19 | [Muse 娘（Meta AI · 2 套形态）](设定图/19_Muse娘_Meta_AI/) | Meta AI / Muse | 44（2 套 × 22） | 13,348 × 8,712 / 11,300 × 7,090（[雪鸮居家](设定图/19_Muse娘_Meta_AI/雪鸮居家形态/)） | 1.53 : 1 / 1.59 : 1 | 已收录 |
-| 20 | [Llama 娘（羊驼娘） · 独立三视图](设定图/20_Llama娘_羊驼娘/) | Meta / Llama | 3 | 3,091 × 2,271 | 1.36 : 1 | 已收录 |
+| 20 | [Llama 娘（羊驼娘）](设定图/20_Llama娘_羊驼娘/) | Meta / Llama | 22 | 11,300 × 7,090 | 1.59 : 1 | 已收录 |
 
 第 12 条包含 [冬装小肥鱼](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼/) 和 [冬装小肥鱼 2](设定图/12_DeepSeek娘_Q版冬装/冬装小肥鱼2/)，每套各 22 张素材。
 
@@ -269,6 +269,6 @@ python scripts/make_native_slices.py "设定图/13_GPT娘_Q版白紫龙娘"
 
 角色形象与原始设定主要来自 [ZipZipPipe](https://space.bilibili.com/4168597)。第 12～14 条的原作者未标注；第 08 条科幻导播形态与第 15、17 条署名 @甶丶，第 16 条署名 @Immyxxr。第 19 条初版作品页署名为 B 站“识知不失智”，第 08 条章鱼风衣形态与第 19 条雪鸮居家形态的附件原图作者未标注。
 
-[第 20 条 Llama 娘](设定图/20_Llama娘_羊驼娘/) 的原作须署名 ZipZipPipe，禁止商用。[作者在 Pixiv 的说明](https://www.pixiv.net/artworks/148186519) 中，CC BY-NC-SA 4.0 仅指 DeepSeek。Llama 娘的侧背面由模型推定，未经原作者确认。
+[第 20 条 Llama 娘](设定图/20_Llama娘_羊驼娘/) 的原作须署名 ZipZipPipe，禁止商用。[作者在 Pixiv 的说明](https://www.pixiv.net/artworks/148186519) 中，CC BY-NC-SA 4.0 仅指 DeepSeek。Llama 娘的中立站姿、右眼、侧背面、表情和遮挡处由模型推定，未经原作者确认。
 
 本仓库收录非商业设定图补全，补全部分采用 [CC BY-NC-SA 4.0](LICENSE) 许可。各原作的权利状态和使用范围以 [版权与授权记录](版权与授权.md) 为准。原作者或权利方若认为收录内容不妥，请提 Issue，我们会立即删除。

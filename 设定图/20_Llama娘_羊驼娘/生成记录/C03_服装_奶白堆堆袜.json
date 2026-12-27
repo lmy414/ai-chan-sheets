@@ -1,0 +1,54 @@
+{
+  "id": "C03_服装_奶白堆堆袜",
+  "group": "03_服装",
+  "label": "奶白堆堆袜",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOne matching pair of empty ivory slouch socks seen from a slight side angle. Illustrate the original scrunched loose folds from the ankle up to the wide ribbed round sock openings. Show the entire continuous closed socks with smooth knit heels curving into closed feet with rounded toes, complete from cuff to toe. No prints, no blue details, no skin, no shoes, no holes at heels. Soft scrunched fabric on white. Use the whole square with adequate white margins. Image 2 is the approved front for consistency.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:08:40.700448+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:09:47.521695+00:00",
+  "elapsed_seconds": 66.787,
+  "output": "03_服装/C03_服装_奶白堆堆袜.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "e5ace8b5c0aa10a0bb6dac41acedabbd6e53e2f135491c03f907d5a10fe75a5d",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3296,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 288
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5807
+  },
+  "revised_prompt": null
+}

@@ -1,0 +1,66 @@
+{
+  "id": "D02_道具_蓝色无限符号发夹",
+  "group": "04_道具细节",
+  "label": "蓝色无限符号发夹",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      1480,
+      444,
+      2080,
+      864
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "111b48e4e5018c0e877fe8543333a6c8ed1abe16a04e084c4608a000ff818e86",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Product detail close-up for a Japanese anime model sheet, fine warm brown outlines, pastel blue and ivory palette. Match image 2 to confirm the shape and proportions. No face, hair around the object, hands or body. Show the isolated two-part hair clip above her left eye exactly as seen in the approved front image 2. ONE sky-blue smooth rounded narrow horizontal infinity loop at the top. Beneath it TWO SHORT STRAIGHT PEARL IVORY BARRETTES crossed like a shallow sideways X. The two straight pins have four distinct separated blunt ends! The bottom pair are rigid straight rods with ivory fill and a fine taupe outline. Absolutely NO bottom loop, NO second infinity symbol, NO tied ribbon. One blue ∞ above one narrow crossed pair of separate white pins. No face, hair, backing card or other items. Center in the white square.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:33:15.707790+00:00",
+  "attempt": 2,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "111b48e4e5018c0e877fe8543333a6c8ed1abe16a04e084c4608a000ff818e86",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:33:30.335373+00:00",
+  "elapsed_seconds": 14.623,
+  "output": "04_道具细节/D02_道具_蓝色无限符号发夹.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "acf76e54ab75d75e4d71e2758475d1d7a6f07f8de3a5049795d82d5f6cd281fe",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 2533,
+    "input_tokens_details": {
+      "image_tokens": 2236,
+      "text_tokens": 297
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5044
+  },
+  "revised_prompt": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "C03_服装_奶白堆堆袜",
+  "group": "03_服装",
+  "label": "奶白堆堆袜",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOne matching pair of empty ivory slouch socks seen from a slight side angle. Illustrate the original scrunched loose folds from the ankle up to the wide ribbed round sock openings. Show the entire continuous closed socks with smooth knit heels curving into closed feet with rounded toes, complete from cuff to toe. No prints, no blue details, no skin, no shoes, no holes at heels. Soft scrunched fabric on white. Use the whole square with adequate white margins. Image 2 is the approved front for consistency.",
+  "inferred_details": true
+}

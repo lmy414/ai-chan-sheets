@@ -1,29 +1,107 @@
 {
   "character": "Llama 娘（羊驼娘）",
   "layout_mode": "compact",
-  "scope": "turnaround_only",
-  "composer": "compose_turnaround.py",
-  "board_title": "Llama 娘 · 羊驼娘",
-  "board_subtitle": "奶白连帽衫与羊驼纹长裙   /   原作 ZipZipPipe   ·   非商业二创",
-  "form_badge": "20   /   独立三视图",
-  "accent": "#4978AC",
-  "footnote": "侧面、背面和遮挡处由模型推定。原作须署名 ZipZipPipe，禁止商用。",
-  "tasks": [
-    "A01_三视图_正面",
-    "A02_三视图_左侧",
-    "A03_三视图_背面"
+  "form_badge": "20 · Llama 娘 · 居家卫衣",
+  "source_character_dir": "参考原图/20_Llama娘_羊驼娘",
+  "primary_reference": "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+  "board_reference_image": null,
+  "extra_references": [],
+  "source_urls": [
+    "https://www.bilibili.com/opus/1236803362705375305",
+    "https://www.pixiv.net/artworks/148186519",
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png"
   ],
+  "source_credit": "ZipZipPipe · B 站图文 1236803362705375305 第 9 张",
+  "rights": "原始立绘与设计归 ZipZipPipe。使用须署名，禁止商用。侧背面、表情与拆件含模型推定。",
+  "orientation": "landscape",
+  "board_title": "Llama 娘 · 羊驼娘 · 横版设定板",
+  "board_subtitle": "22 张独立素材   /   3 视图 · 8 表情 · 4 服装 · 7 细节   /   1:1 原生像素",
+  "board_summary": "奶白长卷发，淡紫眼睛。蓝色发夹和小袋在角色左侧，宽袖下垂，腰绳系着流苏方牌。裙边织有一圈羊驼，脚穿堆堆袜和毛绒拖鞋。",
+  "native_name": "20_Llama娘_羊驼娘_横版完整设定图_原像素.png",
+  "preview_name": "20_Llama娘_羊驼娘_横版完整设定图_浏览预览.jpg",
+  "accent": "#4F7FB7",
+  "palette": [
+    {
+      "name": "发丝奶白",
+      "hex": "#FBF4EB"
+    },
+    {
+      "name": "绒耳淡粉",
+      "hex": "#E4BBAF"
+    },
+    {
+      "name": "淡紫眼睛",
+      "hex": "#A69AC3"
+    },
+    {
+      "name": "饰件天蓝",
+      "hex": "#6896C5"
+    },
+    {
+      "name": "裙纹米杏",
+      "hex": "#E6D1BD"
+    },
+    {
+      "name": "暖褐描线",
+      "hex": "#876859"
+    }
+  ],
+  "design_highlights": [
+    "发夹在角色左鬓。袖袋和蓝色拉带在同侧。",
+    "胸前两根蓝绳各坠一颗绒球，腰间另系方牌和流苏。",
+    "羊驼纹绕裙一周，纹样下方为荷叶边。",
+    "奶白堆堆袜包住脚跟，拖鞋的羊驼脸朝鞋尖，后半截为平底。",
+    "原画以右手揉眼。右眼和无后帮鞋底结构含推定。"
+  ],
+  "footnote": "原作 ZipZipPipe，须署名、不可商用。中立站姿、侧背面、表情与遮挡处由模型推定，未经原作者确认。",
+  "workflow": "原立绘参考编辑，先审中立正面，侧背面依次追加已验视角。各单图独立生成并核对，使用仓库 compact、verify_board、make_viewable 和 make_native_slices。",
+  "unseen_design": "原画以右手揉眼。右眼睁开时的形状与颜色、中立站姿、侧面和背面、后发、帽背、短尾根部、袜跟、裙后织纹和单品遮挡处均含模型推定。",
+  "generation_tool": "参考图编辑 /v1/images/edits。直连 OpenAI。三视图和前两张表情请求 gpt-image-2.6-sunburst，其余 17 张请求 gpt-image-2.6-flare。三视图 1536x2560，其他 1536x1536，均请求 high。回显与实图尺寸逐项见生成记录。",
   "sections": [
     {
       "group": "01_三视图",
-      "title": "三视图   /   Turnaround",
-      "note": "右手揉眼   ·   发夹与袖袋均在角色左侧"
+      "title": "01 三视图",
+      "note": "正面 / 左侧 / 背面 · 空手中立站姿"
+    },
+    {
+      "group": "02_表情",
+      "title": "02 表情拆分 · 8 种",
+      "note": "奶白长卷发 / 淡紫眼睛 / 左侧发夹"
+    },
+    {
+      "group": "03_服装",
+      "title": "03 服装设计 · 4 项",
+      "note": "连帽卫衣 / 羊驼纹长裙 / 堆堆袜 / 毛绒拖鞋"
+    },
+    {
+      "group": "04_道具细节",
+      "title": "04 道具与饰品细节 · 7 项",
+      "note": "羊驼耳 / 发夹 / 绒球帽绳 / 左袖袋 / 腰绳方牌 / 短尾 / 拖鞋后沿"
     }
   ],
-  "native_name": "Llama娘_三视图_原像素.png",
-  "preview_name": "三视图_浏览预览.jpg",
-  "source_credit": "ZipZipPipe",
-  "provenance": "参考原图/20_Llama娘_羊驼娘/来源记录.json",
-  "unseen_design": "正面视角校正、右手遮挡处、侧面轮廓、帽背与后发、尾根、裙后纹样和拖鞋后跟含推定。",
-  "generation_note": "每张均请求 gpt-image-2.6-sunburst、high、1536x2560。网关回显 codex/gpt-image-2.6-sunburst，未返回质量档位。按实际返回尺寸拼接。"
+  "tasks": [
+    "A01_三视图_正面",
+    "A02_三视图_左侧",
+    "A03_三视图_背面",
+    "B01_表情_自然微笑",
+    "B02_表情_睡意朦胧",
+    "B03_表情_平静",
+    "B04_表情_惊讶",
+    "B05_表情_害羞",
+    "B06_表情_开心闭眼",
+    "B07_表情_认真",
+    "B08_表情_委屈",
+    "C01_服装_奶白连帽卫衣",
+    "C02_服装_羊驼纹荷叶边长裙",
+    "C03_服装_奶白堆堆袜",
+    "C04_服装_羊驼毛绒拖鞋",
+    "D01_道具_羊驼耳",
+    "D02_道具_蓝色无限符号发夹",
+    "D03_道具_双绒球帽绳",
+    "D04_道具_左袖小袋与蓝色拉带",
+    "D05_道具_腰绳与流苏方牌",
+    "D06_道具_短绒尾",
+    "D07_道具_羊驼拖鞋侧面与后沿"
+  ],
+  "selections": {}
 }

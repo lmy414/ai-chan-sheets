@@ -1,0 +1,66 @@
+{
+  "id": "D04_道具_左袖小袋与蓝色拉带",
+  "group": "04_道具细节",
+  "label": "左袖小袋与蓝色拉带",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "source_crop": {
+    "index": 0,
+    "xyxy": [
+      1750,
+      1140,
+      2680,
+      2220
+    ],
+    "source_sha256": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "crop_sha256": "746d20be00db96d50d4d99f49146fdb24a0dd6a3819954ccb6003f41ea1a4580",
+    "method": "Pillow RGB PNG，左上为原点，右下开区间，不缩放"
+  },
+  "prompt": "Image 1 is an exact detail from the source illustration. Use its visible features, not the original gesture. Product detail close-up for a Japanese anime model sheet, fine warm brown outlines, pastel blue and ivory palette. Match image 2 to confirm the shape and proportions. No face, hair around the object, hands or body. One external left upper-sleeve pocket isolated from the original ivory sweatshirt, front view. Small vertical cream rectangular fluffy patch pocket with a single smooth flap at the top and soft plush edging, one sky-blue embroidered infinity symbol centered on the pocket, and just ONE narrow, slightly tilted long blue pull tab hanging below from a small metal fitting. No arm, no whole sleeve, no strap around it.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:31:11.251130+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "746d20be00db96d50d4d99f49146fdb24a0dd6a3819954ccb6003f41ea1a4580",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:32:22.441232+00:00",
+  "elapsed_seconds": 71.184,
+  "output": "04_道具细节/D04_道具_左袖小袋与蓝色拉带.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "8e0f423bf30be29502bbdc28ed5c0902d7c1d8fdd3c08f20d8539556342cee2f",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 2765,
+    "input_tokens_details": {
+      "image_tokens": 2520,
+      "text_tokens": 245
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5276
+  },
+  "revised_prompt": null
+}

@@ -5,44 +5,72 @@
   "model": "gpt-image-2.6-sunburst",
   "quality": "high",
   "size": "1536x2560",
-  "route": "gateway",
+  "route": "direct",
   "refs": [
-    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "local:sha256:5228cdc37ac9547fd96944a5af5b2671ec9e64c61bde6e5e2269a07467f891bf",
     "@A01_三视图_正面",
-    "@A02_三视图_左侧"
+    "@A02_三视图_左侧",
+    "@C03_服装_奶白堆堆袜",
+    "@C04_服装_羊驼毛绒拖鞋"
   ],
-  "prompt": "Draw Llama-chan from the supplied original illustration (image 1). Preserve that exact delicate Japanese anime illustration style, fine warm-brown contours, soft creamy tonal shading, dusty pastel blue accents, proportions and sleepy face. Ivory wavy long loose hair in distinct ringlets to the waist, wispy heavy bangs, a looped cowlick, two tall fluffy ivory pointed animal ears with pink inner fur. Small blue infinity clip over two pale crossed pins ONLY on HER LEFT temple. Lavender sleepy eye, soft blush. Oversized warm ivory pullover hoodie with fleecy hood down, very full long balloon sleeves ending in broad ribbed cuffs, raised curved hem in front, a single small fluffy flap pouch with blue infinity embroidery and dangling narrow blue pull ONLY on HER LEFT upper sleeve. Front only: one blue infinity emblem centered on chest, two blue drawstrings ending in two white pompoms, blue ribbon tied at the front waist a little to her left, one tasselled square infinity charm and one small pompom. Long flowing ivory skirt nearly to the ankles, a pale beige woven band of repeating little standing llama silhouettes between geometric borders just above a separate pleated ruffle hem. One short fluffy upward-tipped cream tail curving towards HER LEFT behind her hip. Two scrunched ivory socks and matching open-heel house slippers with lamb-like llama faces and two little ears on the toes, a small blue infinity patch on each outer side. No glasses, bags, added jewelry, or other accessories.\nSingle full-length orthographic character view. Preserve the sleepy eye-rubbing gesture of image 1, HER RIGHT hand raised with curled fingers rubbing her closed RIGHT eye, HER LEFT arm hanging loosely with hand tucked fully inside the long cuff. Relaxed upright stance, feet close together, level soles, no foreshortening. Keep entire figure centered with tips of ears at 4% and soles at 96% of image height. Clean opaque pure white background, clear margins on all sides. No shadows on ground, bubbles, lettering, watermark, diagrams, frames, insets, or multiple views.\nDraw only a strict straight BACK VIEW of the same character seen from behind, facing away completely. Rotate the approved pose in image 2 (front) and image 3 (left profile), preserve the proportions, warm soft colors and vertical landmarks. Top of ears about 1% down and bottom of soles about 98.5% down. From behind, HER LEFT is SCREEN LEFT: let the left arm hang straight down on the LEFT, loose cuff at 59% height and the one outer left sleeve pocket and narrow blue pull visible from the side edge. HER RIGHT is SCREEN RIGHT: the raised bent right elbow and puffed sleeve project outward on the RIGHT with the forearm reaching forward and hand completely hidden on the far side of her head. No face, hair clips, front strings, chest logo or waist ornaments visible from behind. Two backs of ivory ears. Match the side reference for the depth and length of voluminous layered loose wavy curls flowing down to 45% height, covering most of the folded hood and back of the ivory sweatshirt, ending just above the single short fluffy tail at the center back of the upper skirt curving slightly to her own left. Plain back, no new accessories or extra graphics. Repeat the delicate beige llama silhouette motif and ruffle around the hem at 83%. Both scrunched sock heels and low open backs of plush slippers visible, no animal faces on heels. Both feet point directly away. Same framing as the approved front. No inset views.",
+  "mask": "local:A03-edit-mask",
+  "mask_sha256": "af16d29da045239473d63e2181da7f5152c8fc2ae0131397a34d3e38a079605a",
+  "prompt": "Surgical masked edit of IMAGE ONE. Preserve the straight REAR view of the same anime girl. Only change the lower legs under the skirt. The ruffled skirt hem must remain at the same exact height. Use images 2 (front), 3 (left side), 4 (closed socks) and 5 (empty slippers) as construction references. Correct BOTH visible calves and slippers in this REAR view in two ways:\n1. The first 65 pixels immediately below the skirt on both legs must be a band of BARE PEACH CALF SKIN exactly like image 2. Erase the extra tall ribbed fabric above the cuffs, replace with smooth natural peach skin in soft shade, no vertical lines. Below this visible skin strip, just ONE folded ivory rib-knit cuff on each leg. Two or three soft scrunched sock folds, then smooth cream sock fabric fully covering the foot down to and including the rounded heel. No skin ANYWHERE on the feet.\n2. Correct the shape of the two backless slides under the sock-covered feet. The heels rest ON TOP of flat pale ivory pads over a thin continuous beige outsole, just as in image 3. The padding and sole under each heel have equal thickness left to right. No fuzzy walls up the sides of the sock heels, NO heel counter, NO rim, NO wrapping fabric. Only the soft ivory sock heel touches the flat pad. The plush toe cap is far in front of the ankle, BEHIND the foot from this viewpoint, mostly hidden: allow narrow fluffy slivers peeking out far beyond the foot on the sides at instep height, never touching the lower heel. No infinity marks on heels or backs, no animal faces visible. Keep the existing soles on same baseline at y=2497. No change to pose, placement or scale. Pure white background, same fine warm outline, soft delicate anime shading.",
   "inferred_details": true,
-  "started_at": "2026-12-27T06:08:15.436060+00:00",
-  "attempt": 1,
-  "endpoint": "/v1/images/edits",
+  "started_at": "2026-12-27T07:37:17.360293+00:00",
+  "attempt": 2,
+  "endpoint": "https://api.openai.com/v1/images/edits",
   "reference_sha256": {
-    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
-    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "604dd30a752eb71c8f4d3f4d4d69046d040e534c28c7eadc43f7a4c22aeed0a5",
-    "设定图/20_Llama娘_羊驼娘/01_三视图/A02_三视图_左侧.png": "02a21d8684a6526e88cf6651022ff82bc7bb3503fcf1a977f0ae0a7b4099d7e8"
+    "local:sha256:5228cdc37ac9547fd96944a5af5b2671ec9e64c61bde6e5e2269a07467f891bf": "5228cdc37ac9547fd96944a5af5b2671ec9e64c61bde6e5e2269a07467f891bf",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A02_三视图_左侧.png": "45aed9d23fbd2eba0f1ee657be477a02bcf35d3e671257a2272745f0598c3270",
+    "设定图/20_Llama娘_羊驼娘/03_服装/C03_服装_奶白堆堆袜.png": "e5ace8b5c0aa10a0bb6dac41acedabbd6e53e2f135491c03f907d5a10fe75a5d",
+    "设定图/20_Llama娘_羊驼娘/03_服装/C04_服装_羊驼毛绒拖鞋.png": "6afed8ad8eac08362e4ea92f25b852957371f09e8a7cb7f24e7a53c2cb69eac2"
   },
   "status": "success",
-  "finished_at": "2026-12-27T06:11:29.140962+00:00",
-  "elapsed_seconds": 193.667,
+  "elapsed_seconds": 52.605,
+  "finished_at": "2026-12-27T07:38:09.985978+00:00",
   "output": "01_三视图/A03_三视图_背面.png",
+  "returned_sha256": "db3b64c08731e1db5830dfdd701b7875811542a0de8bcce4e986fc87275006e4",
   "dimensions": [
-    937,
-    1678
+    1536,
+    2560
   ],
-  "output_sha256": "99e7dd3e3df295ee67e0a655e99051200bc3cce9d7f5d3b4dd279e87a53ace77",
   "returned_file_format": "PNG",
   "returned_mode": "RGB",
-  "returned_model": "codex/gpt-image-2.6-sunburst",
+  "returned_model": "gpt-image-2.6-sunburst",
   "returned_settings": {
-    "size": null,
-    "quality": null,
-    "output_format": null,
-    "background": null
+    "size": "1536x2560",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
   },
   "usage": {
-    "input_tokens": 5284,
-    "output_tokens": 1158,
-    "total_tokens": 6442
+    "input_tokens": 7982,
+    "input_tokens_details": {
+      "image_tokens": 7542,
+      "text_tokens": 440
+    },
+    "output_tokens": 2065,
+    "output_tokens_details": {
+      "image_tokens": 2065,
+      "text_tokens": 0
+    },
+    "total_tokens": 10047
   },
-  "revised_prompt": null
+  "revised_prompt": null,
+  "output_sha256": "07a86a007fd23fd2e1ad122c53c9f0d20380c3b3332fbdc05af41dcfa36b71e6",
+  "postprocess": {
+    "source": "local:sha256:5228cdc37ac9547fd96944a5af5b2671ec9e64c61bde6e5e2269a07467f891bf",
+    "returned": "local:A03-edit-result",
+    "xyxy": [
+      500,
+      2093,
+      1021,
+      2516
+    ],
+    "method": "按原裙摆边界保留首版裙装及以上全部像素。白区取编辑返回，黑区沿用首版，原生尺寸不缩放。遮罩外逐字节一致。",
+    "mask": "local:A03-composite-mask",
+    "mask_sha256": "49845dfb55b348c869b030b64789dbeec4da26cca3cee216a05b79cc6de00042"
+  }
 }

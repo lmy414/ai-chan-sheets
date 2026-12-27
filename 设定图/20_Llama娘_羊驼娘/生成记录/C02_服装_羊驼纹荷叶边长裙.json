@@ -1,0 +1,54 @@
+{
+  "id": "C02_服装_羊驼纹荷叶边长裙",
+  "group": "03_服装",
+  "label": "羊驼纹荷叶边长裙",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOne full standalone long flowing ivory skirt with a soft gathered high waist and narrow blue looped waist cord, square infinity tag and white tassel and pompom slightly to viewer right. Front product view. Follow the references for the subtle vertical folds and the border. A whole row of tiny beige standing llama silhouettes just above a separate softly pleated ruffle trim between pale geometric diamond bands. Legless, no top, no feet, no tail. Preserve the exact cream-on-cream contrast. Use the whole square with adequate white margins. Image 2 is the approved front for consistency.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:10:47.928386+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:11:48.213181+00:00",
+  "elapsed_seconds": 60.256,
+  "output": "03_服装/C02_服装_羊驼纹荷叶边长裙.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "fe07f141e00e81000be67978bdb82e07aaa2ffaf961a7963b9f6f407e9d69af2",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-flare",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3307,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 299
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5818
+  },
+  "revised_prompt": null
+}

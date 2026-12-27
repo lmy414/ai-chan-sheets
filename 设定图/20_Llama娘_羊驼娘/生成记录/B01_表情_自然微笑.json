@@ -1,0 +1,54 @@
+{
+  "id": "B01_表情_自然微笑",
+  "group": "02_表情",
+  "label": "自然微笑",
+  "model": "gpt-image-2.6-sunburst",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Use image 1 as the authoritative original design for Llama-chan. Match its delicate warm Japanese anime illustration exactly: very fine brown linework, luminous milky ivory, gentle warm taupe and blush cel shadows, pale highlights, no thick black edges. Keep her original face and proportions. Both eyes are soft lavender with dark brown upper lashes. Her heavy tousled bangs frame the eyes, loose ivory waves curl to her waist, one fine looped cowlick between two very fluffy tall tapered ivory llama ears with soft pink interiors. A tiny sky-blue infinity hairpin stacked over an ivory crossover pin only at HER LEFT temple. No glasses or new accessories.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nOnly ONE straight-on chest-up anime expression portrait on a square white canvas. Image 2 is the approved front view and defines exact facial features, hair, color and outfit. Centered head with both ears COMPLETELY inside frame with clean white margin above. Face fills most of the square, ends at upper chest. Keep her left temple pin on viewer RIGHT, ears upright, long wavy hair draped over shoulders, cream fleece-lined hood down with pale blue cords. No hands, no gesturing, no props, no small symbols. Expression: Both lavender eyes open, friendly small closed-mouth smile, softly lifted cheeks.",
+  "inferred_details": true,
+  "started_at": "2026-12-27T07:05:57.404527+00:00",
+  "attempt": 1,
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "reference_sha256": {
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png": "f34ebfb9c35fe7645c3b8f3b4c3ce1ad3b50100952182f759989a64d87eceef9",
+    "设定图/20_Llama娘_羊驼娘/01_三视图/A01_三视图_正面.png": "a9a3d9ecbd03fc6c67090f4414f42a5853dcf77f72da2e60f193aa00fed6f468"
+  },
+  "status": "success",
+  "finished_at": "2026-12-27T07:07:38.636884+00:00",
+  "elapsed_seconds": 101.194,
+  "output": "02_表情/B01_表情_自然微笑.png",
+  "dimensions": [
+    1536,
+    1536
+  ],
+  "output_sha256": "ae71331df234576138f05739bec03fbb5d39a5fc3b3ebb37c4ee4585669ba119",
+  "returned_file_format": "PNG",
+  "returned_mode": "RGB",
+  "returned_model": "gpt-image-2.6-sunburst",
+  "returned_settings": {
+    "size": "1536x1536",
+    "quality": "high",
+    "output_format": "png",
+    "background": "opaque"
+  },
+  "usage": {
+    "input_tokens": 3364,
+    "input_tokens_details": {
+      "image_tokens": 3008,
+      "text_tokens": 356
+    },
+    "output_tokens": 2511,
+    "output_tokens_details": {
+      "image_tokens": 2511,
+      "text_tokens": 0
+    },
+    "total_tokens": 5875
+  },
+  "revised_prompt": null
+}

@@ -1,0 +1,15 @@
+{
+  "id": "D01_道具_羊驼耳",
+  "group": "04_道具细节",
+  "label": "羊驼耳",
+  "model": "gpt-image-2.6-flare",
+  "quality": "high",
+  "size": "1536x1536",
+  "route": "direct",
+  "refs": [
+    "https://i0.hdslb.com/bfs/new_dyn/83b4ccd1ab6e9729a3cb57cf347f54844168597.png",
+    "@A01_三视图_正面"
+  ],
+  "prompt": "Study the supplied reference images of the same character, Llama-chan. Image 1 is the original illustration. Use only the requested isolated detail. Reproduce the exact design with the original fine warm brown linework, milky ivory highlights, muted warm beige cel shading, sky blue accents and soft anime coloring. No character, skin, person, mannequin, body parts, hands, background props, or unrelated elements.\nOne single centered orthographic 2D anime illustration only. No cut-off ears or feet. Opaque flat white background, no cast shadow, no lettering, labels, captions, decoration, watermark, speech bubbles, borders, grid or inset images. Complete silhouette, clean margins on all four sides. No extra limbs, no copied pose, no repeated objects.\nA matching pair of the character’s upright fluffy, pointed, tapered ivory llama ears as a detached design asset, tips slightly outward, tufts at the bases and soft dusty pink inner fur. No hair, face or head, no headband, no clip. Only two matching ears on white. One clean close-up on a square canvas, centered with balanced white margins. Match image 1 closely, image 2 is the front design for continuity.",
+  "inferred_details": true
+}
