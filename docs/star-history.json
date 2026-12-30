@@ -1,11 +1,11 @@
 {
   "repository": "lmy414/ai-chan-sheets",
-  "collected_at_utc": "2026-12-29T07:33:47Z",
+  "collected_at_utc": "2026-12-30T06:59:33Z",
   "timezone": "UTC",
   "stargazers_source": "https://api.github.com/repos/lmy414/ai-chan-sheets/stargazers",
   "stargazers_accept": "application/vnd.github.star+json",
-  "listed_stargazers": 2218,
-  "repository_stargazers_count": 2218,
+  "listed_stargazers": 2264,
+  "repository_stargazers_count": 2264,
   "daily_stars": {
     "2026-10-08": 0,
     "2026-10-09": 0,
@@ -89,6 +89,7 @@
     "2026-12-26": 62,
     "2026-12-27": 62,
     "2026-12-28": 51,
-    "2026-12-29": 12
+    "2026-12-29": 49,
+    "2026-12-30": 9
   }
 }
